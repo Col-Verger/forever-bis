@@ -91,6 +91,8 @@ td .src{display:block;color:var(--mut);font-size:12px}
 .btn{display:inline-block;margin:18px 8px 0 0;padding:9px 14px;border:1px solid var(--line);border-radius:9px;background:var(--bg3);color:var(--fg);font-weight:600}
 .btn.primary{background:var(--acc);border-color:var(--acc);color:#10131a}
 .note{color:var(--mut2);font-size:12.5px;margin:20px 0 0;max-width:80ch}
+ol.t05{padding-left:20px;font-size:13.5px}
+ol.t05 li{margin:0 0 10px}
 footer{border-top:1px solid var(--line);margin-top:34px;padding:16px 0 30px;color:var(--mut2);font-size:12.5px}
 .badge{display:inline-block;font-size:11px;color:#10131a;background:#ffd100;border-radius:999px;padding:2px 8px;font-weight:700;vertical-align:middle}
 .gr{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;margin:14px 0}
@@ -136,6 +138,52 @@ def page_head(title, desc, canonical, date_iso, extra=''):
 """
 
 
+def t05_stage(G, cls_id, slot, it):
+    """(stage, class) for a Tier 0.5 piece, 'generic' when the class is not mapped."""
+    t = G.get('tier05') or {}
+    if not it.get('set') or it['set'] not in (t.get('sets') or {}):
+        return None
+    c = (t.get('classes') or {}).get(cls_id)
+    if not c:
+        return 'generic'
+    n = (t.get('slots') or {}).get(slot)
+    st = next((x for x in (c.get('stages') or []) if x['n'] == n), None)
+    return (st, c) if st else 'generic'
+
+
+def t05_block(G, cls_id):
+    t = G.get('tier05') or {}
+    c = (t.get('classes') or {}).get(cls_id)
+    if not c:
+        return ''
+    npcs = t.get('npcs') or {}
+    a, h = npcs.get('alliance') or {}, npcs.get('horde') or {}
+    rows = []
+    for st in c.get('stages') or []:
+        q = (st.get('quests') or {}).get('alliance') or {}
+        need = ', '.join((nd.get('ru') or nd['en']) for nd in st.get('need') or [])
+        drops = '; '.join(
+            f'{esc(nd.get("ru") or nd["en"])} — {esc("; ".join(nd.get("where_ru") or []))}'
+            for nd in st.get('need') or []
+        )
+        gold = f', {st["gold"]} золота' if st.get('gold') else ''
+        rows.append(
+            f'<li><b>Этап {st["n"]} · {esc(", ".join(SLOT_RU.get(s, s) for s in st.get("slots") or []))}</b>'
+            f' — «{esc(q.get("ru") or q.get("en") or "")}»: сдать {esc(need)}{gold}.'
+            + (f'<span class="src">Tier 0: {drops}</span>' if drops else '')
+            + '</li>'
+        )
+    src = t.get('source') or {}
+    return f"""
+<h2>Как получить Tier 0.5</h2>
+<p class="lede">Четыре сдачи у {esc(a.get('ru_gen') or a.get('ru') or 'Делианы')} ({esc(a.get('zone_ru') or 'Стальгорн')}{', ' + esc(a.get('coords')) if a.get('coords') else ''})
+или у {esc(h.get('ru_gen') or h.get('ru') or 'Моквара')} ({esc(h.get('zone_ru') or 'Оргриммар')}{', ' + esc(h.get('coords')) if h.get('coords') else ''}).
+Каждый этап забирает вещи Tier 0 и отдаёт версию предмета под ваш спек.</p>
+<ol class="t05">{''.join(rows)}</ol>
+<p class="note">Источник цепочки: {esc(src.get('ru') or 'Wowhead Forever')}.</p>
+"""
+
+
 def render_spec(G, ci, cls, sp, L, spec_dir):
     cname = cls['name']['ru']
     sname = sp['name']['ru']
@@ -158,6 +206,7 @@ def render_spec(G, ci, cls, sp, L, spec_dir):
     items = G['items']
 
     rows = []
+    has_t05 = False
     for slot in SLOT_ORDER:
         spec = gear.get(slot)
         if not spec or not spec[0]:
@@ -166,6 +215,14 @@ def render_spec(G, ci, cls, sp, L, spec_dir):
         name = it.get('name_ru') or it.get('name') or str(spec[0])
         q = it.get('q', 1)
         src = (it.get('sources_ru') or it.get('sources') or [''])[0]
+        t05 = t05_stage(G, cls['id'], slot, it)
+        if t05 and t05 != 'generic':
+            st, _ = t05
+            need = ', '.join((nd.get('ru') or nd['en']) for nd in st.get('need') or [])
+            src = f'Tier 0.5, этап {st["n"]}: сдать {need} у Делианы или Моквара'
+            has_t05 = True
+        elif t05 == 'generic':
+            src = 'Tier 0.5: награда за цепочку четырёх сдач (Делиана / Моквар)'
         ench = spec[3] or ''
         rows.append(
             f'<tr><td class="slot">{esc(SLOT_RU[slot])}</td>'
@@ -211,6 +268,7 @@ def render_spec(G, ci, cls, sp, L, spec_dir):
 <p class="lede">{esc(lede)}{(' · ' + esc(build_name)) if build_name else ''}.</p>
 {stats_html}
 {table}
+{t05_block(G, cls['id']) if has_t05 else ''}
 <p>
   <a class="btn primary" href="{esc(app_url)}">Интерактивная версия: все варианты и примерка →</a>
   {cheap_btn}

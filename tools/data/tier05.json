@@ -32,14 +32,16 @@
      "ru": "Делиана",
      "zone_en": "Ironforge",
      "zone_ru": "Стальгорн",
-     "coords": "43.5, 52.6"
+     "coords": "43.5, 52.6",
+     "ru_gen": "Делианы"
     },
     "horde": {
      "en": "Mokvar",
      "ru": "Моквар",
      "zone_en": "Orgrimmar",
      "zone_ru": "Оргриммар",
-     "coords": "35.0, 38.3"
+     "coords": "35.0, 38.3",
+     "ru_gen": "Моквара"
     }
    }
   },

@@ -66,10 +66,10 @@ STAGES = [
 ]
 
 NPCS = {
-    'alliance': {'en': 'Deliana', 'ru': 'Делиана', 'zone_en': 'Ironforge', 'zone_ru': 'Стальгорн',
-                 'coords': '43.5, 52.6'},
-    'horde': {'en': 'Mokvar', 'ru': 'Моквар', 'zone_en': 'Orgrimmar', 'zone_ru': 'Оргриммар',
-              'coords': '35.0, 38.3'},
+    'alliance': {'en': 'Deliana', 'ru': 'Делиана', 'ru_gen': 'Делианы', 'zone_en': 'Ironforge',
+                 'zone_ru': 'Стальгорн', 'coords': '43.5, 52.6'},
+    'horde': {'en': 'Mokvar', 'ru': 'Моквар', 'ru_gen': 'Моквара', 'zone_en': 'Orgrimmar',
+              'zone_ru': 'Оргриммар', 'coords': '35.0, 38.3'},
 }
 
 # Tier 0.5 set -> the Tier 0 set its pieces are upgraded from.
