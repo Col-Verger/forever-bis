@@ -510,6 +510,12 @@ details.localrun[open] summary{border-bottom:1px solid var(--line)}
 .gfac{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px;font-size:12.5px;line-height:1.45}
 .gfac b{color:var(--mut2);font-weight:600;font-size:11px;letter-spacing:.2px}
 .gneed{margin-top:8px;font-size:12.5px;line-height:1.45}
+.gup{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:6px 0 4px;font-size:12.5px;line-height:1.4}
+.gup .garrow{color:var(--mut2)}
+.gup .gupbase,.gup .gupbase a{color:var(--mut)}
+.gup .gupmid{font-size:10px;font-weight:800;letter-spacing:.5px;text-transform:uppercase;background:rgba(255,125,10,.18);color:var(--acc);border-radius:4px;padding:2px 6px}
+.gup .gupres{color:var(--fg);font-weight:600}
+.gintro{font-size:12.5px;color:var(--mut);margin:0 0 12px;line-height:1.5;max-width:80ch}
 .gneed b{font-size:11px;color:var(--mut2);letter-spacing:.2px;display:block;margin-bottom:2px}
 .gq{font-size:12.5px;color:var(--acc);margin:0 0 4px}
 .gneed ul{margin:2px 0 0;padding-left:16px}

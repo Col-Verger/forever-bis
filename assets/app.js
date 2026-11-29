@@ -118,6 +118,9 @@ const STR = {
   guide_t05: { ru: 'Tier 0.5: четыре сдачи', en: 'Tier 0.5: four turn-ins' },
   guide_stage: { ru: 'Этап {n}', en: 'Stage {n}' },
   guide_gives: { ru: 'даёт', en: 'gives' },
+  guide_upgrade: { ru: 'Апгрейд', en: 'Upgrade' },
+  guide_t05_how: { ru: 'Tier 0.5 — это апгрейд: на каждом этапе базовая вещь Tier 0 сдаётся, а вместо неё приходит вещь этого комплекта. Ниже — что сдать и что получишь.', en: 'Tier 0.5 is an upgrade: at each stage you hand in a Tier 0 piece and get the piece of this set in return. Below: what to hand in and what you get.' },
+  guide_with: { ru: 'На этапе вместе сдают', en: 'Also handed in at this stage' },
   guide_gold: { ru: 'золота', en: 'gold' },
   guide_turnin_chip: { ru: 'сдача', en: 'turn-in' },
   guide_handin: { ru: 'Сдать', en: 'Hand in' },
@@ -1207,6 +1210,7 @@ function t05Block(c) {
   const src = G.tier05.source || {};
   return `<section class="gt05">
     <h3>${esc(T('guide_t05'))} · ${esc(c.set || '')}</h3>
+    <p class="gintro">${esc(T('guide_t05_how'))}</p>
     <ol class="gstages">${stages}</ol>
     <h4 class="gchaintitle">${esc(T('guide_chain').replace('{n}', String(steps.length)))}</h4>
     <div class="gchainwrap">${chain}</div>
@@ -1222,14 +1226,18 @@ function guideItem(slot, spec, it, c) {
   let body;
   if (stage) {
     const q = stage.quests.alliance || stage.quests.horde;
-    const needNames = (stage.need || []).map(nd => (lang() === 'ru' ? (nd.ru || nd.en) : nd.en)).join(', ');
+    const base = (stage.need || []).find(nd => nd.slot === slot);
+    const others = (stage.need || []).filter(nd => nd !== base);
+    const baseName = base ? (lang() === 'ru' ? (base.ru || base.en) : base.en) : '';
+    const otherNames = others.map(nd => (lang() === 'ru' ? (nd.ru || nd.en) : nd.en)).join(', ');
     const need = (stage.need || []).map(nd => {
       const nm = lang() === 'ru' ? (nd.ru || nd.en) : nd.en;
       const where = (lang() === 'ru' ? (nd.where_ru || []) : (nd.where_en || [])).join('; ');
       return `<li><a href="${esc(WH(nd.id))}" target="_blank" rel="noopener">${esc(nm)}</a> — ${esc(where)}</li>`;
     }).join('');
     body = `<div class="gstage">${esc(T('guide_stage').replace('{n}', stage.n))} · <a href="${esc(qLink(q))}" target="_blank" rel="noopener">${esc(qName(q))}</a></div>
-      ${needNames ? `<div class="gneed"><b>${esc(T('guide_handin'))}</b> ${esc(needNames)}</div>` : ''}
+      ${base ? `<div class="gup"><span class="gupbase"><a href="${esc(WH(base.id))}" target="_blank" rel="noopener">${esc(baseName)}</a></span><span class="garrow">→</span><span class="gupmid">${esc(T('guide_upgrade').toLowerCase())}</span><span class="garrow">→</span><span class="gupres">${esc(itemName(spec))}</span></div>` : ''}
+      ${otherNames ? `<div class="gneed"><b>${esc(T('guide_with'))}</b> ${esc(otherNames)}</div>` : ''}
       ${need ? `<div class="gneed"><b>${esc(T('guide_tier0'))}</b><ul>${need}</ul></div>` : ''}`;
   } else {
     const srcs = isT05(it) ? [T('guide_t05_generic')] : SRC(it);
