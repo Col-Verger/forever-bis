@@ -1,7 +1,7 @@
 {
  "pseudo": {
   "BlockValueMultiplier": 1,
-  "CastSpeedMultiplier": 1,
+  "CastSpeedMultiplier": 1.02,
   "DodgePercent": 10.6,
   "MainHandHitRating": 20,
   "MeleeCritPercent": 15.6,
@@ -18,7 +18,8 @@
   "SchoolHitPercentHoly": 7,
   "SchoolHitPercentNature": 7,
   "SchoolHitPercentShadow": 7,
-  "SpellCritPercent": 13.847999999999999,
+  "SpellCritPercent": 11.848,
+  "SpellHastePercent": 2.0000000000000018,
   "SpellHitPercent": 7
  },
  "sets": [],
@@ -29,7 +30,7 @@
   "ArmorNoMods": 385,
   "AttackPower": 60,
   "BonusArmor": 80,
-  "FireDamage": 31,
+  "FireDamage": 10,
   "FireResistance": 27,
   "FrostResistance": 27,
   "HealingPower": 458,
@@ -39,7 +40,7 @@
   "MP5": 56,
   "Mana": 6638.95,
   "NatureResistance": 42,
-  "ShadowDamage": 141,
+  "ShadowDamage": 162,
   "ShadowResistance": 30,
   "SpellDamage": 671,
   "SpellPiercing": 7,

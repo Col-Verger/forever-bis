@@ -4,16 +4,16 @@
   "BlockValueMultiplier": 1,
   "BlockValuePerStrength": 0.05,
   "CastSpeedMultiplier": 1,
-  "DodgePercent": 15.200000000000003,
+  "DodgePercent": 14.450000000000001,
   "ExpertisePercent": 4.3,
   "MainHandCritRating": 56,
   "MainHandDps": 43.54166666666667,
   "MainHandHitRating": 75,
-  "MeleeCritPercent": 28.200000000000003,
+  "MeleeCritPercent": 27.450000000000003,
   "MeleeHitPercent": 7.5,
   "MeleeSpeedMultiplier": 1,
   "ParryPercent": 11,
-  "RangedCritPercent": 23.200000000000003,
+  "RangedCritPercent": 22.450000000000003,
   "RangedCritRating": 56,
   "RangedCritSuppressionPercent": 4.8,
   "RangedHitPercent": 7.5,
@@ -30,28 +30,29 @@
   "SpellHitPercent": 7.5
  },
  "sets": [
-  "Battlegear of Heroism (2pc)"
+  "Battlegear of Heroism (2pc)",
+  "Battlegear of Heroism (4pc)"
  ],
  "stats": {
-  "Agility": 284,
+  "Agility": 269,
   "ArcaneResistance": 35,
-  "Armor": 7045,
+  "Armor": 7010,
   "ArmorNoMods": 385,
-  "AttackPower": 1282,
+  "AttackPower": 1284,
   "BlockValue": 96,
   "CritRating": 56,
   "DefenseRating": 25,
   "ExpertiseRating": 43,
   "FireResistance": 45,
   "FrostResistance": 35,
-  "Health": 5899,
+  "Health": 5929,
   "HitRating": 75,
   "Intellect": 47,
   "NatureResistance": 50,
   "RangedAttackPower": 46,
   "ShadowResistance": 35,
   "Spirit": 88,
-  "Stamina": 429,
-  "Strength": 407
+  "Stamina": 432,
+  "Strength": 408
  }
 }

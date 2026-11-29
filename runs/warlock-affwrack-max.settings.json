@@ -47,12 +47,12 @@
      "randomSuffix": 0
     },
     {
-     "id": 273940,
+     "id": 22342,
      "enchant": 2544,
      "randomSuffix": 0
     },
     {
-     "id": 11822,
+     "id": 273943,
      "enchant": 8492,
      "randomSuffix": 0
     },
@@ -174,7 +174,7 @@
     9264,
     6373
    ],
-   "mhWeaponImbueId": 13701,
+   "mhWeaponImbueId": 13603,
    "resourcePotId": 13444,
    "offensivePotId": 250937
   },

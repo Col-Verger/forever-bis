@@ -1,9 +1,9 @@
 {
  "builds": [
   {
-   "id": "priest-smite-max",
+   "id": "warlock-demo-fire-max",
    "status": "ok",
-   "value": 469.62,
+   "value": 989.38,
    "metric": "dps"
   }
  ]
