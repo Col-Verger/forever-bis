@@ -181,6 +181,7 @@ def stat_rows(prefix, data):
 
 DUNGEONS = {1584, 1583, 2017, 2057, 2557, 2100, 1477, 1176, 1337, 722, 491, 796, 209, 719, 721, 1581, 717, 2437, 718,
             16620, 16554, 16842, 17191, 16550, 16919, 16651}
+WING_RU, WING_EN = {}, {}
 BG_VENDORS = {'Samuel Hawke', 'Rutherford Twing', 'Kelm Hargunth', 'Illiyana Moonblaze', 'Grunnda Wolfheart',
               'Jekyll Flandring', 'Gaelden Hammersmith', 'Thanthaldis Snowgleam'}
 BG_REP = {509, 510}
@@ -240,13 +241,19 @@ def sources(it, zones, npcs, factions, tr):
                 add('World drop', 'Мировой дроп')
                 kinds.add('world')
             else:
+                z_en = zones.get(zid) or ''
+                z_ru = tr.zone(zid, z_en) if zid in zones else ''
+                wr = WING_RU.get(str(v.get('npcId')), '')
+                we = WING_EN.get(str(v.get('npcId')), '')
+                place_en = ', '.join(x for x in (z_en, we) if x)
+                place_ru = ', '.join(x for x in (z_ru, wr) if x)
                 if who.strip():
                     who_ru = tr.npc(v.get('npcId'), who.strip()) if v.get('npcId') else ('Треш' if who.strip() == 'Trash' else who.strip())
-                    add(f'Drop: {who.strip()}' + (f' ({zones[zid]})' if zid in zones else ''),
-                        f'Дроп: {who_ru}' + (f' ({tr.zone(zid, zones[zid])})' if zid in zones else ''))
+                    add(f'Drop: {who.strip()}' + (f' ({place_en})' if place_en else ''),
+                        f'Дроп: {who_ru}' + (f' ({place_ru})' if place_ru else ''))
                 else:
-                    add('Drop' + (f' ({zones[zid]})' if zid in zones else ''),
-                        'Дроп' + (f' ({tr.zone(zid, zones[zid])})' if zid in zones else ''))
+                    add('Drop' + (f' ({place_en})' if place_en else ''),
+                        'Дроп' + (f' ({place_ru})' if place_ru else ''))
                 kinds.add('dungeon' if zid in DUNGEONS else 'world')
         elif k == 'quest':
             if v.get('faction') == 1:
@@ -351,6 +358,11 @@ def main():
         return url
 
     db = json.load(open(os.path.join(a.forever, 'assets/database/db.json'), encoding='utf-8'))
+    wings_path = os.path.join(os.path.dirname(__file__), 'data', 'dungeon_wings.json')
+    if os.path.exists(wings_path):
+        wings = (json.load(open(wings_path, encoding='utf-8')).get('npcs') or {})
+        WING_RU.update({k: v.get('ru', '') for k, v in wings.items()})
+        WING_EN.update({k: v.get('en', '') for k, v in wings.items()})
     items = {it['id']: it for it in db['items']}
     zones = {z['id']: z['name'] for z in db['zones']}
     npcs = {n['id']: n for n in db.get('npcs', [])}

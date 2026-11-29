@@ -1,0 +1,272 @@
+{
+ "_source": {
+  "en": "Classic dungeon wings by boss (Stratholme live/undead, Blackrock Spire lower/upper, Dire Maul east/west/north)",
+  "ru": "Крылья классических подземелий по боссам (Стратхольм живая/нежить, НБ/ВБ Чёрной горы, Древнее Даларан восток/запад/север)"
+ },
+ "npcs": {
+  "10440": {
+   "zone": "stratholme",
+   "wing": "undead",
+   "ru": "нежить",
+   "en": "undead side"
+  },
+  "10437": {
+   "zone": "stratholme",
+   "wing": "undead",
+   "ru": "нежить",
+   "en": "undead side"
+  },
+  "10438": {
+   "zone": "stratholme",
+   "wing": "undead",
+   "ru": "нежить",
+   "en": "undead side"
+  },
+  "10436": {
+   "zone": "stratholme",
+   "wing": "undead",
+   "ru": "нежить",
+   "en": "undead side"
+  },
+  "10439": {
+   "zone": "stratholme",
+   "wing": "undead",
+   "ru": "нежить",
+   "en": "undead side"
+  },
+  "10809": {
+   "zone": "stratholme",
+   "wing": "undead",
+   "ru": "нежить",
+   "en": "undead side"
+  },
+  "10812": {
+   "zone": "stratholme",
+   "wing": "live",
+   "ru": "живая сторона",
+   "en": "live side"
+  },
+  "10997": {
+   "zone": "stratholme",
+   "wing": "live",
+   "ru": "живая сторона",
+   "en": "live side"
+  },
+  "10811": {
+   "zone": "stratholme",
+   "wing": "live",
+   "ru": "живая сторона",
+   "en": "live side"
+  },
+  "10435": {
+   "zone": "stratholme",
+   "wing": "live",
+   "ru": "живая сторона",
+   "en": "live side"
+  },
+  "11143": {
+   "zone": "stratholme",
+   "wing": "live",
+   "ru": "живая сторона",
+   "en": "live side"
+  },
+  "10558": {
+   "zone": "stratholme",
+   "wing": "live",
+   "ru": "живая сторона",
+   "en": "live side"
+  },
+  "10808": {
+   "zone": "stratholme",
+   "wing": "live",
+   "ru": "живая сторона",
+   "en": "live side"
+  },
+  "9196": {
+   "zone": "blackrock",
+   "wing": "lower",
+   "ru": "нижняя часть",
+   "en": "Lower Blackrock Spire"
+  },
+  "9237": {
+   "zone": "blackrock",
+   "wing": "lower",
+   "ru": "нижняя часть",
+   "en": "Lower Blackrock Spire"
+  },
+  "9236": {
+   "zone": "blackrock",
+   "wing": "lower",
+   "ru": "нижняя часть",
+   "en": "Lower Blackrock Spire"
+  },
+  "10596": {
+   "zone": "blackrock",
+   "wing": "lower",
+   "ru": "нижняя часть",
+   "en": "Lower Blackrock Spire"
+  },
+  "9736": {
+   "zone": "blackrock",
+   "wing": "lower",
+   "ru": "нижняя часть",
+   "en": "Lower Blackrock Spire"
+  },
+  "10268": {
+   "zone": "blackrock",
+   "wing": "lower",
+   "ru": "нижняя часть",
+   "en": "Lower Blackrock Spire"
+  },
+  "10584": {
+   "zone": "blackrock",
+   "wing": "lower",
+   "ru": "нижняя часть",
+   "en": "Lower Blackrock Spire"
+  },
+  "9568": {
+   "zone": "blackrock",
+   "wing": "lower",
+   "ru": "нижняя часть",
+   "en": "Lower Blackrock Spire"
+  },
+  "16080": {
+   "zone": "blackrock",
+   "wing": "lower",
+   "ru": "нижняя часть",
+   "en": "Lower Blackrock Spire"
+  },
+  "9596": {
+   "zone": "blackrock",
+   "wing": "lower",
+   "ru": "нижняя часть",
+   "en": "Lower Blackrock Spire"
+  },
+  "9816": {
+   "zone": "blackrock",
+   "wing": "upper",
+   "ru": "верхняя часть",
+   "en": "Upper Blackrock Spire"
+  },
+  "10264": {
+   "zone": "blackrock",
+   "wing": "upper",
+   "ru": "верхняя часть",
+   "en": "Upper Blackrock Spire"
+  },
+  "10509": {
+   "zone": "blackrock",
+   "wing": "upper",
+   "ru": "верхняя часть",
+   "en": "Upper Blackrock Spire"
+  },
+  "10899": {
+   "zone": "blackrock",
+   "wing": "upper",
+   "ru": "верхняя часть",
+   "en": "Upper Blackrock Spire"
+  },
+  "10429": {
+   "zone": "blackrock",
+   "wing": "upper",
+   "ru": "верхняя часть",
+   "en": "Upper Blackrock Spire"
+  },
+  "10430": {
+   "zone": "blackrock",
+   "wing": "upper",
+   "ru": "верхняя часть",
+   "en": "Upper Blackrock Spire"
+  },
+  "10363": {
+   "zone": "blackrock",
+   "wing": "upper",
+   "ru": "верхняя часть",
+   "en": "Upper Blackrock Spire"
+  },
+  "16042": {
+   "zone": "blackrock",
+   "wing": "upper",
+   "ru": "верхняя часть",
+   "en": "Upper Blackrock Spire"
+  },
+  "11492": {
+   "zone": "diremaul",
+   "wing": "east",
+   "ru": "восточное крыло",
+   "en": "East wing"
+  },
+  "11490": {
+   "zone": "diremaul",
+   "wing": "east",
+   "ru": "восточное крыло",
+   "en": "East wing"
+  },
+  "14327": {
+   "zone": "diremaul",
+   "wing": "east",
+   "ru": "восточное крыло",
+   "en": "East wing"
+  },
+  "16097": {
+   "zone": "diremaul",
+   "wing": "east",
+   "ru": "восточное крыло",
+   "en": "East wing"
+  },
+  "11496": {
+   "zone": "diremaul",
+   "wing": "west",
+   "ru": "западное крыло",
+   "en": "West wing"
+  },
+  "11489": {
+   "zone": "diremaul",
+   "wing": "west",
+   "ru": "западное крыло",
+   "en": "West wing"
+  },
+  "11487": {
+   "zone": "diremaul",
+   "wing": "west",
+   "ru": "западное крыло",
+   "en": "West wing"
+  },
+  "11488": {
+   "zone": "diremaul",
+   "wing": "west",
+   "ru": "западное крыло",
+   "en": "West wing"
+  },
+  "14506": {
+   "zone": "diremaul",
+   "wing": "west",
+   "ru": "западное крыло",
+   "en": "West wing"
+  },
+  "11486": {
+   "zone": "diremaul",
+   "wing": "west",
+   "ru": "западное крыло",
+   "en": "West wing"
+  },
+  "11501": {
+   "zone": "diremaul",
+   "wing": "north",
+   "ru": "северное крыло",
+   "en": "North wing"
+  },
+  "14325": {
+   "zone": "diremaul",
+   "wing": "north",
+   "ru": "северное крыло",
+   "en": "North wing"
+  },
+  "14326": {
+   "zone": "diremaul",
+   "wing": "north",
+   "ru": "северное крыло",
+   "en": "North wing"
+  }
+ }
+}
