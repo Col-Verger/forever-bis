@@ -226,7 +226,7 @@ def render_spec(G, ci, cls, sp, L, spec_dir):
         if t05 and t05 != 'generic':
             st, _ = t05
             need = ', '.join((nd.get('ru') or nd['en']) for nd in st.get('need') or [])
-            src = f'Tier 0.5, этап {st["n"]}: сдать {need} у Делианы или Моквара'
+            src = f'Tier 0.5, этап {st["n"]}: сдаются {need} у Делианы или Моквара'
             has_t05 = True
         elif t05 == 'generic':
             src = 'Tier 0.5: награда за цепочку четырёх сдач (Делиана / Моквар)'
