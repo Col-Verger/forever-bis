@@ -118,6 +118,9 @@ const STR = {
   guide_t05: { ru: 'Tier 0.5: четыре сдачи', en: 'Tier 0.5: four turn-ins' },
   guide_stage: { ru: 'Этап {n}', en: 'Stage {n}' },
   guide_gives: { ru: 'даёт', en: 'gives' },
+  guide_mats: { ru: 'Материалы', en: 'Reagents' },
+  guide_goal: { ru: 'Что делать', en: 'What to do' },
+  guide_price: { ru: 'Цена', en: 'Price' },
   guide_upgrade: { ru: 'Апгрейд', en: 'Upgrade' },
   guide_t05_how: { ru: 'Tier 0.5 — это апгрейд: на каждом этапе базовая вещь Tier 0 сдаётся, а вместо неё приходит вещь этого комплекта. Ниже — что сдать и что получишь.', en: 'Tier 0.5 is an upgrade: at each stage you hand in a Tier 0 piece and get the piece of this set in return. Below: what to hand in and what you get.' },
   guide_with: { ru: 'На этапе вместе сдают', en: 'Also handed in at this stage' },
@@ -1241,7 +1244,14 @@ function guideItem(slot, spec, it, c) {
       ${need ? `<div class="gneed"><b>${esc(T('guide_tier0'))}</b><ul>${need}</ul></div>` : ''}`;
   } else {
     const srcs = isT05(it) ? [T('guide_t05_generic')] : SRC(it);
-    body = `<ul class="gsrc">${srcs.map(s => `<li>${esc(s)}</li>`).join('')}</ul>`;
+    const ex = it.extras || {};
+    const mats = lang() === 'ru' ? (ex.mats_ru || ex.mats_en) : ex.mats_en;
+    const goal = lang() === 'ru' ? (ex.goal_ru || ex.goal_en) : ex.goal_en;
+    const where = lang() === 'ru' ? (ex.where_ru || ex.where_en) : ex.where_en;
+    body = `<ul class="gsrc">${srcs.map(s => `<li>${esc(s)}</li>`).join('')}</ul>
+      ${mats ? `<div class="gneed"><b>${esc(T('guide_mats'))}</b> ${esc(mats)}</div>` : ''}
+      ${goal ? `<div class="gneed"><b>${esc(T('guide_goal'))}</b> ${esc(goal)}</div>` : ''}
+      ${ex.price ? `<div class="gneed"><b>${esc(T('guide_price'))}</b> ${esc(String(ex.price))} Reals · ${esc(where || '')}</div>` : ''}`;
   }
   return `<article class="gitem">
     <div class="ghead"><img class="icon xs${it.q >= 3 ? ' q' + it.q : ''}" src="${ICON(it.icon)}" alt="" loading="lazy">

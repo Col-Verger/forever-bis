@@ -795,6 +795,13 @@ def main():
             'classes': classes_t05,
         }
 
+    # Per-item details for the guide: crafting reagents, quest goals, vendor prices.
+    # Generated once by tools/make_item_extras.py and committed; the daily build only reads it.
+    item_extras = {}
+    extras_path = os.path.join(os.path.dirname(__file__), 'data', 'item_extras.json')
+    if os.path.exists(extras_path):
+        item_extras = (json.load(open(extras_path, encoding='utf-8')).get('items') or {})
+
     def item_out(iid):
         """item_data plus the honest source line for a Tier 0.5 piece.
 
@@ -820,6 +827,9 @@ def main():
                 d['sources'] = ['Tier 0.5: reward from the four-stage quest chain (Deliana or Mokvar)']
                 d['sources_ru'] = ['Tier 0.5: награда за цепочку из четырёх сдач (Делиана или Моквар)']
             d['kinds'] = ['quest']
+        extra = item_extras.get(str(iid))
+        if extra:
+            d['extras'] = extra
         return d
 
     data = {
