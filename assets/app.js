@@ -121,6 +121,12 @@ const STR = {
   guide_mats: { ru: 'Материалы', en: 'Reagents' },
   guide_goal: { ru: 'Что делать', en: 'What to do' },
   guide_price: { ru: 'Цена', en: 'Price' },
+  guide_sum_t05: { ru: 'Tier 0.5', en: 'Tier 0.5' },
+  guide_sum_dungeon: { ru: 'Подземелья', en: 'Dungeons' },
+  guide_sum_craft: { ru: 'Крафт', en: 'Crafted' },
+  guide_sum_quest: { ru: 'Квесты', en: 'Quests' },
+  guide_sum_world: { ru: 'Мировой дроп', en: 'World drops' },
+  guide_sum_reals: { ru: 'Реалы', en: 'Reals' },
   guide_upgrade: { ru: 'Апгрейд', en: 'Upgrade' },
   guide_t05_how: { ru: 'Tier 0.5 — это апгрейд: на каждом этапе базовая вещь Tier 0 сдаётся, а вместо неё приходит вещь этого комплекта. Ниже — что сдать и что получишь.', en: 'Tier 0.5 is an upgrade: at each stage you hand in a Tier 0 piece and get the piece of this set in return. Below: what to hand in and what you get.' },
   guide_with: { ru: 'На этапе вместе сдают', en: 'Also handed in at this stage' },
@@ -1262,21 +1268,38 @@ function guideItem(slot, spec, it, c) {
 
 function renderGuide(sp, L) {
   const c = (G.tier05 && G.tier05.classes || {})[state.cls];
+  const counts = { t05: 0, dungeon: 0, quest: 0, craft: 0, world: 0, reals: 0 };
   const items = SLOT_ORDER.map(slot => {
     const spec = L.gear[slot];
     if (!spec || !spec[0]) return '';
     const it = item(spec[0]);
     if (!it) return '';
+    if (isT05(it)) counts.t05++;
+    else if ((it.kinds || []).includes('dungeon')) counts.dungeon++;
+    else if ((it.kinds || []).includes('quest')) counts.quest++;
+    else if ((it.kinds || []).includes('craft')) counts.craft++;
+    else if ((it.kinds || []).includes('world')) counts.world++;
+    const price = (it.extras || {}).price;
+    if (price) counts.reals += price;
     return guideItem(slot, spec, it, isT05(it) ? c : null);
   }).join('');
   const anyT05 = SLOT_ORDER.some(slot => {
     const spec = L.gear[slot];
     return spec && spec[0] && isT05(item(spec[0]));
   });
+  const chips = [
+    counts.t05 ? [T('guide_sum_t05'), counts.t05] : null,
+    counts.dungeon ? [T('guide_sum_dungeon'), counts.dungeon] : null,
+    counts.craft ? [T('guide_sum_craft'), counts.craft] : null,
+    counts.quest ? [T('guide_sum_quest'), counts.quest] : null,
+    counts.world ? [T('guide_sum_world'), counts.world] : null,
+    counts.reals ? [T('guide_sum_reals'), counts.reals] : null
+  ].filter(Boolean).map(([k, v]) => `<span>${esc(k)}: <b>${esc(String(v))}</b></span>`).join('');
   const mapNote = anyT05 && !c ? `<p class="small gnomap">${esc(T('guide_nomap'))}</p>` : '';
   $('plan').innerHTML = `${planHead(L)}
     ${c && anyT05 ? t05Block(c) : ''}
     ${mapNote}
+    ${chips ? `<div class="gsum">${chips}</div>` : ''}
     <h3 class="gtitle">${esc(T('guide_where'))}</h3>
     <div class="glist">${items}</div>`;
 }
