@@ -1,0 +1,80 @@
+{
+ "_source": {
+  "en": "wow-forever.gg dungeon pages (entrance FAQ and route) for build 1.60.1.71139, fetched 2026-11-30",
+  "ru": "Страницы подземелий wow-forever.gg (вход и маршрут) для сборки 1.60.1.71139, получено 30.11.2026"
+ },
+ "zones": {
+  "2017": {
+   "slug": "stratholme",
+   "entrance_en": "Eastern Plaguelands; the city fills the north-east corner. The main gate on the west wall opens on the live side, the service gate on the east wall on the undead side.",
+   "entrance_ru": "Восточные Чумные земли, город занимает северо-восточный угол. Западные главные ворота ведут на живую сторону, восточные служебные — на сторону нежити.",
+   "route_en": "Two dungeons in one ruined city: the Scarlet live side ends at Balnazzar; the undead side goes through three ziggurats to Ramstein and Baron Rivendare.",
+   "route_ru": "Два подземелья в одном городе: живая сторона Скарлета заканчивается Бальназаром; на стороне нежити три зиккурата ведут к Рамштайну и барону Ривендеру.",
+   "name_en": "Stratholme",
+   "name_ru": "Стратхольм"
+  },
+  "1583": {
+   "slug": "blackrock-spire",
+   "entrance_en": "Burning Steppes, inside Blackrock Mountain: climb to the Molten Span, up the long chain from the stone dwarf to the central platform, follow the ledge and jump down to the balcony with the portal.",
+   "entrance_ru": "Пылающие степи, внутри Чёрной горы: поднимись к Молтен-Спану, по длинной цепи от каменного дварфа к центральной площадке, пройди по уступу и спрыгни на балкон с порталом.",
+   "route_en": "Two halves from one entrance. Lower: ogres, trolls, spiders and worgs up to Overlord Wyrmthalak. Upper: Rend's gauntlet, the Beast and General Drakkisath.",
+   "route_ru": "Две половины из одного входа. Нижняя: огры, тролли, пауки и ворги до властелина Змейталака. Верхняя: арена Ренда, Зверь и генерал Драккисат.",
+   "name_en": "Blackrock Spire",
+   "name_ru": "Вершина Черной горы"
+  },
+  "2557": {
+   "slug": "dire-maul",
+   "entrance_en": "Feralas, the ruins in the centre; the door is in the courtyard between the wings. Camp Mojache lies to the east, Feathermoon Stronghold to the west.",
+   "entrance_ru": "Фералас, руины в центре; дверь во дворе между крыльями. Лагерь Моджаче на востоке, крепость Пернатой Луны на западе.",
+   "route_en": "Three wings off one courtyard: East has satyrs and Alzzin, West the Shen'dralar and Immol'thar, North the Gordok ogres and a king who rewards a clean run. The Crescent Key opens West and North.",
+   "route_ru": "Три крыла из одного двора: восток — сатиры и Алззин, запад — Шен'дралар и Бессмер'тер, север — огры Гордока и король, который награждает за чистый проход. Полумесячный ключ открывает запад и север.",
+   "name_en": "Dire Maul",
+   "name_ru": "Забытый Город"
+  },
+  "2057": {
+   "slug": "scholomance",
+   "entrance_en": "Western Plaguelands, on Caer Darrow island in the south-east. The gate is locked: a skeleton key from the Plaguelands chain, a Powerful Seaforium Charge or a rogue.",
+   "entrance_ru": "Западные Чумные земли, остров Каэр Дарроу на юго-востоке. Ворота заперты: ключ из чумной цепочки, мощный сефориевый заряд или рог плута.",
+   "route_en": "The school of necromancy in the crypts: locked gate, corpses that stand back up, a lich in the alchemy lab, six teachers whose deaths summon the headmaster, and the Tier 0 helm on Gandling.",
+   "route_ru": "Школа некромантии в склепах: запертые ворота, встающие трупы, лич в алхимической лаборатории, шесть учителей, чьи смерти вызывают ректора, и шлем Tier 0 на Гандлинге.",
+   "name_en": "Scholomance",
+   "name_ru": "Некроситет"
+  },
+  "1584": {
+   "slug": "blackrock-depths",
+   "entrance_en": "Searing Gorge, inside Blackrock Mountain between the Searing Gorge and the Burning Steppes; the door is on the Searing Gorge side, low in the mountain.",
+   "entrance_ru": "Знойные степи, внутри Чёрной горы между Знойными степями и Пылающими; дверь со стороны Знойных степей, низко в горе.",
+   "route_en": "The Dark Iron capital: a prison, an arena, a bar, a vault and the emperor at the end — the largest dungeon in the game.",
+   "route_ru": "Столица тёмных дварфов: тюрьма, арена, бар, хранилище и император в конце — самое большое подземелье в игре.",
+   "name_en": "Blackrock Depths",
+   "name_ru": "Глубины Черной горы"
+  },
+  "1477": {
+   "slug": "sunken-temple",
+   "entrance_en": "Swamp of Sorrows; the temple stands half-sunk in the lake in the middle. Swim to the stairs and walk down through the outer ruins to the portal. Nearest flight point: Stonard.",
+   "entrance_ru": "Болото Печали; храм полузатоплен в озере в центре. Плыви к лестнице и спускайся через внешние руины к порталу. Ближайшая точка полёта — Стонард.",
+   "route_en": "A ring of Atal'ai defenders, six shrines that summon a statue, four green drakes, two priests fought together and the dragon Eranikus at the bottom.",
+   "route_ru": "Кольцо защитников Атал'ай, шесть алтарей, вызывающих статую, четыре зелёных дракона, два жреца вместе и дракон Эраникус внизу.",
+   "name_en": "The Temple of Atal'Hakkar",
+   "name_ru": "Храм Атал'Хаккара"
+  },
+  "16554": {
+   "slug": "blackmaw-hold",
+   "entrance_en": "No marker in the data yet. Players report a furbolg tunnel in northern Azshara around 38.7, 33.4, with the portal at its far end near 35.0, 23.4.",
+   "entrance_ru": "Метки в данных пока нет. Игроки сообщают о тоннеле фурболгов в северной Азшаре примерно 38.7, 33.4, портал в его конце около 35.0, 23.4.",
+   "route_en": "A Blackmaw furbolg city behind a long sealed gate; five areas inside, among them Blackmaw Grove and Bonesnout's Thicket.",
+   "route_ru": "Город фурболгов Чёрной Пасти за длинными запертыми воротами; внутри пять зон, среди них Черночревная роща и чаща Костяного Рыла.",
+   "name_en": "Blackmaw Hold",
+   "name_ru": "Крепость Черночревов"
+  },
+  "16667": {
+   "slug": "the-shaper-s-terrace",
+   "entrance_en": "No marker in the data yet. Players report it on the northern hill above Marshal's Refuge, around 48.1, 6.1 in Un'Goro Crater; mounts work inside.",
+   "entrance_ru": "Метки в данных пока нет. Игроки сообщают о северном холме над Приютом Маршала, примерно 48.1, 6.1 в Кратере Ун'Горо; маунты внутри работают.",
+   "route_en": "A titan facility above Un'Goro: dinosaurs, tar pits and crystals; four bosses appear once a console gets its power crystals, Nanaya last.",
+   "route_ru": "Титаническое сооружение над Ун'Горо: динозавры, смоляные ямы и кристаллы; четыре босса появляются после питания консоли кристаллами, Наная последняя.",
+   "name_en": "The Shaper's Terrace",
+   "name_ru": "Терраса Создателя"
+  }
+ }
+}

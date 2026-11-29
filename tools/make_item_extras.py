@@ -12,6 +12,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
@@ -73,6 +74,46 @@ def quest_goal(j):
     return t[:260].strip()
 
 
+def www(url):
+    time.sleep(0.25)
+    req = urllib.request.Request(url, headers={
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36'})
+    return urllib.request.urlopen(req, timeout=25).read().decode('utf-8', 'replace')
+
+
+def quest_giver(qid):
+    """Giver, its coordinates and the required level from the Forever quest page."""
+    h = ''
+    for _ in range(2):
+        try:
+            h = www(f'https://wow-forever.gg/db/quests/{qid}/')
+            break
+        except Exception:
+            h = ''
+    if not h:
+        return {}
+    flat = ' '.join(re.sub(r'<[^>]+>', ' ', h).split())
+    m = re.search(r'Starts at\s*<a href="/db/npcs/(\d+)-[^"]*"[^>]*>([^<]+)</a>', h)
+    giver_en, npc_id = (m.group(2).strip(), m.group(1)) if m else ('', '')
+    if not giver_en:
+        m2 = re.search(r'Starts at(.{2,60}?)\s*,', flat)
+        giver_en = m2.group(1).strip() if m2 else ''
+    coords = ''
+    if giver_en:
+        mc = re.search(rf'Start\s+{re.escape(giver_en)}\s+(\d+\.\d+),\s*(\d+\.\d+)', flat)
+        if mc:
+            coords = f'{mc.group(1)}, {mc.group(2)}'
+    lvl = re.search(r'Requires level (\d+)', flat)
+    giver_ru = ''
+    if npc_id:
+        try:
+            giver_ru = tooltip('npc', npc_id, 'ru').get('name') or ''
+        except Exception:
+            giver_ru = ''
+    return {'giver_en': giver_en, 'giver_ru': giver_ru if giver_ru and not giver_ru.startswith('[') else '',
+            'giver_coords': coords, 'quest_level': int(lvl.group(1)) if lvl else 0}
+
+
 def main():
     data_js = os.path.join(ROOT, 'data.js')
     s = open(data_js, encoding='utf-8').read()
@@ -108,7 +149,9 @@ def main():
         if kind == 'craft':
             return iid, {'mats_en': reagents(en, ('Reagents:',)),
                          'mats_ru': reagents(ru, ('Ингредиенты:', 'Reagents:'))}
-        return iid, {'goal_en': quest_goal(en), 'goal_ru': quest_goal(ru)}
+        extra = {'goal_en': quest_goal(en), 'goal_ru': quest_goal(ru)}
+        extra.update(quest_giver(qid))
+        return iid, extra
 
     out = {}
     with ThreadPoolExecutor(max_workers=8) as ex:

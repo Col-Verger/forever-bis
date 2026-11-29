@@ -127,6 +127,12 @@ const STR = {
   guide_sum_quest: { ru: 'Квесты', en: 'Quests' },
   guide_sum_world: { ru: 'Мировой дроп', en: 'World drops' },
   guide_sum_reals: { ru: 'Реалы', en: 'Reals' },
+  guide_dungeons: { ru: 'Подземелья этого сета', en: 'Dungeons in this set' },
+  guide_entrance: { ru: 'Вход', en: 'Entrance' },
+  guide_route: { ru: 'Маршрут', en: 'Route' },
+  guide_alts: { ru: 'Альтернативы', en: 'Alternatives' },
+  guide_alt_delta: { ru: 'Δ к BiS', en: 'vs BiS' },
+  guide_giver: { ru: 'Выдаёт', en: 'Given by' },
   guide_upgrade: { ru: 'Апгрейд', en: 'Upgrade' },
   guide_t05_how: { ru: 'Tier 0.5 — это апгрейд: на каждом этапе базовая вещь Tier 0 сдаётся, а вместо неё приходит вещь этого комплекта. Ниже — что сдать и что получишь.', en: 'Tier 0.5 is an upgrade: at each stage you hand in a Tier 0 piece and get the piece of this set in return. Below: what to hand in and what you get.' },
   guide_with: { ru: 'На этапе вместе сдают', en: 'Also handed in at this stage' },
@@ -1229,7 +1235,7 @@ function t05Block(c) {
   </section>`;
 }
 
-function guideItem(slot, spec, it, c) {
+function guideItem(slot, spec, it, c, L) {
   const stageN = c ? ((G.tier05.slots || {})[slot] || 0) : 0;
   const stage = stageN ? (c.stages || []).find(x => x.n === stageN) : null;
   let body;
@@ -1254,16 +1260,35 @@ function guideItem(slot, spec, it, c) {
     const mats = lang() === 'ru' ? (ex.mats_ru || ex.mats_en) : ex.mats_en;
     const goal = lang() === 'ru' ? (ex.goal_ru || ex.goal_en) : ex.goal_en;
     const where = lang() === 'ru' ? (ex.where_ru || ex.where_en) : ex.where_en;
+    const giver = lang() === 'ru' ? (ex.giver_ru || ex.giver_en) : ex.giver_en;
     body = `<ul class="gsrc">${srcs.map(s => `<li>${esc(s)}</li>`).join('')}</ul>
       ${mats ? `<div class="gneed"><b>${esc(T('guide_mats'))}</b> ${esc(mats)}</div>` : ''}
       ${goal ? `<div class="gneed"><b>${esc(T('guide_goal'))}</b> ${esc(goal)}</div>` : ''}
+      ${giver ? `<div class="gneed"><b>${esc(T('guide_giver'))}</b> ${esc(giver)}${ex.giver_coords ? ` (${esc(ex.giver_coords)})` : ''}</div>` : ''}
       ${ex.price ? `<div class="gneed"><b>${esc(T('guide_price'))}</b> ${esc(String(ex.price))} Reals · ${esc(where || '')}</div>` : ''}`;
   }
+  const grp = L && (L.groups || []).find(g => g.id === slot);
+  const alts = grp ? (grp.rows || []).map(r => {
+    const mv = r.move[slot];
+    if (!mv || !mv[0] || String(mv[0]) === String(spec[0])) return null;
+    const ai = item(mv[0]);
+    if (!ai) return null;
+    return { spec: mv, it: ai, d: r.d, m: r.m };
+  }).filter(Boolean).slice(0, 4) : [];
+  const altsHtml = alts.length ? `<details class="galt">
+    <summary>${esc(T('guide_alts'))}: ${alts.length} · ${esc(T('guide_alt_delta'))}</summary>
+    <ul>${alts.map(a => {
+      const src = SRC(a.it)[0] || '';
+      return `<li><a href="${esc(WH(a.spec[0]))}" target="_blank" rel="noopener" style="${qc(a.it)}">${esc(itemName(a.spec))}</a>
+        <span class="galtd">${esc(a.d > 0 ? '+' : '')}${esc(a.d.toFixed(1))} ±${esc(a.m.toFixed(1))}</span>
+        ${src ? `<span class="galts">${esc(src)}</span>` : ''}</li>`;
+    }).join('')}</ul>
+  </details>` : '';
   return `<article class="gitem">
     <div class="ghead"><img class="icon xs${it.q >= 3 ? ' q' + it.q : ''}" src="${ICON(it.icon)}" alt="" loading="lazy">
       <a class="n" href="${esc(WH(spec[0]))}" target="_blank" rel="noopener" style="${qc(it)}" data-tip="${spec[0]}" data-sfx="${spec[2] || 0}">${esc(itemName(spec))}</a>
       <span class="pslot">${esc(slotLabel(slot))}</span></div>
-    ${body}</article>`;
+    ${body}${altsHtml}</article>`;
 }
 
 function renderGuide(sp, L) {
@@ -1281,7 +1306,7 @@ function renderGuide(sp, L) {
     else if ((it.kinds || []).includes('world')) counts.world++;
     const price = (it.extras || {}).price;
     if (price) counts.reals += price;
-    return guideItem(slot, spec, it, isT05(it) ? c : null);
+    return guideItem(slot, spec, it, isT05(it) ? c : null, L);
   }).join('');
   const anyT05 = SLOT_ORDER.some(slot => {
     const spec = L.gear[slot];
@@ -1295,11 +1320,30 @@ function renderGuide(sp, L) {
     counts.world ? [T('guide_sum_world'), counts.world] : null,
     counts.reals ? [T('guide_sum_reals'), counts.reals] : null
   ].filter(Boolean).map(([k, v]) => `<span>${esc(k)}: <b>${esc(String(v))}</b></span>`).join('');
+  const guides = G.dungeonGuides || {};
+  const dkeys = [...new Set(SLOT_ORDER.map(slot => {
+    const spec = L.gear[slot];
+    return spec && spec[0] && (item(spec[0]) || {}).dungeon;
+  }).filter(Boolean))];
+  const dblock = dkeys.length ? `<section class="gdun">
+    <h3 class="gtitle">${esc(T('guide_dungeons'))}</h3>
+    ${dkeys.map(k => {
+      const g = guides[k] || {};
+      const nm = lang() === 'ru' ? (g.name_ru || g.name_en) : (g.name_en || g.name_ru);
+      const ent = lang() === 'ru' ? (g.entrance_ru || g.entrance_en) : g.entrance_en;
+      const route = lang() === 'ru' ? (g.route_ru || g.route_en) : g.route_en;
+      return `<div class="gdcard"><div class="gdname">${esc(nm || k)}</div>
+        ${ent ? `<div class="gdline"><b>${esc(T('guide_entrance'))}</b> ${esc(ent)}</div>` : ''}
+        ${route ? `<div class="gdline"><b>${esc(T('guide_route'))}</b> ${esc(route)}</div>` : ''}
+      </div>`;
+    }).join('')}
+  </section>` : '';
   const mapNote = anyT05 && !c ? `<p class="small gnomap">${esc(T('guide_nomap'))}</p>` : '';
   $('plan').innerHTML = `${planHead(L)}
     ${c && anyT05 ? t05Block(c) : ''}
     ${mapNote}
     ${chips ? `<div class="gsum">${chips}</div>` : ''}
+    ${dblock}
     <h3 class="gtitle">${esc(T('guide_where'))}</h3>
     <div class="glist">${items}</div>`;
 }

@@ -542,6 +542,20 @@ details.localrun[open] summary{border-bottom:1px solid var(--line)}
 .gsum{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--mut);margin:2px 0 4px}
 .gsum span{white-space:nowrap}
 .gsum b{color:var(--fg);font-weight:700}
+.gdun{margin:14px 0 4px}
+.gdun .gtitle{margin:0 0 8px}
+.gdcard{border:1px solid var(--line);border-radius:10px;background:var(--bg2);padding:10px 12px;margin:0 0 8px}
+.gdname{font-weight:700;font-size:13px;margin-bottom:4px}
+.gdline{font-size:12.5px;line-height:1.45;color:var(--mut);margin-top:2px}
+.gdline b{color:var(--mut2);font-size:11px;letter-spacing:.2px;margin-right:4px}
+.galt{margin-top:8px;border-top:1px solid var(--line);padding-top:6px}
+.galt summary{cursor:pointer;font-size:11.5px;color:var(--mut2);font-weight:600}
+.galt ul{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-direction:column;gap:5px}
+.galt li{font-size:12px;line-height:1.45}
+.galt a{color:var(--fg);text-decoration:none}
+.galt a:hover{text-decoration:underline}
+.galt .galtd{color:var(--mut);margin-left:6px;white-space:nowrap}
+.galt .galts{display:block;color:var(--mut2);font-size:11.5px}
 .gnomap{margin:0 0 12px}
 @media (max-width:600px){
   .plantabs{display:flex;width:100%}

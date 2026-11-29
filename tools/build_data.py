@@ -814,6 +814,13 @@ def main():
     if os.path.exists(extras_path):
         item_extras = (json.load(open(extras_path, encoding='utf-8')).get('items') or {})
 
+    # Dungeon entrance/route notes (wow-forever.gg). Items point at their instance so the
+    # guide can show where to walk in and in which order the bosses come.
+    dungeon_guides = {}
+    guides_path = os.path.join(os.path.dirname(__file__), 'data', 'dungeon_guides.json')
+    if os.path.exists(guides_path):
+        dungeon_guides = (json.load(open(guides_path, encoding='utf-8')).get('zones') or {})
+
     def item_out(iid):
         """item_data plus the honest source line for a Tier 0.5 piece.
 
@@ -842,6 +849,11 @@ def main():
         extra = item_extras.get(str(iid))
         if extra:
             d['extras'] = extra
+        for src in it.get('sources') or []:
+            zid = (src.get('drop') or {}).get('zoneId')
+            if zid and str(zid) in dungeon_guides:
+                d['dungeon'] = str(zid)
+                break
         return d
 
     data = {
@@ -867,6 +879,7 @@ def main():
         'howto': howto,
         'method': method,
         'tier05': tier05,
+        'dungeonGuides': dungeon_guides,
     }
 
     with open(a.out, 'w', encoding='utf-8') as f:

@@ -6,7 +6,11 @@
  "items": {
   "12545": {
    "goal_en": "Return to Thrall!",
-   "goal_ru": "Вернитесь к Траллу."
+   "goal_ru": "Вернитесь к Траллу.",
+   "giver_en": "Princess Moira Bronzebeard",
+   "giver_ru": "Принцесса Мойра Бронзобород",
+   "giver_coords": "",
+   "quest_level": 48
   },
   "12618": {
    "mats_en": "Arcanite Bar (8), Enchanted Thorium Bar (24), Essence of Earth (4), Essence of Water (4), Huge Emerald (2), Azerothian Diamond (2)",
@@ -46,7 +50,11 @@
   },
   "12945": {
    "goal_en": "To forge the Legplates of the Chromatic Defier, you will be required to bring the following items to Jeziba the 'Sculptor': 1 Chromatic Carapace. 10 Brilliant Chromatic Scales. 10 Blood of Heroes. 5 Skin of Shadow.",
-   "goal_ru": "Джезиба 'Скульптор' может сковать ножные латы Всецветного воина, если вы принесете ему следующее: 1 всецветный панцирь. 10 сверкающих всецветных чешуек. 10 порций крови героев. 5 Шкур Тени."
+   "goal_ru": "Джезиба 'Скульптор' может сковать ножные латы Всецветного воина, если вы принесете ему следующее: 1 всецветный панцирь. 10 сверкающих всецветных чешуек. 10 порций крови героев. 5 Шкур Тени.",
+   "giver_en": "Catalogue of the Wayward",
+   "giver_ru": "",
+   "giver_coords": "39.3, 66.6",
+   "quest_level": 57
   },
   "13243": {
    "goal_en": "Open the Argent Hold and claim your reward.",
@@ -54,7 +62,11 @@
   },
   "13958": {
    "goal_en": "Slay Highlord Omokk, War Master Voone, and Overlord Wyrmthalak. Recover Important Blackrock Documents. Return to Warlord Goretooth in Kargath when the mission has been accomplished.",
-   "goal_ru": "Убейте вождя Омокка, воеводу Вуна и повелителя Змейталака. Найденные при них важные бумаги Черной горы доставьте полководцу Клинозубу в Каргат."
+   "goal_ru": "Убейте вождя Омокка, воеводу Вуна и повелителя Змейталака. Найденные при них важные бумаги Черной горы доставьте полководцу Клинозубу в Каргат.",
+   "giver_en": "",
+   "giver_ru": "",
+   "giver_coords": "",
+   "quest_level": 55
   },
   "13959": {
    "goal_en": "Slay Highlord Omokk, War Master Voone, and Overlord Wyrmthalak. Recover Important Blackrock Documents. Return to Warlord Goretooth in Kargath when the mission has been accomplished.",
