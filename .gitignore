@@ -6,6 +6,8 @@ wowsimcli.*
 __pycache__/
 *.pyc
 .tmp/
+.tmpdata/
+.tmppages/
 runs_ci/
 runs_ci/
 linkhash.exe
