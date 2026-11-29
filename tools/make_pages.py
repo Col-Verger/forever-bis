@@ -157,10 +157,10 @@ def t05_block(G, cls_id):
     if not c:
         return ''
     npcs = t.get('npcs') or {}
-    a, h = npcs.get('alliance') or {}, npcs.get('horde') or {}
     rows = []
     for st in c.get('stages') or []:
-        q = (st.get('quests') or {}).get('alliance') or {}
+        quests = st.get('quests') or {}
+        q = quests.get('alliance') or quests.get('horde') or {}
         need = ', '.join((nd.get('ru') or nd['en']) for nd in st.get('need') or [])
         drops = '; '.join(
             f'{esc(nd.get("ru") or nd["en"])} — {esc("; ".join(nd.get("where_ru") or []))}'
@@ -174,10 +174,17 @@ def t05_block(G, cls_id):
             + '</li>'
         )
     src = t.get('source') or {}
+    facs = [f for f in ('alliance', 'horde')
+            if any((st.get('quests') or {}).get(f) for st in c.get('stages') or [])]
+    npc_bits = []
+    for f in facs:
+        np = npcs.get(f) or {}
+        npc_bits.append(f"{esc(np.get('ru_gen') or np.get('ru') or f)} ({esc(np.get('zone_ru') or '')}"
+                        f"{', ' + esc(np.get('coords')) if np.get('coords') else ''})")
+    who = ' или у '.join(npc_bits) if npc_bits else 'Делианы или Моквара'
     return f"""
 <h2>Как получить Tier 0.5</h2>
-<p class="lede">Четыре сдачи у {esc(a.get('ru_gen') or a.get('ru') or 'Делианы')} ({esc(a.get('zone_ru') or 'Стальгорн')}{', ' + esc(a.get('coords')) if a.get('coords') else ''})
-или у {esc(h.get('ru_gen') or h.get('ru') or 'Моквара')} ({esc(h.get('zone_ru') or 'Оргриммар')}{', ' + esc(h.get('coords')) if h.get('coords') else ''}).
+<p class="lede">Четыре сдачи у {who}.
 Каждый этап забирает вещи Tier 0 и отдаёт версию предмета под ваш спек.</p>
 <ol class="t05">{''.join(rows)}</ol>
 <p class="note">Источник цепочки: {esc(src.get('ru') or 'Wowhead Forever')}.</p>

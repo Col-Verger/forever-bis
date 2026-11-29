@@ -731,6 +731,8 @@ def main():
                     tier0.setdefault(sn, {})[slot] = iid
 
         def q_data(qid):
+            if not qid:
+                return None
             q = quests.get(str(qid)) or {}
             return {'id': qid, 'en': q.get('en') or '', 'ru': q.get('ru') or '',
                     'req_en': q.get('req_en') or '', 'req_ru': q.get('req_ru') or ''}
@@ -750,19 +752,28 @@ def main():
         for cid, qs in (raw.get('classes') or {}).items():
             cset = qs.get('set') or ''
             t0set = sets.get(cset, '')
+
+            def cls_quest(fac, n):
+                lst = qs.get(fac) or []
+                return lst[n - 1] if 0 <= n - 1 < len(lst) else None
+
             stages = []
             for st in raw.get('stages') or []:
                 n = st['n']
                 stages.append({
                     'n': n, 'slots': st.get('slots') or [], 'gold': st.get('gold') or 0,
-                    'quests': {'alliance': q_data(qs['alliance'][n - 1]),
-                               'horde': q_data(qs['horde'][n - 1])},
+                    'quests': {'alliance': q_data(cls_quest('alliance', n)),
+                               'horde': q_data(cls_quest('horde', n))},
                     'need': [x for x in (need(s, t0set) for s in st.get('slots') or []) if x],
                 })
             chain = []
             for row in raw.get('chain') or []:
-                if row.get('a') or row.get('h'):
-                    chain.append({'stage': row['stage'], 'turnin': bool(row.get('turnin')),
+                if row.get('turnin'):
+                    chain.append({'stage': row['stage'], 'turnin': True,
+                                  'alliance': q_data(cls_quest('alliance', row['stage'])),
+                                  'horde': q_data(cls_quest('horde', row['stage']))})
+                elif row.get('a') or row.get('h'):
+                    chain.append({'stage': row['stage'], 'turnin': False,
                                   'alliance': q_data(row['a']) if row.get('a') else None,
                                   'horde': q_data(row['h']) if row.get('h') else None})
                 else:

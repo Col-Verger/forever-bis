@@ -24,7 +24,7 @@ OUT = os.path.join(ROOT, 'tools', 'data', 'tier05.json')
 # names the turn-in NPC (Deliana in Ironforge, Mokvar in Orgrimmar).
 CHAIN = [
     # stage 1: turn in the bracers, then build the Ghost Revealer
-    {'stage': 1, 'a': 84149, 'h': 84157, 'turnin': True},
+    {'stage': 1, 'turnin': True},
     {'stage': 1, 'id': 8922},
     {'stage': 1, 'id': 8921},
     {'stage': 1, 'id': 8924},
@@ -32,7 +32,7 @@ CHAIN = [
     {'stage': 1, 'id': 8928},
     {'stage': 1, 'a': 8977, 'h': 8978},
     # stage 2: turn in the belt and gloves
-    {'stage': 2, 'a': 84165, 'h': 84173, 'turnin': True},
+    {'stage': 2, 'turnin': True},
     # stage 3: Anthion, Dire Maul, the Ring of Law
     {'stage': 3, 'id': 8929},
     {'stage': 3, 'id': 8945},
@@ -42,7 +42,7 @@ CHAIN = [
     {'stage': 3, 'id': 8949},
     {'stage': 3, 'id': 8950},
     {'stage': 3, 'id': 9015},
-    {'stage': 3, 'a': 84181, 'h': 84189, 'turnin': True},
+    {'stage': 3, 'turnin': True},
     # stage 4: Bodley, the amulet, Lord Valthalak
     {'stage': 4, 'id': 8960},
     {'stage': 4, 'id': 8961},
@@ -55,7 +55,7 @@ CHAIN = [
     {'stage': 4, 'id': 8995},
     {'stage': 4, 'id': 8996},
     {'stage': 4, 'id': 8997},
-    {'stage': 4, 'a': 84197, 'h': 84205, 'turnin': True},
+    {'stage': 4, 'turnin': True},
 ]
 
 STAGES = [
@@ -78,20 +78,34 @@ SETS = {
     'Feralheart Raiment': 'Wildheart Raiment',
     'Beastmaster Armor': 'Beaststalker Armor',
     'Soulforge Armor': 'Lightforge Armor',
-    'Vestments of the Virtuous': 'Devout Raiment',
+    'Vestments of the Virtuous': 'Vestments of the Devout',
     'Darkmantle Armor': 'Shadowcraft Armor',
     'The Five Thunders': 'The Elements',
     'Deathmist Raiment': 'Dreadmist Raiment',
-    'Battlegear of Heroism': 'Valor Armor',
+    'Battlegear of Heroism': 'Battlegear of Valor',
 }
 
-# Class turn-in quests, in stage order. Only the classes that have been read from
-# the tooltips are listed; a class missing here simply gets no chain block until
-# its four quest ids are added.
-CLASSES = {
-    'mage': {'set': "Sorcerer's Regalia",
-             'alliance': [84149, 84165, 84181, 84197], 'horde': [84157, 84173, 84189, 84205]},
+# Class turn-in quests are discovered from the tooltips: every class has four of them,
+# and the requirement text names that class's Tier 0 pieces. Paladin has no Horde
+# version and shaman no Alliance version, exactly like the original game.
+CLASS_SETS = {
+    'druid': ('Feralheart Raiment', 'Wildheart'),
+    'hunter': ('Beastmaster Armor', 'Beaststalker'),
+    'mage': ("Sorcerer's Regalia", 'Magister'),
+    'paladin': ('Soulforge Armor', 'Lightforge'),
+    'priest': ('Vestments of the Virtuous', 'Devout'),
+    'rogue': ('Darkmantle Armor', 'Shadowcraft'),
+    'shaman': ('The Five Thunders', 'Elements'),
+    'warlock': ('Deathmist Raiment', 'Dreadmist'),
+    'warrior': ('Battlegear of Heroism', 'Valor'),
 }
+STAGE_NAMES = {
+    'An Earnest Proposition': 1,
+    'Just Compensation': 2,
+    "Anthion's Parting Words": 3,
+    'Saving the Best for Last': 4,
+}
+QUEST_RANGE = range(84140, 84215)
 
 NOTES = [
     {'en': 'Every quest is level 60. The turn-ins are Deliana at the High Seat in Ironforge '
@@ -152,15 +166,70 @@ def req_text(text):
     return text[i + len('Requirements:'):].strip(' -') if i >= 0 else ''
 
 
+def derive_req(text):
+    """Some Forever tooltips list no Requirements block: read the turn-in sentence."""
+    m = re.search(r'(?:your|the)\s+(.+?)\.\s*$', text)
+    if not m:
+        return ''
+    body = m.group(1)
+    if ' and ' not in body:
+        return ''
+    parts = [p.strip() for p in body.split(' and ')]
+    return ' - '.join(p for p in parts if p)
+
+
+def tooltip_cached(kind, i, loc='en', cache={}):
+    key = (kind, i, loc)
+    if key not in cache:
+        cache[key] = tooltip(kind, i, loc)
+    return cache[key]
+
+
+def discover_classes():
+    """Find each class's four turn-in quests by their requirement text."""
+    found = {}
+    for qid in QUEST_RANGE:
+        try:
+            j = tooltip_cached('quest', qid)
+        except Exception:
+            continue
+        stage = STAGE_NAMES.get(j.get('name') or '')
+        if not stage:
+            continue
+        text = plain(j.get('tooltip'))
+        cls = next((c for c, (_, kw) in CLASS_SETS.items() if kw in text), None)
+        if not cls:
+            continue
+        if 'Deliana' in text or 'Ironforge' in text:
+            fac = 'alliance'
+        elif 'Mokvar' in text or 'Orgimmar' in text or 'Orgrimmar' in text:
+            fac = 'horde'
+        else:
+            continue
+        found.setdefault(cls, {}).setdefault(fac, {})[stage] = qid
+    return found
+
+
 def main():
-    ids = set()
-    for row in CHAIN:
-        for key in ('id', 'a', 'h'):
-            if row.get(key):
-                ids.add(row[key])
+    found = discover_classes()
+    classes = {}
+    for cls, (set_name, _) in CLASS_SETS.items():
+        row = found.get(cls, {})
+        a = row.get('alliance') or {}
+        h = row.get('horde') or {}
+        classes[cls] = {'set': set_name,
+                        'alliance': [a.get(i) for i in (1, 2, 3, 4)],
+                        'horde': [h.get(i) for i in (1, 2, 3, 4)]}
+        if len(a) != 4 and len(h) != 4:
+            print(f'!! {cls}: incomplete mapping A={sorted(a)} H={sorted(h)}')
+        print(f"{cls:8} A={classes[cls]['alliance']} H={classes[cls]['horde']}")
+
+    ids = {row[k] for row in CHAIN for k in ('id', 'a', 'h') if row.get(k)}
+    for row in classes.values():
+        ids.update(i for i in (row['alliance'] or []) + (row['horde'] or []) if i)
     quests = {}
     for qid in sorted(ids):
-        en, ru = tooltip('quest', qid), tooltip('quest', qid, 'ru')
+        en, ru = tooltip_cached('quest', qid), tooltip_cached('quest', qid, 'ru')
         t_en, t_ru = plain(en.get('tooltip')), plain(ru.get('tooltip'))
         name_ru = ru.get('name') or ''
         if name_ru.startswith('['):
@@ -168,26 +237,23 @@ def main():
         quests[str(qid)] = {
             'en': en.get('name') or '',
             'ru': name_ru,
-            'req_en': req_text(t_en),
+            'req_en': req_text(t_en) or derive_req(t_en),
             'req_ru': req_text(t_ru),
             'text_en': t_en.split('Requirements:')[0].strip(),
             'text_ru': t_ru.split('Requirements:')[0].strip(),
         }
-        print(qid, quests[str(qid)]['en'], '|', quests[str(qid)]['ru'])
 
     for st in STAGES:
-        q = CLASSES.get('mage')
-        st['quest'] = {'alliance': q['alliance'][st['n'] - 1], 'horde': q['horde'][st['n'] - 1]}
         st['npc'] = NPCS
 
     data = {
         '_source': {'en': SRC_EN, 'ru': SRC_RU},
-        '_fetched': '2026-11-29',
+        '_fetched': '2026-11-30',
         'sets': SETS,
         'stages': STAGES,
         'chain': CHAIN,
         'quests': quests,
-        'classes': CLASSES,
+        'classes': classes,
         'notes': NOTES,
     }
     os.makedirs(os.path.dirname(OUT), exist_ok=True)

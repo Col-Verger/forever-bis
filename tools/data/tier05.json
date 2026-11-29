@@ -3,17 +3,17 @@
   "en": "Wowhead Forever tooltips (nether.wowhead.com/forever/tooltip/quest/<id>) and the ConquestCapped Tier 0.5 questline guide, updated 2026-11-27",
   "ru": "Подсказки Wowhead Forever (nether.wowhead.com/forever/tooltip/quest/<id>) и гайд ConquestCapped по цепочке Tier 0.5 от 27.11.2026"
  },
- "_fetched": "2026-11-29",
+ "_fetched": "2026-11-30",
  "sets": {
   "Sorcerer's Regalia": "Magister's Regalia",
   "Feralheart Raiment": "Wildheart Raiment",
   "Beastmaster Armor": "Beaststalker Armor",
   "Soulforge Armor": "Lightforge Armor",
-  "Vestments of the Virtuous": "Devout Raiment",
+  "Vestments of the Virtuous": "Vestments of the Devout",
   "Darkmantle Armor": "Shadowcraft Armor",
   "The Five Thunders": "The Elements",
   "Deathmist Raiment": "Dreadmist Raiment",
-  "Battlegear of Heroism": "Valor Armor"
+  "Battlegear of Heroism": "Battlegear of Valor"
  },
  "stages": [
   {
@@ -22,26 +22,22 @@
     "wrist"
    ],
    "gold": 20,
-   "quest": {
-    "alliance": 84149,
-    "horde": 84157
-   },
    "npc": {
     "alliance": {
      "en": "Deliana",
      "ru": "Делиана",
+     "ru_gen": "Делианы",
      "zone_en": "Ironforge",
      "zone_ru": "Стальгорн",
-     "coords": "43.5, 52.6",
-     "ru_gen": "Делианы"
+     "coords": "43.5, 52.6"
     },
     "horde": {
      "en": "Mokvar",
      "ru": "Моквар",
+     "ru_gen": "Моквара",
      "zone_en": "Orgrimmar",
      "zone_ru": "Оргриммар",
-     "coords": "35.0, 38.3",
-     "ru_gen": "Моквара"
+     "coords": "35.0, 38.3"
     }
    }
   },
@@ -51,14 +47,11 @@
     "waist",
     "hands"
    ],
-   "quest": {
-    "alliance": 84165,
-    "horde": 84173
-   },
    "npc": {
     "alliance": {
      "en": "Deliana",
      "ru": "Делиана",
+     "ru_gen": "Делианы",
      "zone_en": "Ironforge",
      "zone_ru": "Стальгорн",
      "coords": "43.5, 52.6"
@@ -66,6 +59,7 @@
     "horde": {
      "en": "Mokvar",
      "ru": "Моквар",
+     "ru_gen": "Моквара",
      "zone_en": "Orgrimmar",
      "zone_ru": "Оргриммар",
      "coords": "35.0, 38.3"
@@ -79,14 +73,11 @@
     "legs",
     "shoulder"
    ],
-   "quest": {
-    "alliance": 84181,
-    "horde": 84189
-   },
    "npc": {
     "alliance": {
      "en": "Deliana",
      "ru": "Делиана",
+     "ru_gen": "Делианы",
      "zone_en": "Ironforge",
      "zone_ru": "Стальгорн",
      "coords": "43.5, 52.6"
@@ -94,6 +85,7 @@
     "horde": {
      "en": "Mokvar",
      "ru": "Моквар",
+     "ru_gen": "Моквара",
      "zone_en": "Orgrimmar",
      "zone_ru": "Оргриммар",
      "coords": "35.0, 38.3"
@@ -106,14 +98,11 @@
     "head",
     "chest"
    ],
-   "quest": {
-    "alliance": 84197,
-    "horde": 84205
-   },
    "npc": {
     "alliance": {
      "en": "Deliana",
      "ru": "Делиана",
+     "ru_gen": "Делианы",
      "zone_en": "Ironforge",
      "zone_ru": "Стальгорн",
      "coords": "43.5, 52.6"
@@ -121,6 +110,7 @@
     "horde": {
      "en": "Mokvar",
      "ru": "Моквар",
+     "ru_gen": "Моквара",
      "zone_en": "Orgrimmar",
      "zone_ru": "Оргриммар",
      "coords": "35.0, 38.3"
@@ -131,8 +121,6 @@
  "chain": [
   {
    "stage": 1,
-   "a": 84149,
-   "h": 84157,
    "turnin": true
   },
   {
@@ -162,8 +150,6 @@
   },
   {
    "stage": 2,
-   "a": 84165,
-   "h": 84173,
    "turnin": true
   },
   {
@@ -200,8 +186,6 @@
   },
   {
    "stage": 3,
-   "a": 84181,
-   "h": 84189,
    "turnin": true
   },
   {
@@ -250,8 +234,6 @@
   },
   {
    "stage": 4,
-   "a": 84197,
-   "h": 84205,
    "turnin": true
   }
  ],
@@ -299,7 +281,7 @@
   "8929": {
    "en": "In Search of Anthion",
    "ru": "В поисках Антиона",
-   "req_en": "",
+   "req_en": "Extra-Dimensional Ghost Revealer at the entrance to Stratholme - speak with the ghost of Anthion Harmon",
    "req_ru": "",
    "text_en": "In Search of Anthion Use the Extra-Dimensional Ghost Revealer at the entrance to Stratholme and speak with the ghost of Anthion Harmon.",
    "text_ru": "В поисках Антиона Используйте спектральный сканер иных измерений на входе в Стратхольм и поговорите с духом Антиона Хармона."
@@ -464,6 +446,22 @@
    "text_en": "The Challenge Level 60 Travel to the Ring of the Law in Blackrock Depths and place the Banner of Provocation in its center as you are sentenced by High Justice Grimstone. Slay Theldren and his gladiators and return to Anthion Harmon in the Eastern Plaguelands with the first piece of Lord Valthalak's amulet.",
    "text_ru": "Вызов Level 60 Войдите в Зал Правосудия в Глубинах Черной горы, выслушайте приговор верховного судьи Мрачнокамня и вонзите знамя Вызова в центр круга. Убейте Телдрена и его гладиаторов, после чего вернитесь к Антиону Хармону в Восточные Чумные земли с первой частью амулета Лорда Вальтхалака."
   },
+  "84147": {
+   "en": "An Earnest Proposition",
+   "ru": "Серьезное предложение",
+   "req_en": "Winterspring Blood Sample x 15 - Wildheart Bracers - Money: 20",
+   "req_ru": "Образец крови из Зимних Ключей x 15 - Наручи Буйного сердца - Деньги: 20",
+   "text_en": "An Earnest Proposition Level 60 Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Wildheart Bracers to Deliana in Ironforge.",
+   "text_ru": "Серьезное предложение Level 60 Добудьте 15 порций крови животных Зимних Ключей и 20 золотых монет и отдайте их вместе с наручами дикого сердца Делиане в Стальгорне."
+  },
+  "84148": {
+   "en": "An Earnest Proposition",
+   "ru": "Серьезное предложение",
+   "req_en": "Winterspring Blood Sample x 15 - Beaststalker's Bindings - Money: 20",
+   "req_ru": "Образец крови из Зимних Ключей x 15 - Наручники загонщика - Деньги: 20",
+   "text_en": "An Earnest Proposition Level 60 Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Beaststalker's Bindings to Deliana in Ironforge.",
+   "text_ru": "Серьезное предложение Level 60 Добудьте 15 порций крови животных Зимних Ключей и 20 золотых и отдайте их вместе с наручниками загонщика Делиане в Стальгорне."
+  },
   "84149": {
    "en": "An Earnest Proposition",
    "ru": "Серьезное предложение",
@@ -471,6 +469,62 @@
    "req_ru": "Образец крови из Зимних Ключей x 15 - Наручники Магистра - Деньги: 20",
    "text_en": "An Earnest Proposition Level 60 Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Magister's Bindings to Deliana in Ironforge.",
    "text_ru": "Серьезное предложение Level 60 Добудьте 15 порций крови животных Зимних Ключей и 20 золотых монет и отдайте их вместе с наручниками Магистра Делиане в Стальгорне."
+  },
+  "84150": {
+   "en": "An Earnest Proposition",
+   "ru": "Серьезное предложение",
+   "req_en": "Winterspring Blood Sample x 15 - Lightforge Bracers - Money: 20",
+   "req_ru": "Образец крови из Зимних Ключей x 15 - Наручи из светлостали - Деньги: 20",
+   "text_en": "An Earnest Proposition Level 60 Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Lightforge Bracers to Deliana in Ironforge.",
+   "text_ru": "Серьезное предложение Level 60 Добудьте 15 порций крови животных Зимних Ключей и 20 золотых и отдайте их вместе с наручами из светлостали Делиане в Стальгорне."
+  },
+  "84151": {
+   "en": "An Earnest Proposition",
+   "ru": "Серьезное предложение",
+   "req_en": "Winterspring Blood Sample x 15 - Devout Bracers - Money: 20",
+   "req_ru": "Образец крови из Зимних Ключей x 15 - Наручи Преданности - Деньги: 20",
+   "text_en": "An Earnest Proposition Level 60 Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with 1 set of Devout Bracers to Deliana in Ironforge.",
+   "text_ru": "Серьезное предложение Level 60 Добудьте 15 порций крови животных Зимних Ключей и 20 золотых и отдайте их вместе с наручами преданности Делиане в Стальгорне."
+  },
+  "84152": {
+   "en": "An Earnest Proposition",
+   "ru": "Серьезное предложение",
+   "req_en": "Winterspring Blood Sample x 15 - Shadowcraft Bracers - Money: 20",
+   "req_ru": "Образец крови из Зимних Ключей x 15 - Наручи Незаметности - Деньги: 20",
+   "text_en": "An Earnest Proposition Level 60 Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Shadowcraft Bracers to Deliana in Ironforge.",
+   "text_ru": "Серьезное предложение Level 60 Добудьте 15 порций крови животных Зимних Ключей и 20 золотых монет и отдайте их вместе с наручами незаметности Делиане в Стальгорне."
+  },
+  "84153": {
+   "en": "An Earnest Proposition",
+   "ru": "Серьезное предложение",
+   "req_en": "Winterspring Blood Sample x 15 - Dreadmist Bracers - Money: 20",
+   "req_ru": "Образец крови из Зимних Ключей x 15 - Наручи Багрового Тумана - Деньги: 20",
+   "text_en": "An Earnest Proposition Level 60 Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Dreadmist Bracers to Deliana in Ironforge.",
+   "text_ru": "Серьезное предложение Level 60 Добудьте 15 порций крови животных Зимних Ключей и 20 золотых монет и отдайте их вместе с наручами Багрового Тумана Делиане в Стальгорне."
+  },
+  "84154": {
+   "en": "An Earnest Proposition",
+   "ru": "Серьезное предложение",
+   "req_en": "Winterspring Blood Sample x 15 - Bracers of Valor - Money: 20",
+   "req_ru": "Образец крови из Зимних Ключей x 15 - Наручи Доблести - Деньги: 20",
+   "text_en": "An Earnest Proposition Level 60 Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Bracers of Valor to Deliana in Ironforge.",
+   "text_ru": "Серьезное предложение Level 60 Добудьте 15 порций крови животных Зимних Ключей и 20 золотых монет и отдайте их вместе с наручами доблести Делиане в Стальгорне."
+  },
+  "84155": {
+   "en": "An Earnest Proposition",
+   "ru": "Серьезное предложение",
+   "req_en": "Silithus Venom Sample x 15 - Wildheart Bracers - Money: 20",
+   "req_ru": "Образец яда силитида x 15 - Наручи Буйного сердца - Деньги: 20",
+   "text_en": "An Earnest Proposition Level 60 Acquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Wildheart Bracers to Mokvar in Orgrimmar.",
+   "text_ru": "Серьезное предложение Level 60 Добудьте 15 порций яда силитида и 20 золотых и принесите их вместе с наручами дикого сердца Моквару в Оргриммар."
+  },
+  "84156": {
+   "en": "An Earnest Proposition",
+   "ru": "Серьезное предложение",
+   "req_en": "Silithus Venom Sample x 15 - Beaststalker's Bindings - Money: 20",
+   "req_ru": "Образец яда силитида x 15 - Наручники загонщика - Деньги: 20",
+   "text_en": "An Earnest Proposition Level 60 Acquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Beaststalker's Bindings to Mokvar in Orgrimmar.",
+   "text_ru": "Серьезное предложение Level 60 Добудьте 15 порций яда силитида и 20 золотых и принесите их вместе с наручниками загонщика Моквару в Оргриммар."
   },
   "84157": {
    "en": "An Earnest Proposition",
@@ -480,6 +534,62 @@
    "text_en": "An Earnest Proposition Level 60 Acquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Magister's Bindings to Mokvar in Orgrimmar.",
    "text_ru": "Серьезное предложение Level 60 Добудьте 15 порций яда силитида и 20 золотых и принесите их вместе с наручниками Магистра Моквару в Оргриммар."
   },
+  "84158": {
+   "en": "An Earnest Proposition",
+   "ru": "Серьезное предложение",
+   "req_en": "Silithus Venom Sample x 15 - Devout Bracers - Money: 20",
+   "req_ru": "Образец яда силитида x 15 - Наручи Преданности - Деньги: 20",
+   "text_en": "An Earnest Proposition Level 60 Acquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Devout Bracers to Mokvar in Orgrimmar.",
+   "text_ru": "Серьезное предложение Level 60 Добудьте 15 порций яда силитида и 20 золотых и принесите их вместе с наручами преданности Моквару в Оргриммар."
+  },
+  "84159": {
+   "en": "An Earnest Proposition",
+   "ru": "Серьезное предложение",
+   "req_en": "Silithus Venom Sample x 15 - Shadowcraft Bracers - Money: 20",
+   "req_ru": "Образец яда силитида x 15 - Наручи Незаметности - Деньги: 20",
+   "text_en": "An Earnest Proposition Level 60 Acquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Shadowcraft Bracers to Mokvar in Orgrimmar.",
+   "text_ru": "Серьезное предложение Level 60 Добудьте 15 порций яда силитида и 20 золотых и принесите их вместе с наручами незаметности Моквару в Оргриммар."
+  },
+  "84160": {
+   "en": "An Earnest Proposition",
+   "ru": "Серьезное предложение",
+   "req_en": "Silithus Venom Sample x 15 - Bindings of Elements - Money: 20",
+   "req_ru": "Образец яда силитида x 15 - Наручники Стихий - Деньги: 20",
+   "text_en": "An Earnest Proposition Level 60 Acquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Bindings of the Elements to Mokvar in Orgrimmar.",
+   "text_ru": "Серьезное предложение Level 60 Добудьте 15 порций яда силитида и 20 золотых и принесите их вместе с поручьями Стихий Моквару в Оргриммар."
+  },
+  "84161": {
+   "en": "An Earnest Proposition",
+   "ru": "Серьезное предложение",
+   "req_en": "Silithus Venom Sample x 15 - Dreadmist Bracers - Money: 20",
+   "req_ru": "Образец яда силитида x 15 - Наручи Багрового Тумана - Деньги: 20",
+   "text_en": "An Earnest Proposition Level 60 Acquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Dreadmist Bracers to Mokvar in Orgrimmar.",
+   "text_ru": "Серьезное предложение Level 60 Добудьте 15 порций яда силитида и 20 золотых и принесите их вместе с наручами Багрового Тумана Моквару в Оргриммар."
+  },
+  "84162": {
+   "en": "An Earnest Proposition",
+   "ru": "Серьезное предложение",
+   "req_en": "Silithus Venom Sample x 15 - Bracers of Valor - Money: 20",
+   "req_ru": "Образец яда силитида x 15 - Наручи Доблести - Деньги: 20",
+   "text_en": "An Earnest Proposition Level 60 Acquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Bracers of Valor to Mokvar in Orgrimmar.",
+   "text_ru": "Серьезное предложение Level 60 Добудьте 15 порций яда силитида и 20 золотых и принесите их вместе с наручами доблести Моквару в Оргриммар."
+  },
+  "84163": {
+   "en": "Just Compensation",
+   "ru": "Справедливое вознаграждение",
+   "req_en": "Wildheart Belt - Wildheart Gloves",
+   "req_ru": "Пояс Буйного сердца - Перчатки Буйного сердца",
+   "text_en": "Just Compensation Level 60 Bring a Wildheart Belt and a set of Wildheart Gloves Deliana in Ironforge.",
+   "text_ru": "Справедливое вознаграждение Level 60 Принесите пояс дикого сердца и пару перчаток дикого сердца Делиане в Стальгорн."
+  },
+  "84164": {
+   "en": "Just Compensation",
+   "ru": "Справедливое вознаграждение",
+   "req_en": "Beaststalker's Belt - Beaststalker's Gloves",
+   "req_ru": "Пояс загонщика - Перчатки загонщика",
+   "text_en": "Just Compensation Level 60 Bring a Beaststalker's Belt and a set of Beaststalker's Gloves to Deliana in Ironforge.",
+   "text_ru": "Справедливое вознаграждение Level 60 Принесите пояс загонщика и пару перчаток загонщика Делиане в Стальгорн."
+  },
   "84165": {
    "en": "Just Compensation",
    "ru": "Справедливое вознаграждение",
@@ -487,6 +597,62 @@
    "req_ru": "Пояс Магистра - Перчатки Магистра",
    "text_en": "Just Compensation Level 60 Bring a Magister's Belt and a set of Magister's Gloves to Deliana in Ironforge.",
    "text_ru": "Справедливое вознаграждение Level 60 Принесите пояс Магистра и пару перчаток Магистра Делиане в Стальгорн."
+  },
+  "84166": {
+   "en": "Just Compensation",
+   "ru": "Справедливое вознаграждение",
+   "req_en": "Lightforge Belt - Lightforge Gauntlets",
+   "req_ru": "Пояс из светлостали - Рукавицы из светлостали",
+   "text_en": "Just Compensation Level 60 Bring a Lightforge Belt and a set of Lightforge Gauntlets to Deliana in Ironforge.",
+   "text_ru": "Справедливое вознаграждение Level 60 Принесите пояс из светлостали и пару рукавиц из светлостали Делиане в Стальгорн."
+  },
+  "84167": {
+   "en": "Just Compensation",
+   "ru": "Справедливое вознаграждение",
+   "req_en": "Devout Belt - Devout Gloves",
+   "req_ru": "Пояс Преданности - Перчатки Преданности",
+   "text_en": "Just Compensation Level 60 Bring a Devout Belt and a set of Devout Gloves to Deliana in Ironforge.",
+   "text_ru": "Справедливое вознаграждение Level 60 Принесите пояс преданности и перчатки преданности Делиане в Стальгорн."
+  },
+  "84168": {
+   "en": "Just Compensation",
+   "ru": "Справедливое вознаграждение",
+   "req_en": "Shadowcraft Belt - Shadowcraft Gloves",
+   "req_ru": "Пояс Незаметности - Перчатки Незаметности",
+   "text_en": "Just Compensation Level 60 Bring a Shadowcraft Belt and a set of Shadowcraft Gloves to Deliana in Ironforge.",
+   "text_ru": "Справедливое вознаграждение Level 60 Принесите пояс незаметности и пару перчаток незаметности Делиане в Стальгорн."
+  },
+  "84169": {
+   "en": "Just Compensation",
+   "ru": "Справедливое вознаграждение",
+   "req_en": "Dreadmist Belt - Dreadmist Wraps",
+   "req_ru": "Пояс Багрового Тумана - Повязки Багрового Тумана",
+   "text_en": "Just Compensation Level 60 Bring a Dreadmist Belt and a set of Dreadmist Wraps to Deliana in Ironforge.",
+   "text_ru": "Справедливое вознаграждение Level 60 Принесите пояс Багрового Тумана и повязки Багрового Тумана Делиане в Стальгорн."
+  },
+  "84170": {
+   "en": "Just Compensation",
+   "ru": "Справедливое вознаграждение",
+   "req_en": "Belt of Valor - Gauntlets of Valor",
+   "req_ru": "Пояс Доблести - Рукавицы Доблести",
+   "text_en": "Just Compensation Level 60 Bring a Belt of Valor and a set of Gauntlets of Valor to Deliana in Ironforge.",
+   "text_ru": "Справедливое вознаграждение Level 60 Принесите пояс Доблести и пару рукавиц доблести Делиане в Стальгорн."
+  },
+  "84171": {
+   "en": "Just Compensation",
+   "ru": "Справедливое вознаграждение",
+   "req_en": "Wildheart Belt - Wildheart Gloves",
+   "req_ru": "Пояс Буйного сердца - Перчатки Буйного сердца",
+   "text_en": "Just Compensation Level 60 Bring a Wildheart Belt and a set of Wildheart Gloves to Mokvar in Orgrimmar.",
+   "text_ru": "Справедливое вознаграждение Level 60 Принесите пояс дикого сердца и перчатки дикого сердца Моквару в Оргриммар."
+  },
+  "84172": {
+   "en": "Just Compensation",
+   "ru": "Справедливое вознаграждение",
+   "req_en": "Beaststalker's Belt - Beaststalker's Gloves",
+   "req_ru": "Пояс загонщика - Перчатки загонщика",
+   "text_en": "Just Compensation Level 60 Bring a Beaststalker's Belt and a set of Beaststalker's Gloves to Mokvar in Orgrimmar.",
+   "text_ru": "Справедливое вознаграждение Level 60 Принесите пояс загонщика и перчатки загонщика Моквару в Оргриммар."
   },
   "84173": {
    "en": "Just Compensation",
@@ -496,6 +662,62 @@
    "text_en": "Just Compensation Level 60 Bring a Magister's Belt and a set of Magister's Gloves to Mokvar in Orgrimmar.",
    "text_ru": "Справедливое вознаграждение Level 60 Принесите пояс Магистра и перчатки Магистра Моквару в Оргриммар."
   },
+  "84174": {
+   "en": "Just Compensation",
+   "ru": "Справедливое вознаграждение",
+   "req_en": "Devout Belt - Devout Gloves",
+   "req_ru": "Пояс Преданности - Перчатки Преданности",
+   "text_en": "Just Compensation Level 60 Bring a Devout Belt and a set of Devout Gloves to Mokvar in Orgrimmar.",
+   "text_ru": "Справедливое вознаграждение Level 60 Принесите пояс преданности и перчатки преданности Моквару в Оргриммар."
+  },
+  "84175": {
+   "en": "Just Compensation",
+   "ru": "Справедливое вознаграждение",
+   "req_en": "Shadowcraft Belt - Shadowcraft Gloves",
+   "req_ru": "Пояс Незаметности - Перчатки Незаметности",
+   "text_en": "Just Compensation Level 60 Bring a Shadowcraft Belt and a set of Shadowcraft Gloves to Mokvar in Orgrimmar.",
+   "text_ru": "Справедливое вознаграждение Level 60 Принесите пояс незаметности и перчатки незаметности Моквару в Оргриммар."
+  },
+  "84176": {
+   "en": "Just Compensation",
+   "ru": "Справедливое вознаграждение",
+   "req_en": "Cord of Elements - Gauntlets of Elements",
+   "req_ru": "Шнурованный ремень Стихий - Рукавицы Стихий",
+   "text_en": "Just Compensation Level 60 Bring a Cord of the Elements and a set of Gauntlets of the Elements to Mokvar in Orgrimmar.",
+   "text_ru": "Справедливое вознаграждение Level 60 Принесите плетеный ремень Стихий и рукавицы Стихий Моквару в Оргриммар."
+  },
+  "84177": {
+   "en": "Just Compensation",
+   "ru": "Справедливое вознаграждение",
+   "req_en": "Dreadmist Belt - Dreadmist Wraps",
+   "req_ru": "Пояс Багрового Тумана - Повязки Багрового Тумана",
+   "text_en": "Just Compensation Level 60 Bring a Dreadmist Belt and a set of Dreadmist Wraps to Mokvar in Orgrimmar.",
+   "text_ru": "Справедливое вознаграждение Level 60 Принесите пояс Багрового Тумана и повязки Багрового Тумана Моквару в Оргриммар."
+  },
+  "84178": {
+   "en": "Just Compensation",
+   "ru": "Справедливое вознаграждение",
+   "req_en": "Belt of Valor - Gauntlets of Valor",
+   "req_ru": "Пояс Доблести - Рукавицы Доблести",
+   "text_en": "Just Compensation Level 60 Bring a Belt of Valor and a set of Gauntlets of Valor to Mokvar in Orgrimmar.",
+   "text_ru": "Справедливое вознаграждение Level 60 Принесите пояс доблести и рукавицы доблести Моквару в Оргриммар."
+  },
+  "84179": {
+   "en": "Anthion's Parting Words",
+   "ru": "Прощальные слова Антиона",
+   "req_en": "Wildheart Boots - Wildheart Kilt - Wildheart Spaulders",
+   "req_ru": "Сапоги Буйного сердца - Килт Буйного сердца - Наплеч Буйного сердца",
+   "text_en": "Anthion's Parting Words Level 60 Return to Deliana in Ironforge with a set of Wildheart Boots, a Wildheart Kilt and Wildheart Spaulders.",
+   "text_ru": "Прощальные слова Антиона Level 60 Принесите сапоги дикого сердца, килт дикого сердца и наплеч дикого сердца Делиане в Стальгорн."
+  },
+  "84180": {
+   "en": "Anthion's Parting Words",
+   "ru": "Прощальные слова Антиона",
+   "req_en": "Beaststalker's Boots - Beaststalker's Pants - Beaststalker's Mantle",
+   "req_ru": "Сапоги загонщика - Штаны загонщика - Оплечье загонщика",
+   "text_en": "Anthion's Parting Words Level 60 Return to Deliana in Ironforge with a set of Beaststalker's Boots, Beaststalker's Pants and Beaststalker's Mantle.",
+   "text_ru": "Прощальные слова Антиона Level 60 Принесите сапоги загонщика, штаны загонщика и оплечье загонщика Делиане в Стальгорн."
+  },
   "84181": {
    "en": "Anthion's Parting Words",
    "ru": "Прощальные слова Антиона",
@@ -503,6 +725,62 @@
    "req_ru": "Сапоги Магистра - Поножи Магистра - Оплечье Магистра",
    "text_en": "Anthion's Parting Words Level 60 Return to Deliana in Ironforge with a set of Magister's Boots, Magister's Leggings and Magister's Mantle.",
    "text_ru": "Прощальные слова Антиона Level 60 Принесите сапоги Магистра, поножи Магистра и мантию Магистра Делиане в Стальгорн."
+  },
+  "84182": {
+   "en": "Anthion's Parting Words",
+   "ru": "Прощальные слова Антиона",
+   "req_en": "Lightforge Boots - Lightforge Legplates - Lightforge Spaulders",
+   "req_ru": "Сапоги из светлостали - Ножные латы из светлостали - Наплеч из светлостали",
+   "text_en": "Anthion's Parting Words Level 60 Return to Deliana in Ironforge with a set of Lightforge Boots, Lightforge Legplates and Lightforge Spaulders.",
+   "text_ru": "Прощальные слова Антиона Level 60 Принесите сапоги из светлостали, ножные латы из светлостали и наплеч из светлостали Делиане в Стальгорн."
+  },
+  "84183": {
+   "en": "Anthion's Parting Words",
+   "ru": "Прощальные слова Антиона",
+   "req_en": "Devout Sandals - Devout Skirt - Devout Mantle",
+   "req_ru": "Сандалии Преданности - Юбка Преданности - Оплечье Преданности",
+   "text_en": "Anthion's Parting Words Level 60 Return to Deliana in Ironforge with a set of Devout Sandals, Devout Skirt and Devout Mantle.",
+   "text_ru": "Прощальные слова Антиона Level 60 Принесите сандалии преданности, юбку преданности и оплечье преданности Делиане в Стальгорн."
+  },
+  "84184": {
+   "en": "Anthion's Parting Words",
+   "ru": "Прощальные слова Антиона",
+   "req_en": "Shadowcraft Boots - Shadowcraft Pants - Shadowcraft Spaulders",
+   "req_ru": "Сапоги Незаметности - Штаны Незаметности - Наплеч Незаметности",
+   "text_en": "Anthion's Parting Words Level 60 Return to Deliana in Ironforge with a set of Shadowcraft Boots, Shadowcraft Pants and Shadowcraft Spaulders.",
+   "text_ru": "Прощальные слова Антиона Level 60 Принесите сапоги незаметности, штаны незаметности и наплеч незаметности Делиане в Стальгорн."
+  },
+  "84185": {
+   "en": "Anthion's Parting Words",
+   "ru": "",
+   "req_en": "Dreadmist Sandals - Dreadmist Leggings - Dreadmist Mantle",
+   "req_ru": "Сандалии Багрового Тумана - Поножи Багрового Тумана - Оплечье Багрового Тумана",
+   "text_en": "Anthion's Parting Words Level 60 Return to Deliana in Ironforge with a set of Dreadmist Sandals, Dreadmist Leggings and Dreadmist Mantle.",
+   "text_ru": "[Anthion's Parting Words] Level 60 [Return to Deliana in Ironforge with a set of Dreadmist Sandals, Dreadmist Leggings and Dreadmist Mantle.]"
+  },
+  "84186": {
+   "en": "Anthion's Parting Words",
+   "ru": "Прощальные слова Антиона",
+   "req_en": "Boots of Valor - Legplates of Valor - Spaulders of Valor",
+   "req_ru": "Сапоги Доблести - Ножные латы Доблести - Наплеч Доблести",
+   "text_en": "Anthion's Parting Words Level 60 Return to Deliana in Ironforge with a set of Boots of Valor, Legplates of Valor and Spaulders of Valor.",
+   "text_ru": "Прощальные слова Антиона Level 60 Принесите сапоги доблести, ножные латы доблести и наплеч доблести Делиане в Стальгорн."
+  },
+  "84187": {
+   "en": "Anthion's Parting Words",
+   "ru": "Прощальные слова Антиона",
+   "req_en": "Wildheart Boots - Wildheart Kilt - Wildheart Spaulders",
+   "req_ru": "Сапоги Буйного сердца - Килт Буйного сердца - Наплеч Буйного сердца",
+   "text_en": "Anthion's Parting Words Level 60 Return to Mokvar in Orgimmar with a set of Wildheart Boots, a Wildheart Kilt and Wildheart Spaulders.",
+   "text_ru": "Прощальные слова Антиона Level 60 Отдайте Моквару в Оргриммаре сапоги дикого Сердца, килт дикого сердца и наплеч дикого сердца."
+  },
+  "84188": {
+   "en": "Anthion's Parting Words",
+   "ru": "Прощальные слова Антиона",
+   "req_en": "Beaststalker's Boots - Beaststalker's Pants - Beaststalker's Mantle",
+   "req_ru": "Сапоги загонщика - Штаны загонщика - Оплечье загонщика",
+   "text_en": "Anthion's Parting Words Level 60 Return to Mokvar in Orgimmar with a set of Beaststalker's Boots, Beaststalker's Pants and Beaststalker's Mantle.",
+   "text_ru": "Прощальные слова Антиона Level 60 Принесите сапоги загонщика, штаны загонщика и оплечье загонщика Моквару в Оргриммар."
   },
   "84189": {
    "en": "Anthion's Parting Words",
@@ -512,6 +790,62 @@
    "text_en": "Anthion's Parting Words Level 60 Return to Mokvar in Orgimmar with a set of Magister's Boots, Magister's Leggings and Magister's Mantle.",
    "text_ru": "Прощальные слова Антиона Level 60 Принесите сапоги Магистра, поножи Магистра и оплечье Магистра Моквару в Оргриммар."
   },
+  "84190": {
+   "en": "Anthion's Parting Words",
+   "ru": "Прощальные слова Антиона",
+   "req_en": "Devout Sandals - Devout Skirt - Devout Mantle",
+   "req_ru": "Сандалии Преданности - Юбка Преданности - Оплечье Преданности",
+   "text_en": "Anthion's Parting Words Level 60 Return to Mokvar in Orgimmar with a set of Devout Sandals, Devout Skirt and Devout Mantle.",
+   "text_ru": "Прощальные слова Антиона Level 60 Принесите сандалии преданности, юбку преданности и оплечье преданности Моквару в Оргриммар."
+  },
+  "84191": {
+   "en": "Anthion's Parting Words",
+   "ru": "Прощальные слова Антиона",
+   "req_en": "Shadowcraft Boots - Shadowcraft Pants - Shadowcraft Spaulders",
+   "req_ru": "Сапоги Незаметности - Штаны Незаметности - Наплеч Незаметности",
+   "text_en": "Anthion's Parting Words Level 60 Return to Mokvar in Orgimmar with a set of Shadowcraft Boots, Shadowcraft Pants and Shadowcraft Spaulders.",
+   "text_ru": "Прощальные слова Антиона Level 60 Принесите сапоги незаметности, штаны незаметности и наплеч незаметности Моквару в Оргриммар."
+  },
+  "84192": {
+   "en": "Anthion's Parting Words",
+   "ru": "Прощальные слова Антиона",
+   "req_en": "Boots of Elements - Kilt of Elements - Pauldrons of Elements",
+   "req_ru": "Сапоги Стихий - Килт Стихий - Наплечье Стихий",
+   "text_en": "Anthion's Parting Words Level 60 Return to Mokvar in Orgimmar with a set of Boots of Elements, Kilt of Elements and Pauldrons of Elements.",
+   "text_ru": "Прощальные слова Антиона Level 60 Принесите сапоги Стихий, килт Стихий и наплечье Стихий Моквару в Оргриммар."
+  },
+  "84193": {
+   "en": "Anthion's Parting Words",
+   "ru": "Прощальные слова Антиона",
+   "req_en": "Dreadmist Sandals - Dreadmist Leggings - Dreadmist Mantle",
+   "req_ru": "Сандалии Багрового Тумана - Поножи Багрового Тумана - Оплечье Багрового Тумана",
+   "text_en": "Anthion's Parting Words Level 60 Return to Mokvar in Orgimmar with a set of Dreadmist Sandals, Dreadmist Leggings and Dreadmist Mantle.",
+   "text_ru": "Прощальные слова Антиона Level 60 Принесите сандалии Багрового Тумана, поножи Багрового Тумана и оплечье Багрового Тумана Моквару в Оргриммар."
+  },
+  "84194": {
+   "en": "Anthion's Parting Words",
+   "ru": "Прощальные слова Антиона",
+   "req_en": "Boots of Valor - Legplates of Valor - Spaulders of Valor",
+   "req_ru": "Сапоги Доблести - Ножные латы Доблести - Наплеч Доблести",
+   "text_en": "Anthion's Parting Words Level 60 Return to Mokvar in Orgimmar with a set of Boots of Valor, Legplates of Valor and Spaulders of Valor.",
+   "text_ru": "Прощальные слова Антиона Level 60 Принесите сапоги доблести, ножные латы доблести и наплеч доблести Моквару в Оргриммар."
+  },
+  "84195": {
+   "en": "Saving the Best for Last",
+   "ru": "",
+   "req_en": "Wildheart Cowl - Wildheart Vest",
+   "req_ru": "Клобук Буйного сердца - Жилет Буйного сердца",
+   "text_en": "Saving the Best for Last Level 60 Give Deliana your Wildheart Cowl and Wildheart Vest.",
+   "text_ru": "[Saving the Best for Last] Level 60 [Give Deliana your Wildheart Cowl and Wildheart Vest.]"
+  },
+  "84196": {
+   "en": "Saving the Best for Last",
+   "ru": "",
+   "req_en": "Beaststalker's Cap - Beaststalker's Tunic",
+   "req_ru": "Шапка загонщика - Мундир загонщика",
+   "text_en": "Saving the Best for Last Level 60 Give Deliana your Beaststalker's Cap and Beaststalker's Tunic.",
+   "text_ru": "[Saving the Best for Last] Level 60 [Give Deliana your Beaststalker's Cap and Beaststalker's Tunic.]"
+  },
   "84197": {
    "en": "Saving the Best for Last",
    "ru": "",
@@ -520,6 +854,62 @@
    "text_en": "Saving the Best for Last Level 60 Give Deliana your Magister's Crown and Magister's Robes.",
    "text_ru": "[Saving the Best for Last] Level 60 [Give Deliana your Magister's Crown and Magister's Robes.]"
   },
+  "84198": {
+   "en": "Saving the Best for Last",
+   "ru": "Сладкое – на закуску",
+   "req_en": "Lightforge Helm - Lightforge Breastplate",
+   "req_ru": "Шлем из светлостали - Кираса из светлостали",
+   "text_en": "Saving the Best for Last Level 60 Give Deliana your Lightforge Helm and Lightforge Breastplate.",
+   "text_ru": "Сладкое – на закуску Level 60 Отдайте Делиане шлем из светлостали и кирасу из светлостали."
+  },
+  "84199": {
+   "en": "Saving the Best for Last",
+   "ru": "",
+   "req_en": "Devout Crown - Devout Robe",
+   "req_ru": "Корона Преданности - Одеяние Преданности",
+   "text_en": "Saving the Best for Last Level 60 Give Deliana your Devout Crown and Devout Robe.",
+   "text_ru": "[Saving the Best for Last] Level 60 [Give Deliana your Devout Crown and Devout Robe.]"
+  },
+  "84200": {
+   "en": "Saving the Best for Last",
+   "ru": "Сладкое – на закуску",
+   "req_en": "Shadowcraft Cap - Shadowcraft Tunic",
+   "req_ru": "Шапка Незаметности - Мундир Незаметности",
+   "text_en": "Saving the Best for Last Level 60 Give Deliana your Shadowcraft Cap and Shadowcraft Tunic.",
+   "text_ru": "Сладкое – на закуску Level 60 Отдайте Делиане шапку и мундир незаметности."
+  },
+  "84201": {
+   "en": "Saving the Best for Last",
+   "ru": "",
+   "req_en": "Dreadmist Mask - Dreadmist Robe",
+   "req_ru": "Маска Багрового Тумана - Одеяние Багрового Тумана",
+   "text_en": "Saving the Best for Last Level 60 Give Deliana your Dreadmist Mask and Dreadmist Robe.",
+   "text_ru": "[Saving the Best for Last] Level 60 [Give Deliana your Dreadmist Mask and Dreadmist Robe.]"
+  },
+  "84202": {
+   "en": "Saving the Best for Last",
+   "ru": "",
+   "req_en": "Helm of Valor - Breastplate of Valor",
+   "req_ru": "Шлем Доблести - Кираса Доблести",
+   "text_en": "Saving the Best for Last Level 60 Give Deliana your Helm of Valor and Breastplate of Valor.",
+   "text_ru": "[Saving the Best for Last] Level 60 [Give Deliana your Helm of Valor and Breastplate of Valor.]"
+  },
+  "84203": {
+   "en": "Saving the Best for Last",
+   "ru": "Сладкое – на закуску",
+   "req_en": "Wildheart Cowl - Wildheart Vest",
+   "req_ru": "Клобук Буйного сердца - Жилет Буйного сердца",
+   "text_en": "Saving the Best for Last Level 60 Give Mokvar your Wildheart Cowl and Wildheart Vest.",
+   "text_ru": "Сладкое – на закуску Level 60 Отдайте Моквару клобук дикого сердца и жилет дикого сердца."
+  },
+  "84204": {
+   "en": "Saving the Best for Last",
+   "ru": "",
+   "req_en": "Best for Last Level 60 Give Mokvar your Beaststalker's Cap - Beaststalker's Tunic",
+   "req_ru": "",
+   "text_en": "Saving the Best for Last Level 60 Give Mokvar your Beaststalker's Cap and Beaststalker's Tunic.",
+   "text_ru": "[Saving the Best for Last] Level 60 [Give Mokvar your Beaststalker's Cap and Beaststalker's Tunic.]"
+  },
   "84205": {
    "en": "Saving the Best for Last",
    "ru": "",
@@ -527,10 +917,81 @@
    "req_ru": "Корона Магистра - Одеяния Магистра",
    "text_en": "Saving the Best for Last Level 60 Give Mokvar your Magister's Crown and Magister's Robes.",
    "text_ru": "[Saving the Best for Last] Level 60 [Give Mokvar your Magister's Crown and Magister's Robes.]"
+  },
+  "84206": {
+   "en": "Saving the Best for Last",
+   "ru": "Сладкое – на закуску",
+   "req_en": "Devout Crown - Devout Robe",
+   "req_ru": "Корона Преданности - Одеяние Преданности",
+   "text_en": "Saving the Best for Last Level 60 Give Mokvar your Devout Crown and Devout Robe.",
+   "text_ru": "Сладкое – на закуску Level 60 Отдайте Моквару корону преданности и одеяние преданности."
+  },
+  "84207": {
+   "en": "Saving the Best for Last",
+   "ru": "",
+   "req_en": "Shadowcraft Cap - Shadowcraft Tunic",
+   "req_ru": "Шапка Незаметности - Мундир Незаметности",
+   "text_en": "Saving the Best for Last Level 60 Give Mokvar your Shadowcraft Cap and Shadowcraft Tunic.",
+   "text_ru": "[Saving the Best for Last] Level 60 [Give Mokvar your Shadowcraft Cap and Shadowcraft Tunic.]"
+  },
+  "84208": {
+   "en": "Saving the Best for Last",
+   "ru": "Сладкое – на закуску",
+   "req_en": "Coif of Elements - Vest of Elements",
+   "req_ru": "Капюшон Стихий - Жилет Стихий",
+   "text_en": "Saving the Best for Last Level 60 Give Mokvar your Coif of Elements and Vest of Elements.",
+   "text_ru": "Сладкое – на закуску Level 60 Отдайте Моквару капюшон Стихий и жилет Стихий."
+  },
+  "84209": {
+   "en": "Saving the Best for Last",
+   "ru": "",
+   "req_en": "Dreadmist Mask - Dreadmist Robe",
+   "req_ru": "Маска Багрового Тумана - Одеяние Багрового Тумана",
+   "text_en": "Saving the Best for Last Level 60 Give Mokvar your Dreadmist Mask and Dreadmist Robe.",
+   "text_ru": "[Saving the Best for Last] Level 60 [Give Mokvar your Dreadmist Mask and Dreadmist Robe.]"
+  },
+  "84210": {
+   "en": "Saving the Best for Last",
+   "ru": "Сладкое – на закуску",
+   "req_en": "Helm of Valor - Breastplate of Valor",
+   "req_ru": "Шлем Доблести - Кираса Доблести",
+   "text_en": "Saving the Best for Last Level 60 Give Mokvar your Helm of Valor and Breastplate of Valor.",
+   "text_ru": "Сладкое – на закуску Level 60 Отдайте Моквару шлем доблести и кирасу доблести."
   }
  },
  "classes": {
+  "druid": {
+   "set": "Feralheart Raiment",
+   "alliance": [
+    84147,
+    84163,
+    84179,
+    84195
+   ],
+   "horde": [
+    84155,
+    84171,
+    84187,
+    84203
+   ]
+  },
+  "hunter": {
+   "set": "Beastmaster Armor",
+   "alliance": [
+    84148,
+    84164,
+    84180,
+    84196
+   ],
+   "horde": [
+    84156,
+    84172,
+    84188,
+    84204
+   ]
+  },
   "mage": {
+   "set": "Sorcerer's Regalia",
    "alliance": [
     84149,
     84165,
@@ -542,8 +1003,97 @@
     84173,
     84189,
     84205
+   ]
+  },
+  "paladin": {
+   "set": "Soulforge Armor",
+   "alliance": [
+    84150,
+    84166,
+    84182,
+    84198
    ],
-   "set": "Sorcerer's Regalia"
+   "horde": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "priest": {
+   "set": "Vestments of the Virtuous",
+   "alliance": [
+    84151,
+    84167,
+    84183,
+    84199
+   ],
+   "horde": [
+    84158,
+    84174,
+    84190,
+    84206
+   ]
+  },
+  "rogue": {
+   "set": "Darkmantle Armor",
+   "alliance": [
+    84152,
+    84168,
+    84184,
+    84200
+   ],
+   "horde": [
+    84159,
+    84175,
+    84191,
+    84207
+   ]
+  },
+  "shaman": {
+   "set": "The Five Thunders",
+   "alliance": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "horde": [
+    84160,
+    84176,
+    84192,
+    84208
+   ]
+  },
+  "warlock": {
+   "set": "Deathmist Raiment",
+   "alliance": [
+    84153,
+    84169,
+    84185,
+    84201
+   ],
+   "horde": [
+    84161,
+    84177,
+    84193,
+    84209
+   ]
+  },
+  "warrior": {
+   "set": "Battlegear of Heroism",
+   "alliance": [
+    84154,
+    84170,
+    84186,
+    84202
+   ],
+   "horde": [
+    84162,
+    84178,
+    84194,
+    84210
+   ]
   }
  },
  "notes": [

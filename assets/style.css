@@ -522,11 +522,15 @@ details.localrun[open] summary{border-bottom:1px solid var(--line)}
 .gstages{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:10px}
 .gst{border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:10px 12px}
 .gsthead{font-size:12.5px;margin-bottom:6px}
-.gchain{margin:14px 0 0;border-top:1px solid var(--line);padding-top:10px}
-.gchain summary{cursor:pointer;font-size:12.5px;font-weight:600}
-.gsteps{margin:8px 0 0;padding-left:20px;font-size:12px;line-height:1.55;max-height:320px;overflow:auto}
-.gsteps a{color:var(--fg)}
-.gsteps .t05turn{color:var(--acc);font-weight:600}
+.gchaintitle{margin:18px 0 8px;font-size:12.5px;color:var(--fg);letter-spacing:.2px}
+.gchainwrap{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(230px,100%),1fr));gap:14px 18px}
+.gstepstage{font-size:11px;font-weight:700;color:var(--acc);letter-spacing:.3px;margin:0 0 4px}
+.gsteps{margin:0;padding-left:22px;font-size:12.5px;line-height:1.55}
+.gsteps li{margin:0 0 3px}
+.gsteps a{color:var(--fg);text-decoration:none}
+.gsteps a:hover{text-decoration:underline}
+.gsteps .t05turn a{color:var(--acc);font-weight:700}
+.gchip{display:inline-block;font-size:9px;font-weight:800;letter-spacing:.5px;text-transform:uppercase;background:rgba(255,125,10,.18);color:var(--acc);border-radius:4px;padding:1px 5px;margin-right:5px;vertical-align:1px}
 .gnotes{margin:0;padding-left:18px;font-size:12.5px;line-height:1.5;color:var(--mut)}
 .gsrcnote{font-size:11px;color:var(--mut2);margin:12px 0 0;line-height:1.4}
 .gnomap{margin:0 0 12px}

@@ -119,6 +119,7 @@ const STR = {
   guide_stage: { ru: 'Этап {n}', en: 'Stage {n}' },
   guide_gives: { ru: 'даёт', en: 'gives' },
   guide_gold: { ru: 'золота', en: 'gold' },
+  guide_turnin_chip: { ru: 'сдача', en: 'turn-in' },
   guide_handin: { ru: 'Сдать', en: 'Hand in' },
   guide_tier0: { ru: 'Tier 0: где взять', en: 'Tier 0: where it drops' },
   guide_chain: { ru: 'Порядок цепочки: {n} шагов', en: 'Chain order: {n} steps' },
@@ -1166,31 +1167,49 @@ function t05Block(c) {
   const npcs = G.tier05.npcs || {};
   const stages = (c.stages || []).map(st => {
     const a = st.quests.alliance, h = st.quests.horde;
+    const q = a || h;
     const ra = prettyReq(qReq(a)), rh = prettyReq(qReq(h));
-    const body = ra && ra === rh
-      ? `<ul class="gfac"><li>${esc(npcLabel('alliance', npcs))} / ${esc(npcLabel('horde', npcs))} · ${esc(ra)}</li></ul>`
-      : `<ul class="gfac">${factionLine('alliance', a, npcs)}${factionLine('horde', h, npcs)}</ul>`;
+    let body;
+    if (a && h) {
+      body = ra && ra === rh
+        ? `<ul class="gfac"><li>${esc(npcLabel('alliance', npcs))} / ${esc(npcLabel('horde', npcs))} · ${esc(ra)}</li></ul>`
+        : `<ul class="gfac">${factionLine('alliance', a, npcs)}${factionLine('horde', h, npcs)}</ul>`;
+    } else if (q) {
+      body = `<ul class="gfac">${factionLine(a ? 'alliance' : 'horde', q, npcs)}</ul>`;
+    } else {
+      body = '';
+    }
     return `<li class="gst">
       <div class="gsthead"><b>${esc(T('guide_stage').replace('{n}', st.n))}</b> · ${esc(st.slots.map(slotLabel).join(', '))}</div>
-      <div class="gq">${esc(qName(a))}</div>
+      <div class="gq">${esc(qName(q))}</div>
       ${body}
     </li>`;
   }).join('');
-  const chain = (c.chain || []).map((x, i) => {
-    const q = x.both || x.alliance || x.horde;
-    const reqs = x.both ? [prettyReq(qReq(x.both))] : [prettyReq(qReq(x.alliance)), prettyReq(qReq(x.horde))].filter(Boolean);
-    const uniq = [...new Set(reqs)];
-    return `<li value="${i + 1}"${x.turnin ? ' class="t05turn"' : ''}><a href="${esc(qLink(q))}" target="_blank" rel="noopener">${esc(qName(q))}</a>${uniq.length ? ` — ${esc(uniq.join(' / '))}` : ''}</li>`;
+  const steps = (c.chain || []).filter(x => x.both || x.alliance || x.horde);
+  let n = 0;
+  const chain = (c.stages || []).map(st => {
+    const rows = steps.filter(x => x.stage === st.n);
+    if (!rows.length) return '';
+    return `<div class="gstepgroup">
+      <div class="gstepstage">${esc(T('guide_stage').replace('{n}', st.n))}</div>
+      <ol class="gsteps">${rows.map(x => {
+        n++;
+        const q = x.both || x.alliance || x.horde;
+        const link = (qq) => `<a href="${esc(qLink(qq))}" target="_blank" rel="noopener">${esc(qName(qq))}</a>`;
+        const nm = (x.alliance && x.horde && qName(x.alliance) !== qName(x.horde))
+          ? `${link(x.alliance)} / ${link(x.horde)}`
+          : link(q);
+        return `<li value="${n}"${x.turnin ? ' class="t05turn"' : ''}>${x.turnin ? `<span class="gchip">${esc(T('guide_turnin_chip'))}</span>` : ''}${nm}</li>`;
+      }).join('')}</ol>
+    </div>`;
   }).join('');
-  const notes = (G.tier05.notes || []).map(n => `<li>${esc(L2(n))}</li>`).join('');
+  const notes = (G.tier05.notes || []).map(x => `<li>${esc(L2(x))}</li>`).join('');
   const src = G.tier05.source || {};
   return `<section class="gt05">
     <h3>${esc(T('guide_t05'))} · ${esc(c.set || '')}</h3>
     <ol class="gstages">${stages}</ol>
-    <details class="gchain">
-      <summary>${esc(T('guide_chain').replace('{n}', String((c.chain || []).length)))}</summary>
-      <ol class="gsteps">${chain}</ol>
-    </details>
+    <h4 class="gchaintitle">${esc(T('guide_chain').replace('{n}', String(steps.length)))}</h4>
+    <div class="gchainwrap">${chain}</div>
     <h4>${esc(T('guide_notes'))}</h4>
     <ul class="gnotes">${notes}</ul>
     <p class="gsrcnote">${esc(T('guide_src'))}: ${esc(L2(src) || 'Wowhead Forever')}</p>
