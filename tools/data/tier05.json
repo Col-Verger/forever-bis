@@ -1,0 +1,577 @@
+{
+ "_source": {
+  "en": "Wowhead Forever tooltips (nether.wowhead.com/forever/tooltip/quest/<id>) and the ConquestCapped Tier 0.5 questline guide, updated 2026-11-27",
+  "ru": "Подсказки Wowhead Forever (nether.wowhead.com/forever/tooltip/quest/<id>) и гайд ConquestCapped по цепочке Tier 0.5 от 27.11.2026"
+ },
+ "_fetched": "2026-11-29",
+ "sets": {
+  "Sorcerer's Regalia": "Magister's Regalia",
+  "Feralheart Raiment": "Wildheart Raiment",
+  "Beastmaster Armor": "Beaststalker Armor",
+  "Soulforge Armor": "Lightforge Armor",
+  "Vestments of the Virtuous": "Devout Raiment",
+  "Darkmantle Armor": "Shadowcraft Armor",
+  "The Five Thunders": "The Elements",
+  "Deathmist Raiment": "Dreadmist Raiment",
+  "Battlegear of Heroism": "Valor Armor"
+ },
+ "stages": [
+  {
+   "n": 1,
+   "slots": [
+    "wrist"
+   ],
+   "gold": 20,
+   "quest": {
+    "alliance": 84149,
+    "horde": 84157
+   },
+   "npc": {
+    "alliance": {
+     "en": "Deliana",
+     "ru": "Делиана",
+     "zone_en": "Ironforge",
+     "zone_ru": "Стальгорн",
+     "coords": "43.5, 52.6"
+    },
+    "horde": {
+     "en": "Mokvar",
+     "ru": "Моквар",
+     "zone_en": "Orgrimmar",
+     "zone_ru": "Оргриммар",
+     "coords": "35.0, 38.3"
+    }
+   }
+  },
+  {
+   "n": 2,
+   "slots": [
+    "waist",
+    "hands"
+   ],
+   "quest": {
+    "alliance": 84165,
+    "horde": 84173
+   },
+   "npc": {
+    "alliance": {
+     "en": "Deliana",
+     "ru": "Делиана",
+     "zone_en": "Ironforge",
+     "zone_ru": "Стальгорн",
+     "coords": "43.5, 52.6"
+    },
+    "horde": {
+     "en": "Mokvar",
+     "ru": "Моквар",
+     "zone_en": "Orgrimmar",
+     "zone_ru": "Оргриммар",
+     "coords": "35.0, 38.3"
+    }
+   }
+  },
+  {
+   "n": 3,
+   "slots": [
+    "feet",
+    "legs",
+    "shoulder"
+   ],
+   "quest": {
+    "alliance": 84181,
+    "horde": 84189
+   },
+   "npc": {
+    "alliance": {
+     "en": "Deliana",
+     "ru": "Делиана",
+     "zone_en": "Ironforge",
+     "zone_ru": "Стальгорн",
+     "coords": "43.5, 52.6"
+    },
+    "horde": {
+     "en": "Mokvar",
+     "ru": "Моквар",
+     "zone_en": "Orgrimmar",
+     "zone_ru": "Оргриммар",
+     "coords": "35.0, 38.3"
+    }
+   }
+  },
+  {
+   "n": 4,
+   "slots": [
+    "head",
+    "chest"
+   ],
+   "quest": {
+    "alliance": 84197,
+    "horde": 84205
+   },
+   "npc": {
+    "alliance": {
+     "en": "Deliana",
+     "ru": "Делиана",
+     "zone_en": "Ironforge",
+     "zone_ru": "Стальгорн",
+     "coords": "43.5, 52.6"
+    },
+    "horde": {
+     "en": "Mokvar",
+     "ru": "Моквар",
+     "zone_en": "Orgrimmar",
+     "zone_ru": "Оргриммар",
+     "coords": "35.0, 38.3"
+    }
+   }
+  }
+ ],
+ "chain": [
+  {
+   "stage": 1,
+   "a": 84149,
+   "h": 84157,
+   "turnin": true
+  },
+  {
+   "stage": 1,
+   "id": 8922
+  },
+  {
+   "stage": 1,
+   "id": 8921
+  },
+  {
+   "stage": 1,
+   "id": 8924
+  },
+  {
+   "stage": 1,
+   "id": 8925
+  },
+  {
+   "stage": 1,
+   "id": 8928
+  },
+  {
+   "stage": 1,
+   "a": 8977,
+   "h": 8978
+  },
+  {
+   "stage": 2,
+   "a": 84165,
+   "h": 84173,
+   "turnin": true
+  },
+  {
+   "stage": 3,
+   "id": 8929
+  },
+  {
+   "stage": 3,
+   "id": 8945
+  },
+  {
+   "stage": 3,
+   "id": 8946
+  },
+  {
+   "stage": 3,
+   "id": 8947
+  },
+  {
+   "stage": 3,
+   "id": 8948
+  },
+  {
+   "stage": 3,
+   "id": 8949
+  },
+  {
+   "stage": 3,
+   "id": 8950
+  },
+  {
+   "stage": 3,
+   "id": 9015
+  },
+  {
+   "stage": 3,
+   "a": 84181,
+   "h": 84189,
+   "turnin": true
+  },
+  {
+   "stage": 4,
+   "id": 8960
+  },
+  {
+   "stage": 4,
+   "id": 8961
+  },
+  {
+   "stage": 4,
+   "id": 8962
+  },
+  {
+   "stage": 4,
+   "id": 8966
+  },
+  {
+   "stage": 4,
+   "id": 8970
+  },
+  {
+   "stage": 4,
+   "id": 8985
+  },
+  {
+   "stage": 4,
+   "id": 8989
+  },
+  {
+   "stage": 4,
+   "id": 8994
+  },
+  {
+   "stage": 4,
+   "id": 8995
+  },
+  {
+   "stage": 4,
+   "id": 8996
+  },
+  {
+   "stage": 4,
+   "id": 8997
+  },
+  {
+   "stage": 4,
+   "a": 84197,
+   "h": 84205,
+   "turnin": true
+  }
+ ],
+ "quests": {
+  "8921": {
+   "en": "The Ectoplasmic Distiller",
+   "ru": "Эктоплазматический дистиллятор",
+   "req_en": "Delicate Arcanite Converter - Greater Eternal Essence x 4 - Stonescale Oil x 10 - Volcanic Ash x 25 - Money: 40",
+   "req_ru": "Сверхточный арканитовый преобразователь - Великая Вечная субстанция x 4 - Масло каменного угря x 10 - Вулканический пепел x 25 - Деньги: 40",
+   "text_en": "The Ectoplasmic Distiller Return to Mux Manascrambler in Gadgetzan with 1 Delicate Arcanite Converter, 4 Greater Eternal Essence, 10 Stonescale Oil, 25 Volcanic Ash and 40 gold.",
+   "text_ru": "Эктоплазматический дистиллятор Принести Муксу Маноскребу из Прибамбасска 1 сверхточный арканитовый преобразователь, 4 великих вечных субстанции, 10 порций масла каменного угря, 25 горстей вулканического пепла и 40 золотых."
+  },
+  "8922": {
+   "en": "A Supernatural Device",
+   "ru": "Сверхъестественное устройство",
+   "req_en": "",
+   "req_ru": "",
+   "text_en": "A Supernatural Device Bring the Sealed Blood Container to Mux Manascrambler inside Gadgetzan in Tanaris.",
+   "text_ru": "Сверхъестественное устройство Отнесите запечатанный контейнер с кровью Муксу Маноскребу в Прибамбасск в Танарисе."
+  },
+  "8924": {
+   "en": "Hunting for Ectoplasm",
+   "ru": "В поисках эктоплазмы",
+   "req_en": "Scorched Ectoplasm x 12 - Frozen Ectoplasm x 12 - Stable Ectoplasm x 12",
+   "req_ru": "Опаленная эктоплазма x 12 - Замороженная эктоплазма x 12 - Стабильная эктоплазма x 12",
+   "text_en": "Hunting for Ectoplasm Use the Ectoplasmic Distiller near incorporeal undead to collect 12 Scorched Ectoplasms in Silithus, 12 Frozen Ectoplasms in Winterspring and 12 Stable Ectoplasms in the Eastern Plaguelands. Bring them along with the Ectoplasmic Distiller back to Mux Manascrambler in Gadgetzan.",
+   "text_ru": "В поисках эктоплазмы Воспользуйтесь эктоплазматическим дистиллятором рядом с бестелесной нежитью и соберите 12 образцов опаленной эктоплазмы в Силитусе, 12 образцов замороженной эктоплазмы в Зимних Ключах и 12 образцов стабильной эктоплазмы в Восточных Чумных землях. Принесите их вместе с эктоплазматическим дистиллятором Муксу Маноскребу в Прибамбасск."
+  },
+  "8925": {
+   "en": "A Portable Power Source",
+   "ru": "Портативный источник энергии",
+   "req_en": "Magma Core",
+   "req_ru": "Магмовое ядро",
+   "text_en": "A Portable Power Source Find Magma Lord Bokk in the Burning Steppes, obtain his Magma Core and bring it to Mux Manascrambler in Gadgetzan.",
+   "text_ru": "Портативный источник энергии Отыщите в Пылающих степях Повелителя магмы Бокка, добудьте его магмовое ядро и отнесите его Муксу Маноскребу в Прибамбасск."
+  },
+  "8928": {
+   "en": "A Shifty Merchant",
+   "ru": "Сомнительный торговец",
+   "req_en": "Fel Elemental Rod",
+   "req_ru": "Жезл Скверны стихий",
+   "text_en": "A Shifty Merchant Level 60 Search for an imp inside a cave at the entrance of Darkwhisper Gorge in southern Winterspring, purchase a Fel Elemental Rod and return to Mux Manascrambler in Gadgetzan.",
+   "text_ru": "Сомнительный торговец Level 60 Отыщите беса в пещере у входа в Теснину Зловещего Шепота в южной части Зимних Ключей, купите жезл Скверны Стихий и отнесите его Муксу Маноскребу в Прибамбасск."
+  },
+  "8929": {
+   "en": "In Search of Anthion",
+   "ru": "В поисках Антиона",
+   "req_en": "",
+   "req_ru": "",
+   "text_en": "In Search of Anthion Use the Extra-Dimensional Ghost Revealer at the entrance to Stratholme and speak with the ghost of Anthion Harmon.",
+   "text_ru": "В поисках Антиона Используйте спектральный сканер иных измерений на входе в Стратхольм и поговорите с духом Антиона Хармона."
+  },
+  "8945": {
+   "en": "Dead Man's Plea",
+   "ru": "Просьба мертвеца",
+   "req_en": "Ysida freed",
+   "req_ru": "Освободите Исиду",
+   "text_en": "Dead Man's Plea Level 60 Go into Stratholme and rescue Ysida Harmon from Baron Rivendare.",
+   "text_ru": "Просьба мертвеца Level 60 Отправляйтесь в Стратхольм и спасите Исиду Хармон от Барона Ривендера."
+  },
+  "8946": {
+   "en": "Proof of Life",
+   "ru": "Доказательство жизни",
+   "req_en": "",
+   "req_ru": "",
+   "text_en": "Proof of Life Bring Ysida's Locket to Anthion Harmon in Eastern Plaguelands.",
+   "text_ru": "Доказательство жизни Отнесите медальон Исиды Антиону Хармону в Восточные Чумные земли."
+  },
+  "8947": {
+   "en": "Anthion's Strange Request",
+   "ru": "Странная просьба Антиона",
+   "req_en": "Dark Iron Bar x 3 - Enchanted Leather x 20 - Mooncloth x 3 - Cured Rugged Hide x 4",
+   "req_ru": "Слиток черного железа x 3 - Зачарованная кожа x 20 - Луноткань x 3 - Обработанная грубая шкура x 4",
+   "text_en": "Anthion's Strange Request Bring 3 Dark Iron Bars, 20 Enchanted Leather, 3 Mooncloth and 4 Cured Rugged Hides to Anthion Harmon in the Eastern Plaguelands.",
+   "text_ru": "Странная просьба Антиона Принести три слитка черного железа, 20 кусков зачарованной кожи, 3 куска луноткани и 4 обработанные грубые шкуры Антиону Хармону в Восточные Чумные земли."
+  },
+  "8948": {
+   "en": "Anthion's Old Friend",
+   "ru": "Старый приятель Антиона",
+   "req_en": "",
+   "req_ru": "",
+   "text_en": "Anthion's Old Friend Level 60 Take the incomplete Banner of Provocation to Falrin Treeshaper at the library in Dire Maul.",
+   "text_ru": "Старый приятель Антиона Level 60 Отнесите незаконченное Знамя Вызова Фалрину Садовнику в библиотеку Забытого Города."
+  },
+  "8949": {
+   "en": "Falrin's Vendetta",
+   "ru": "Кровная месть Фарлина",
+   "req_en": "Ogre Warbeads x 25",
+   "req_ru": "Боевые бусы огров x 25",
+   "text_en": "Falrin's Vendetta Level 60 Collect 25 Ogre Warbeads from Ogres inside Dire Maul or Blackrock Spire and return to Falrin Treeshaper inside the Athenaeum in Dire Maul.",
+   "text_ru": "Кровная месть Фарлина Level 60 Соберите 25 боевых ожерелий огров с огров Забытого Города или пика Черной горы и вернитесь в Читальню Забытого Города к Фалрину Садовнику."
+  },
+  "8950": {
+   "en": "The Instigator's Enchantment",
+   "ru": "Чары подстрекателя",
+   "req_en": "Jeering Spectre's Essence - Dark Rune x 4 - Large Brilliant Shard x 8",
+   "req_ru": "Сущность язвительного призрака - Темная руна x 4 - Большой сверкающий осколок x 8",
+   "text_en": "The Instigator's Enchantment Level 60 Bring the following to Falrin Treeshaper inside Dire Maul: 1 Jeering Spectre's Essence, 4 Dark Runes and 8 Large Brilliant Shards.",
+   "text_ru": "Чары подстрекателя Level 60 Принесите 1 сущность язвительного призрака, 4 черных руны и 8 больших сверкающих осколков Фалрину Садовнику в Забытом Городе."
+  },
+  "8960": {
+   "en": "Bodley's Unfortunate Fate",
+   "ru": "Злосчастная доля Бодли",
+   "req_en": "",
+   "req_ru": "",
+   "text_en": "Bodley's Unfortunate Fate Travel to Blackrock Mountain and use the Extra-Dimensional Ghost Revealer to find Bodley near Blackrock Spire.",
+   "text_ru": "Злосчастная доля Бодли Отыщите Бодли у Пика Черной горы с помощью спектрального сканера иных измерений."
+  },
+  "8961": {
+   "en": "Three Kings of Flame",
+   "ru": "Три властелина огня",
+   "req_en": "Incendicite of Incendius - Ember of Emberseer - Ash of Asharell - Hallowed Brazier",
+   "req_ru": "Огневит Опалителя - Уголь Созерцателя Углей - Сажа Сажерелла - Жаровня Благословения",
+   "text_en": "Three Kings of Flame Level 60 Gather the Incendicite of Incendius, the Ember of Emberseer and the Ash of Asharell, along with a Hallowed Brazier, and return them to Bodley inside Blackrock Mountain.",
+   "text_ru": "Три властелина огня Level 60 Добудьте огневит Огнеуса, уголь Пиростража и сажу Сажерелла и принесите их Бодли в Черную гору вместе с жаровней Благословения."
+  },
+  "8962": {
+   "en": "Components of Importance",
+   "ru": "Важная составляющая заклинания",
+   "req_en": "Druidical Remains",
+   "req_ru": "Останки друидов",
+   "text_en": "Components of Importance Level 60 Acquire Druidical Remains and return them to Bodley inside Blackrock Mountain.",
+   "text_ru": "Важная составляющая заклинания Level 60 Найдите останки друидов и принести их Бодли в Черную гору."
+  },
+  "8966": {
+   "en": "The Left Piece of Lord Valthalak's Amulet",
+   "ru": "Левая часть амулета Лорда Вальтхалака",
+   "req_en": "Mor Grayhoof - Left Piece of Lord Valthalak's Amulet",
+   "req_ru": "Мор Серое Копыто - Левая часть амулета Лорда Вальтхалака",
+   "text_en": "The Left Piece of Lord Valthalak's Amulet Level 60 Use the Brazier of Beckoning to summon forth the spirit of Mor Grayhoof and slay him. Return to Bodley inside Blackrock Mountain with the Left Piece of Lord Valthalak's Amulet and the Brazier of Beckoning.",
+   "text_ru": "Левая часть амулета Лорда Вальтхалака Level 60 Вызвать дух Мора Серого Копыта с помощью жаровни Призыва, прикончить его и забрать недостающую часть амулета Лорда Вальтхалака. Вернуться к Бодли в Черную гору, отдать ему левую часть амулета Вальтхалака и жаровню Призыва."
+  },
+  "8970": {
+   "en": "I See Alcaz Island In Your Future...",
+   "ru": "Я вижу остров Алькац...",
+   "req_en": "Bloodkelp x 20",
+   "req_ru": "Кровавая ламинария x 20",
+   "text_en": "I See Alcaz Island In Your Future... Level 60 Gather 20 Bloodkelp from the Strashaz naga and then return to Bodley inside Blackrock Mountain.",
+   "text_ru": "Я вижу остров Алькац... Level 60 Собрать 20 порций кровавой ламинарии у наг из клана Страшаз и принести их Бодли в Черную гору."
+  },
+  "8977": {
+   "en": "Return to Deliana",
+   "ru": "Возвращение к Делиане",
+   "req_en": "",
+   "req_ru": "",
+   "text_en": "Return to Deliana Bring the Extra-Dimensional Ghost Revealer to Deliana in Ironforge.",
+   "text_ru": "Возвращение к Делиане Принесите спектральный сканер иных измерений Делиане в Стальгорн."
+  },
+  "8978": {
+   "en": "Return to Mokvar",
+   "ru": "Возвращение к Моквару",
+   "req_en": "",
+   "req_ru": "",
+   "text_en": "Return to Mokvar Return to Mokvar in Orgrimmar with the Extra-Dimensional Ghost Revealer.",
+   "text_ru": "Возвращение к Моквару Принесите Моквару в Оргриммар спектральный сканер иных измерений."
+  },
+  "8985": {
+   "en": "More Components of Importance",
+   "ru": "Еще одна важная составляющая заклинания",
+   "req_en": "Starbreeze Village Relic",
+   "req_ru": "Реликвия Деревни Звездного Ветра",
+   "text_en": "More Components of Importance Level 60 Acquire a Starbreeze Village Relic and return it to Bodley inside Blackrock Mountain.",
+   "text_ru": "Еще одна важная составляющая заклинания Level 60 Найдите реликвию Деревни Звездного Ветра и принести ее Бодли в Черную гору."
+  },
+  "8989": {
+   "en": "The Right Piece of Lord Valthalak's Amulet",
+   "ru": "Правая часть амулета Лорда Вальтхалака",
+   "req_en": "Mor Grayhoof - Lord Valthalak's Amulet - Right Piece of Lord Valthalak's Amulet",
+   "req_ru": "Мор Серое Копыто - Амулет Лорда Вальтхалака - Правая часть амулета Лорда Вальтхалака",
+   "text_en": "The Right Piece of Lord Valthalak's Amulet Level 60 Use the Brazier of Beckoning to summon forth the spirit of Mor Grayhoof and slay him. Return to Bodley inside Blackrock Mountain with the recombined Lord Valthalak's Amulet and the Brazier of Beckoning.",
+   "text_ru": "Правая часть амулета Лорда Вальтхалака Level 60 Вызвать дух Мора Серого Копыта с помощью жаровни Призыва, прикончить его и забрать недостающую часть амулета Лорда Вальтхалака. Вернуться к Бодли в Черную гору, отдать ему восстановленный амулет и жаровню Призыва."
+  },
+  "8994": {
+   "en": "Final Preparations",
+   "ru": "Последние приготовления",
+   "req_en": "Blackrock Bracer x 40 - Flask of Supreme Power",
+   "req_ru": "Боевые наручи Черной горы x 40 - Настой великой силы",
+   "text_en": "Final Preparations Level 60 Gather 40 Blackrock Bracers and acquire a Flask of Supreme Power. Return them to Bodley inside Blackrock Mountain.",
+   "text_ru": "Последние приготовления Level 60 Соберите 40 наручей Черной горы и разыщите склянку Великой силы. Отнесите все это Бодли в Черную Скалу."
+  },
+  "8995": {
+   "en": "Mea Culpa, Lord Valthalak",
+   "ru": "Mea Culpa, Лорд Вальтхалак",
+   "req_en": "Lord Valthalak - Lord Valthalak's Amulet",
+   "req_ru": "Лорд Вальтхалак - Амулет Лорда Вальтхалака",
+   "text_en": "Mea Culpa, Lord Valthalak Level 60 Use the Brazier of Beckoning to summon Lord Valthalak. Dispatch him, and use Lord Valthalak's Amulet on the corpse. Then, return Lord Valthalak's Amulet to the Spirit of Lord Valthalak.",
+   "text_ru": "Mea Culpa, Лорд Вальтхалак Level 60 Вызвать Лорда Вальтхалака с помощью жаровни Призыва. Убить его и использовать амулет. Потом вернуть амулет духу Вальтхалака."
+  },
+  "8996": {
+   "en": "Return to Bodley",
+   "ru": "Возвращение к Бодли",
+   "req_en": "Brazier of Beckoning",
+   "req_ru": "Жаровня Призыва",
+   "text_en": "Return to Bodley Return to Bodley inside Blackrock Mountain and give him the Brazier of Beckoning.",
+   "text_ru": "Возвращение к Бодли Вернитесь к Бодли в Черную гору и отдайте ему жаровню Призыва."
+  },
+  "8997": {
+   "en": "Back to the Beginning",
+   "ru": "Круг замкнулся",
+   "req_en": "",
+   "req_ru": "",
+   "text_en": "Back to the Beginning Speak with Deliana at The High Seat in Ironforge.",
+   "text_ru": "Круг замкнулся Поговорите с Делианой в Высоком троне в Стальгорне."
+  },
+  "9015": {
+   "en": "The Challenge",
+   "ru": "Вызов",
+   "req_en": "Theldren's Team Defeated - Top Piece of Lord Valthalak's Amulet",
+   "req_ru": "Команда Телдрена побеждена - Верхняя часть амулета Лорда Вальтхалака",
+   "text_en": "The Challenge Level 60 Travel to the Ring of the Law in Blackrock Depths and place the Banner of Provocation in its center as you are sentenced by High Justice Grimstone. Slay Theldren and his gladiators and return to Anthion Harmon in the Eastern Plaguelands with the first piece of Lord Valthalak's amulet.",
+   "text_ru": "Вызов Level 60 Войдите в Зал Правосудия в Глубинах Черной горы, выслушайте приговор верховного судьи Мрачнокамня и вонзите знамя Вызова в центр круга. Убейте Телдрена и его гладиаторов, после чего вернитесь к Антиону Хармону в Восточные Чумные земли с первой частью амулета Лорда Вальтхалака."
+  },
+  "84149": {
+   "en": "An Earnest Proposition",
+   "ru": "Серьезное предложение",
+   "req_en": "Winterspring Blood Sample x 15 - Magister's Bindings - Money: 20",
+   "req_ru": "Образец крови из Зимних Ключей x 15 - Наручники Магистра - Деньги: 20",
+   "text_en": "An Earnest Proposition Level 60 Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Magister's Bindings to Deliana in Ironforge.",
+   "text_ru": "Серьезное предложение Level 60 Добудьте 15 порций крови животных Зимних Ключей и 20 золотых монет и отдайте их вместе с наручниками Магистра Делиане в Стальгорне."
+  },
+  "84157": {
+   "en": "An Earnest Proposition",
+   "ru": "Серьезное предложение",
+   "req_en": "Silithus Venom Sample x 15 - Magister's Bindings - Money: 20",
+   "req_ru": "Образец яда силитида x 15 - Наручники Магистра - Деньги: 20",
+   "text_en": "An Earnest Proposition Level 60 Acquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Magister's Bindings to Mokvar in Orgrimmar.",
+   "text_ru": "Серьезное предложение Level 60 Добудьте 15 порций яда силитида и 20 золотых и принесите их вместе с наручниками Магистра Моквару в Оргриммар."
+  },
+  "84165": {
+   "en": "Just Compensation",
+   "ru": "Справедливое вознаграждение",
+   "req_en": "Magister's Belt - Magister's Gloves",
+   "req_ru": "Пояс Магистра - Перчатки Магистра",
+   "text_en": "Just Compensation Level 60 Bring a Magister's Belt and a set of Magister's Gloves to Deliana in Ironforge.",
+   "text_ru": "Справедливое вознаграждение Level 60 Принесите пояс Магистра и пару перчаток Магистра Делиане в Стальгорн."
+  },
+  "84173": {
+   "en": "Just Compensation",
+   "ru": "Справедливое вознаграждение",
+   "req_en": "Magister's Belt - Magister's Gloves",
+   "req_ru": "Пояс Магистра - Перчатки Магистра",
+   "text_en": "Just Compensation Level 60 Bring a Magister's Belt and a set of Magister's Gloves to Mokvar in Orgrimmar.",
+   "text_ru": "Справедливое вознаграждение Level 60 Принесите пояс Магистра и перчатки Магистра Моквару в Оргриммар."
+  },
+  "84181": {
+   "en": "Anthion's Parting Words",
+   "ru": "Прощальные слова Антиона",
+   "req_en": "Magister's Boots - Magister's Leggings - Magister's Mantle",
+   "req_ru": "Сапоги Магистра - Поножи Магистра - Оплечье Магистра",
+   "text_en": "Anthion's Parting Words Level 60 Return to Deliana in Ironforge with a set of Magister's Boots, Magister's Leggings and Magister's Mantle.",
+   "text_ru": "Прощальные слова Антиона Level 60 Принесите сапоги Магистра, поножи Магистра и мантию Магистра Делиане в Стальгорн."
+  },
+  "84189": {
+   "en": "Anthion's Parting Words",
+   "ru": "Прощальные слова Антиона",
+   "req_en": "Magister's Boots - Magister's Leggings - Magister's Mantle",
+   "req_ru": "Сапоги Магистра - Поножи Магистра - Оплечье Магистра",
+   "text_en": "Anthion's Parting Words Level 60 Return to Mokvar in Orgimmar with a set of Magister's Boots, Magister's Leggings and Magister's Mantle.",
+   "text_ru": "Прощальные слова Антиона Level 60 Принесите сапоги Магистра, поножи Магистра и оплечье Магистра Моквару в Оргриммар."
+  },
+  "84197": {
+   "en": "Saving the Best for Last",
+   "ru": "",
+   "req_en": "Magister's Crown - Magister's Robes",
+   "req_ru": "Корона Магистра - Одеяния Магистра",
+   "text_en": "Saving the Best for Last Level 60 Give Deliana your Magister's Crown and Magister's Robes.",
+   "text_ru": "[Saving the Best for Last] Level 60 [Give Deliana your Magister's Crown and Magister's Robes.]"
+  },
+  "84205": {
+   "en": "Saving the Best for Last",
+   "ru": "",
+   "req_en": "Magister's Crown - Magister's Robes",
+   "req_ru": "Корона Магистра - Одеяния Магистра",
+   "text_en": "Saving the Best for Last Level 60 Give Mokvar your Magister's Crown and Magister's Robes.",
+   "text_ru": "[Saving the Best for Last] Level 60 [Give Mokvar your Magister's Crown and Magister's Robes.]"
+  }
+ },
+ "classes": {
+  "mage": {
+   "alliance": [
+    84149,
+    84165,
+    84181,
+    84197
+   ],
+   "horde": [
+    84157,
+    84173,
+    84189,
+    84205
+   ],
+   "set": "Sorcerer's Regalia"
+  }
+ },
+ "notes": [
+  {
+   "en": "Every quest is level 60. The turn-ins are Deliana at the High Seat in Ironforge (43.5, 52.6) or Mokvar in Grommash Hold, Orgrimmar (35.0, 38.3).",
+   "ru": "Все квесты 60 уровня. Сдавать Делиане на Высоком троне в Стальгорне (43.5, 52.6) или Моквару в крепости Громмаша, Оргриммар (35.0, 38.3)."
+  },
+  {
+   "en": "The Hallowed Brazier for stage 4 needs Argent Dawn — Honored (sold by the quartermaster at Light's Hope Chapel).",
+   "ru": "Для четвёртого этапа нужен Hallowed Brazier — его продаёт квартирмейстер Серебряного Рассвета в Часовне Последней Надежды при уважении."
+  },
+  {
+   "en": "The Dire Maul library needs the Crescent Key; Upper Blackrock Spire needs the Seal of Ascension.",
+   "ru": "В библиотеку Древнего Даларана нужен Полумесячный ключ, в верхнюю часть Чёрной горы — Печать Восхождения."
+  },
+  {
+   "en": "Components of Importance and More Components of Importance exist in four versions (Druidical Remains, Starbreeze Village Relic, Brilliant Sword of Zealotry, Soul Ashes of the Banished); you get one of them.",
+   "ru": "«Components of Importance» и «More Components of Importance» существуют в четырёх версиях (останки друида, реликвия деревни Старбриз, меч Тирс-Хэнда, прах изгнанных) — даётся одна."
+  },
+  {
+   "en": "The left and right amulet pieces come from a summoned boss: Mor Grayhoof (Lower Blackrock Spire), Isalien (Dire Maul East), Jarien and Sothos (Stratholme, Scarlet side) or Kormok (Scholomance). The brazier is lit in that boss room.",
+   "ru": "Части амулета дают призванные боссы: Мор Грейхуф (нижняя часть Чёрной горы), Изалиен (восточное Древнее Даларан), Джариен и Сотос (Стратхольм, алая сторона) или Кормок (Некроситет). Жаровню ставят в комнате этого босса."
+  },
+  {
+   "en": "Forever replaced the third king for Three Kings of Flame: Executor Asharell is a new level 62 elite in a cave in southern Burning Steppes, about 74, 66, with ~92k health. The ash drops for the whole party.",
+   "ru": "Forever заменил третьего властелина огня: Executor Asharell — новый элитный моб 62 уровня в пещере на юге Пылающих степей, примерно 74, 66, около 92 тыс. здоровья. Пепел падает всей группе."
+  },
+  {
+   "en": "Turn-ins take the Tier 0 piece by name: keep spare copies out of your bags.",
+   "ru": "На сдаче забирают предмет Tier 0 по имени — лишние копии держи вне сумок."
+  }
+ ]
+}

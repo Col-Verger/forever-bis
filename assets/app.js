@@ -112,6 +112,24 @@ const STR = {
   fresh_last: { ru: 'Последний прогон', en: 'Last simmed' },
   fresh_sets: { ru: 'Сетов', en: 'Sets' },
   fresh_wait: { ru: 'Ждут прогона', en: 'Waiting' },
+  plan_tab_check: { ru: 'Чек-лист', en: 'Checklist' },
+  plan_tab_guide: { ru: 'Как получить', en: 'How to get' },
+  guide_intro: { ru: 'Каждый предмет сета: что сдать, где это падает и что нужно по пути. Без «спроси в чате».', en: 'Every set piece: what to hand in, where it drops and what the route needs.' },
+  guide_t05: { ru: 'Tier 0.5: четыре сдачи', en: 'Tier 0.5: four turn-ins' },
+  guide_stage: { ru: 'Этап {n}', en: 'Stage {n}' },
+  guide_gives: { ru: 'даёт', en: 'gives' },
+  guide_gold: { ru: 'золота', en: 'gold' },
+  guide_handin: { ru: 'Сдать', en: 'Hand in' },
+  guide_tier0: { ru: 'Tier 0: где взять', en: 'Tier 0: where it drops' },
+  guide_chain: { ru: 'Порядок цепочки: {n} шагов', en: 'Chain order: {n} steps' },
+  guide_notes: { ru: 'Что важно', en: 'What matters' },
+  guide_src: { ru: 'Источник данных', en: 'Data source' },
+  guide_nomap: { ru: 'Цепочка Tier 0.5 для этого класса ещё не размечена — ниже источники предметов.', en: 'The Tier 0.5 chain for this class is not mapped yet — item sources are below.' },
+  guide_t05_generic: { ru: 'Tier 0.5: награда за цепочку из четырёх сдач у Делианы (Стальгорн) или Моквара (Оргриммар). Цепочка для этого класса ещё не размечена — открой предмет на Wowhead.', en: 'Tier 0.5: a reward from the four-turn-in chain at Deliana (Ironforge) or Mokvar (Orgrimmar). The chain is not mapped for this class yet — open the item on Wowhead.' },
+  guide_alliance: { ru: 'Альянс', en: 'Alliance' },
+  guide_horde: { ru: 'Орда', en: 'Horde' },
+  guide_quest: { ru: 'Квест на Wowhead', en: 'Quest on Wowhead' },
+  guide_where: { ru: 'Где взять', en: 'Where to get it' },
   fresh_lag: { ru: 'Отстают', en: 'Behind' },
   fresh_sum: { ru: 'Обновлено в этот прогон: {n} из {m} классов', en: 'Refreshed in this run: {n} of {m} classes' },
   set_lag: { ru: 'не пересчитан в последнем прогоне', en: 'not refreshed in the latest run' },
@@ -232,7 +250,7 @@ const state = {
   budget: 'max', topn: 4, q: '', srcs: new Set(SOURCE_KINDS), tab: 'gear',
   pick: {}, pickLid: '', matrixView: innerWidth <= 600 ? 'slider' : 'table',
   planKinds: new Set(['dungeon', 'quest', 'rep', 'craft', 'vendor', 'pvp', 'world', 'other', 'ench']),
-  planHideDone: false, planQ: ''
+  planHideDone: false, planQ: '', planView: 'check'
 };
 const fromHash = () => {
   const p = new URLSearchParams(location.hash.slice(1));
@@ -1101,12 +1119,138 @@ function planRow(key, checked, it, spec, slot) {
   </label>`;
 }
 
+function planHead(L) {
+  const wh = L && L.source === 'wowhead' ? ` <span class="status-badge wow">${esc(T('wowhead_badge'))}</span>` : '';
+  const view = state.planView === 'guide' ? 'guide' : 'check';
+  return `<h2>${esc(T('plan_title'))}${wh}</h2>
+    <p class="sub">${esc(T(view === 'guide' ? 'guide_intro' : 'plan_sub'))}</p>
+    <div class="plantabs" role="tablist">
+      <button type="button" role="tab" data-planview="check" aria-selected="${view === 'check'}" class="${view === 'check' ? 'on' : ''}">${esc(T('plan_tab_check'))}</button>
+      <button type="button" role="tab" data-planview="guide" aria-selected="${view === 'guide'}" class="${view === 'guide' ? 'on' : ''}">${esc(T('plan_tab_guide'))}</button>
+    </div>`;
+}
+
+// ---------- "how to get it" guide ----------
+// The Tier 0.5 chain (tools/data/tier05.json) is shared by every class; only the four
+// turn-in quests and the Tier 0 pieces are per class. Items outside the chain keep the
+// source lines the run data already carries.
+const qName = q => (q ? (lang() === 'ru' ? (q.ru || q.en) : q.en) : '');
+const qReq = q => (q ? (lang() === 'ru' ? (q.req_ru || q.req_en) : q.req_en) : '');
+const qLink = q => `https://www.wowhead.com/forever/${lang() === 'ru' ? 'ru/' : ''}quest=${q.id}`;
+const t05SetNames = () => ((G.tier05 && G.tier05.sets) || {});
+const isT05 = it => !!(it && it.set && t05SetNames()[it.set]);
+
+// Quest tooltips list requirements as "A - B - Money: 20": make that readable.
+function prettyReq(req) {
+  if (!req) return '';
+  return req.split(' - ').map(x => {
+    const m = x.match(/^(?:Money|Деньги)\s*:\s*(\d+)$/i);
+    return m ? `${m[1]} ${T('guide_gold')}` : x.trim();
+  }).filter(Boolean).join(', ');
+}
+
+function npcLabel(fac, npcs) {
+  const np = (npcs || {})[fac] || {};
+  const who = lang() === 'ru' ? (np.ru || np.en) : (np.en || np.ru);
+  const zone = lang() === 'ru' ? (np.zone_ru || np.zone_en) : (np.zone_en || np.zone_ru);
+  return `${who || ''}${zone ? ` (${zone}${np.coords ? ', ' + np.coords : ''})` : ''}`;
+}
+
+function factionLine(fac, q, npcs) {
+  const req = prettyReq(qReq(q));
+  return `<li><b>${esc(T(fac === 'alliance' ? 'guide_alliance' : 'guide_horde'))}</b>: ${esc(qName(q))}
+    — ${esc(npcLabel(fac, npcs))}${req ? ` · ${esc(req)}` : ''}</li>`;
+}
+
+function t05Block(c) {
+  const npcs = G.tier05.npcs || {};
+  const stages = (c.stages || []).map(st => {
+    const a = st.quests.alliance, h = st.quests.horde;
+    const ra = prettyReq(qReq(a)), rh = prettyReq(qReq(h));
+    const body = ra && ra === rh
+      ? `<ul class="gfac"><li>${esc(npcLabel('alliance', npcs))} / ${esc(npcLabel('horde', npcs))} · ${esc(ra)}</li></ul>`
+      : `<ul class="gfac">${factionLine('alliance', a, npcs)}${factionLine('horde', h, npcs)}</ul>`;
+    return `<li class="gst">
+      <div class="gsthead"><b>${esc(T('guide_stage').replace('{n}', st.n))}</b> · ${esc(st.slots.map(slotLabel).join(', '))}</div>
+      <div class="gq">${esc(qName(a))}</div>
+      ${body}
+    </li>`;
+  }).join('');
+  const chain = (c.chain || []).map((x, i) => {
+    const q = x.both || x.alliance || x.horde;
+    const reqs = x.both ? [prettyReq(qReq(x.both))] : [prettyReq(qReq(x.alliance)), prettyReq(qReq(x.horde))].filter(Boolean);
+    const uniq = [...new Set(reqs)];
+    return `<li value="${i + 1}"${x.turnin ? ' class="t05turn"' : ''}><a href="${esc(qLink(q))}" target="_blank" rel="noopener">${esc(qName(q))}</a>${uniq.length ? ` — ${esc(uniq.join(' / '))}` : ''}</li>`;
+  }).join('');
+  const notes = (G.tier05.notes || []).map(n => `<li>${esc(L2(n))}</li>`).join('');
+  const src = G.tier05.source || {};
+  return `<section class="gt05">
+    <h3>${esc(T('guide_t05'))} · ${esc(c.set || '')}</h3>
+    <ol class="gstages">${stages}</ol>
+    <details class="gchain">
+      <summary>${esc(T('guide_chain').replace('{n}', String((c.chain || []).length)))}</summary>
+      <ol class="gsteps">${chain}</ol>
+    </details>
+    <h4>${esc(T('guide_notes'))}</h4>
+    <ul class="gnotes">${notes}</ul>
+    <p class="gsrcnote">${esc(T('guide_src'))}: ${esc(L2(src) || 'Wowhead Forever')}</p>
+  </section>`;
+}
+
+function guideItem(slot, spec, it, c) {
+  const stageN = c ? ((G.tier05.slots || {})[slot] || 0) : 0;
+  const stage = stageN ? (c.stages || []).find(x => x.n === stageN) : null;
+  let body;
+  if (stage) {
+    const q = stage.quests.alliance || stage.quests.horde;
+    const needNames = (stage.need || []).map(nd => (lang() === 'ru' ? (nd.ru || nd.en) : nd.en)).join(', ');
+    const need = (stage.need || []).map(nd => {
+      const nm = lang() === 'ru' ? (nd.ru || nd.en) : nd.en;
+      const where = (lang() === 'ru' ? (nd.where_ru || []) : (nd.where_en || [])).join('; ');
+      return `<li><a href="${esc(WH(nd.id))}" target="_blank" rel="noopener">${esc(nm)}</a> — ${esc(where)}</li>`;
+    }).join('');
+    body = `<div class="gstage">${esc(T('guide_stage').replace('{n}', stage.n))} · <a href="${esc(qLink(q))}" target="_blank" rel="noopener">${esc(qName(q))}</a></div>
+      ${needNames ? `<div class="gneed"><b>${esc(T('guide_handin'))}</b> ${esc(needNames)}</div>` : ''}
+      ${need ? `<div class="gneed"><b>${esc(T('guide_tier0'))}</b><ul>${need}</ul></div>` : ''}`;
+  } else {
+    const srcs = isT05(it) ? [T('guide_t05_generic')] : SRC(it);
+    body = `<ul class="gsrc">${srcs.map(s => `<li>${esc(s)}</li>`).join('')}</ul>`;
+  }
+  return `<article class="gitem">
+    <div class="ghead"><img class="icon xs${it.q >= 3 ? ' q' + it.q : ''}" src="${ICON(it.icon)}" alt="" loading="lazy">
+      <a class="n" href="${esc(WH(spec[0]))}" target="_blank" rel="noopener" style="${qc(it)}" data-tip="${spec[0]}" data-sfx="${spec[2] || 0}">${esc(itemName(spec))}</a>
+      <span class="pslot">${esc(slotLabel(slot))}</span></div>
+    ${body}</article>`;
+}
+
+function renderGuide(sp, L) {
+  const c = (G.tier05 && G.tier05.classes || {})[state.cls];
+  const items = SLOT_ORDER.map(slot => {
+    const spec = L.gear[slot];
+    if (!spec || !spec[0]) return '';
+    const it = item(spec[0]);
+    if (!it) return '';
+    return guideItem(slot, spec, it, isT05(it) ? c : null);
+  }).join('');
+  const anyT05 = SLOT_ORDER.some(slot => {
+    const spec = L.gear[slot];
+    return spec && spec[0] && isT05(item(spec[0]));
+  });
+  const mapNote = anyT05 && !c ? `<p class="small gnomap">${esc(T('guide_nomap'))}</p>` : '';
+  $('plan').innerHTML = `${planHead(L)}
+    ${c && anyT05 ? t05Block(c) : ''}
+    ${mapNote}
+    <h3 class="gtitle">${esc(T('guide_where'))}</h3>
+    <div class="glist">${items}</div>`;
+}
+
 function renderPlan() {
   const sp = curSpec(), L = loadout(sp);
   if (!L) {
-    $('plan').innerHTML = `<h2>${esc(T('plan_title'))}</h2><div class="empty-note">${esc(T('plan_empty'))}</div>`;
+    $('plan').innerHTML = `${planHead(null)}<div class="empty-note">${esc(T('plan_empty'))}</div>`;
     return;
   }
+  if (state.planView === 'guide') { renderGuide(sp, L); return; }
   const lid = loadoutKey(sp);
   const st = planLoad(lid);
   const groups = new Map();
@@ -1146,8 +1290,7 @@ function renderPlan() {
     ? `<a class="btn primary" href="${esc(L.simLink)}" target="_blank" rel="noopener">${esc(T('plan_open_sim'))}</a>` : '';
   const wh = L.source === 'wowhead' ? ` <span class="status-badge wow">${esc(T('wowhead_badge'))}</span>` : '';
   $('plan').innerHTML = `
-    <h2>${esc(T('plan_title'))}${wh}</h2>
-    <p class="sub">${esc(T('plan_sub'))}</p>
+    ${planHead(L)}
     <div class="planhead">
       <div class="planprog"><b id="planprogress">${esc(T('plan_progress').replace('{d}', String(doneN)).replace('{t}', String(total)))}</b>
         <div class="pbar"><i id="planbar" style="width:${total ? Math.round(doneN / total * 100) : 0}%"></i></div><span class="pct" id="planpct">${total ? Math.round(doneN / total * 100) : 0}%</span></div>
@@ -1537,9 +1680,14 @@ document.addEventListener('click', e => {
   }
   if (t.closest('[data-sheetclose],#sheetback')) { closeSheet(); return; }
   if (!t.closest('#srcpick')) $('srcpick').open = false;
+  const pv = t.closest('[data-planview]');
+  if (pv) {
+    state.planView = pv.dataset.planview === 'guide' ? 'guide' : 'check';
+    renderPlan();
+    return;
+  }
   const pk = t.closest('[data-plan-kind]');
-  if (pk) {
-    const k = pk.dataset.planKind;
+  if (pk) {    const k = pk.dataset.planKind;
     if (state.planKinds.has(k)) state.planKinds.delete(k); else state.planKinds.add(k);
     pk.classList.toggle('on', state.planKinds.has(k));
     applyPlanFilter();
