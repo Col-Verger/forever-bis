@@ -2,10 +2,10 @@
  "status": "ok",
  "budget": "cheap",
  "metric": "dps",
- "value": 940.92,
+ "value": 943.49,
  "margin": 0.6,
  "hps": 0,
- "threat": 761.9,
+ "threat": 763.9,
  "title": {
   "ru": "Аффли (Wrack)",
   "en": "Affliction (Wrack)"
@@ -23,7 +23,7 @@
  "seed": 20261120,
  "searchIterations": 2500,
  "warnings": [],
- "simmedAt": "2026-11-30T03:46Z",
- "simCommit": "933a712",
+ "simmedAt": "2026-12-01T06:58Z",
+ "simCommit": "87ce9ed",
  "simLink": "https://www.wowsims.com/forever/warlock/dps/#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"
 }

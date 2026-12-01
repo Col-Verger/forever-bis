@@ -2,10 +2,10 @@
  "status": "ok",
  "budget": "cheap",
  "metric": "dps",
- "value": 869.86,
- "margin": 0.81,
+ "value": 870.54,
+ "margin": 0.82,
  "hps": 0,
- "threat": 709.3,
+ "threat": 709.9,
  "title": {
   "ru": "Демо (Shadow Brand)",
   "en": "Demo (Shadow Brand)"
@@ -23,7 +23,7 @@
  "seed": 20261120,
  "searchIterations": 2500,
  "warnings": [],
- "simmedAt": "2026-11-30T04:03Z",
- "simCommit": "933a712",
+ "simmedAt": "2026-12-01T07:41Z",
+ "simCommit": "87ce9ed",
  "simLink": "https://www.wowsims.com/forever/warlock/dps/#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"
 }

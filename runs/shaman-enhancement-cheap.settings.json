@@ -47,7 +47,7 @@
      "randomSuffix": 0
     },
     {
-     "id": 18524,
+     "id": 227005,
      "enchant": 0,
      "randomSuffix": 0
     },
@@ -62,7 +62,7 @@
      "randomSuffix": 0
     },
     {
-     "id": 272406,
+     "id": 284716,
      "enchant": 0,
      "randomSuffix": 0
     },
@@ -72,7 +72,7 @@
      "randomSuffix": 0
     },
     {
-     "id": 19289,
+     "id": 13965,
      "enchant": 0,
      "randomSuffix": 0
     },
@@ -460,7 +460,7 @@
         },
         "rhs": {
          "const": {
-          "val": "80%"
+          "val": "60%"
          }
         }
        }
