@@ -60,7 +60,7 @@
       "metric": "dps",
       "talents": "050021-53200032123012125001-055",
       "apls": "apls/adaptive.apl.siml",
-      "baseGear": "gear_sets/pre_raid.gear.siml",
+      "baseGear": "gear_sets/cat.gear.siml",
       "pool": "druid-melee",
       "specOptions": { "feralCatDruid": { "options": { "assumeBleedActive": true } } },
       "consumables": {
@@ -86,7 +86,7 @@
       "metric": "dps",
       "talents": "050022-5023030212310112501-055",
       "apls": "apls/adaptive.apl.siml",
-      "baseGear": "gear_sets/default.gear.siml",
+      "baseGear": "gear_sets/bear.gear.siml",
       "pool": "druid-melee",
       "specOptions": { "feralBearDruid": { "options": { "assumeBleedActive": true } } },
       "consumables": {
