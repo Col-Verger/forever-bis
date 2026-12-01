@@ -218,6 +218,20 @@ jobs:
           pattern: runs-*
           merge-multiple: true
 
+      # A build that failed once leaves runs/<build>.status.json behind. The merge
+      # only adds files, so a later success would keep that stale note in the repo.
+      - name: Drop status notes for builds that did finish
+        if: ${{ !inputs.skip_sims }}
+        run: |
+          python - <<'EOF'
+          import glob, os
+          for st in glob.glob('runs/*.status.json'):
+              bid = os.path.basename(st)[:-len('.status.json')]
+              if glob.glob(f'runs/{bid}-*.meta.json') or os.path.exists(f'runs/{bid}.meta.json'):
+                  os.remove(st)
+                  print('removed stale', st)
+          EOF
+
       - name: Fetch the sim, its commit hash and its item database
         run: |
           # Outside the site checkout: a clone inside it would dirty the work tree
