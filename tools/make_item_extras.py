@@ -75,7 +75,7 @@ def quest_goal(j):
 
 
 def www(url):
-    time.sleep(0.25)
+    time.sleep(0.5)
     req = urllib.request.Request(url, headers={
         'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36'})
     return urllib.request.urlopen(req, timeout=25).read().decode('utf-8', 'replace')
@@ -84,12 +84,13 @@ def www(url):
 def quest_giver(qid):
     """Giver, its coordinates and the required level from the Forever quest page."""
     h = ''
-    for _ in range(2):
+    for attempt in range(3):
         try:
             h = www(f'https://wow-forever.gg/db/quests/{qid}/')
             break
         except Exception:
             h = ''
+            time.sleep(1.5 * (attempt + 1))
     if not h:
         return {}
     flat = ' '.join(re.sub(r'<[^>]+>', ' ', h).split())
@@ -158,6 +159,14 @@ def main():
         for iid, extra in ex.map(work, jobs.items()):
             if extra and (extra.get('mats_en') or extra.get('goal_en')):
                 out[str(iid)] = extra
+    # Givers are the flakiest part: the site rate-limits parallel hits, so fill the
+    # missing ones one by one, slowly, after the parallel pass.
+    for iid, (kind, qid) in jobs.items():
+        if kind != 'quest' or str(iid) not in out or out[str(iid)].get('giver_en'):
+            continue
+        g = quest_giver(qid)
+        if g:
+            out[str(iid)].update(g)
     for iid, price in PIX.items():
         if str(iid) in G['items']:
             extra = out.setdefault(str(iid), {})
