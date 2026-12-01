@@ -1,9 +1,9 @@
 {
  "builds": [
   {
-   "id": "hunter-sv-cheap",
+   "id": "druid-balance-cheap",
    "status": "ok",
-   "value": 885.24,
+   "value": 860.15,
    "metric": "dps"
   }
  ]
