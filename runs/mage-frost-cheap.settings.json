@@ -119,6 +119,56 @@
      "action": {
       "castSpell": {
        "spellId": {
+        "itemId": 13937
+       }
+      }
+     },
+     "doAtValue": {
+      "math": {
+       "op": "OpMul",
+       "lhs": {
+        "math": {
+         "op": "OpAdd",
+         "lhs": {
+          "math": {
+           "op": "OpAdd",
+           "lhs": {
+            "spellCastTime": {
+             "spellId": {
+              "spellId": 10181
+             }
+            }
+           },
+           "rhs": {
+            "spellTravelTime": {
+             "spellId": {
+              "spellId": 10181
+             }
+            }
+           }
+          }
+         },
+         "rhs": {
+          "spellGcdHastedDuration": {
+           "spellId": {
+            "spellId": 13033
+           }
+          }
+         }
+        }
+       },
+       "rhs": {
+        "const": {
+         "val": "-1"
+        }
+       }
+      }
+     }
+    },
+    {
+     "action": {
+      "castSpell": {
+       "spellId": {
         "spellId": 13033
        }
       }

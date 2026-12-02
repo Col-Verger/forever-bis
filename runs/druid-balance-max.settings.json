@@ -118,6 +118,30 @@
    "prepullActions": [
     {
      "action": {
+      "castSpell": {
+       "spellId": {
+        "itemId": 13937
+       }
+      }
+     },
+     "doAtValue": {
+      "math": {
+       "op": "OpSub",
+       "lhs": {
+        "const": {
+         "val": "0s"
+        }
+       },
+       "rhs": {
+        "variableRef": {
+         "name": "ley to wrath"
+        }
+       }
+      }
+     }
+    },
+    {
+     "action": {
       "condition": {
        "spellIsKnown": {
         "spellId": {

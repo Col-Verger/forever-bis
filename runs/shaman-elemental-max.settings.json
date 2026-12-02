@@ -91,7 +91,7 @@
    ],
    "elixirIds": [
     250343,
-    9155,
+    13454,
     250338,
     250341,
     250335
@@ -136,6 +136,20 @@
   "rotation": {
    "type": "TypeAPL",
    "prepullActions": [
+    {
+     "action": {
+      "castSpell": {
+       "spellId": {
+        "itemId": 13937
+       }
+      }
+     },
+     "doAtValue": {
+      "const": {
+       "val": "-5.5s"
+      }
+     }
+    },
     {
      "action": {
       "castSpell": {
@@ -786,6 +800,7 @@
      3731,
      0,
      1428900,
+     0,
      0,
      0,
      0,

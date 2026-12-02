@@ -61,7 +61,7 @@
      "randomSuffix": 0
     },
     {
-     "id": 20682,
+     "id": 22339,
      "enchant": 0,
      "randomSuffix": 0
     },
@@ -115,6 +115,44 @@
   "rotation": {
    "type": "TypeAPL",
    "prepullActions": [
+    {
+     "action": {
+      "castSpell": {
+       "spellId": {
+        "itemId": 13937
+       }
+      }
+     },
+     "doAtValue": {
+      "math": {
+       "op": "OpMul",
+       "lhs": {
+        "math": {
+         "op": "OpAdd",
+         "lhs": {
+          "spellCastTime": {
+           "spellId": {
+            "spellId": 1326082
+           }
+          }
+         },
+         "rhs": {
+          "spellGcdHastedDuration": {
+           "spellId": {
+            "spellId": 1326082
+           }
+          }
+         }
+        }
+       },
+       "rhs": {
+        "const": {
+         "val": "-1"
+        }
+       }
+      }
+     }
+    },
     {
      "action": {
       "castSpell": {
@@ -227,6 +265,24 @@
     },
     {
      "action": {
+      "condition": {
+       "cmp": {
+        "op": "OpLe",
+        "lhs": {
+         "spellTimeToReady": {
+          "spellId": {
+           "spellId": 10199,
+           "rank": 7
+          }
+         }
+        },
+        "rhs": {
+         "const": {
+          "val": "200ms"
+         }
+        }
+       }
+      },
       "castSpell": {
        "spellId": {
         "spellId": 10199

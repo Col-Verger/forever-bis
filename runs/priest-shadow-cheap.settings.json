@@ -119,6 +119,20 @@
    "prepullActions": [
     {
      "action": {
+      "castSpell": {
+       "spellId": {
+        "itemId": 13937
+       }
+      }
+     },
+     "doAtValue": {
+      "const": {
+       "val": "-3s"
+      }
+     }
+    },
+    {
+     "action": {
       "condition": {
        "variableRef": {
         "name": "Troll"
@@ -782,6 +796,7 @@
      3731,
      0,
      1428900,
+     0,
      0,
      0,
      0,

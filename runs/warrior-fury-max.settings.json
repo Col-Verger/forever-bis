@@ -1773,6 +1773,28 @@
          }
         }
        }
+      },
+      {
+       "action": {
+        "condition": {
+         "multipleCdUsages": {
+          "targetSpellId": {
+           "itemId": 10725
+          },
+          "offset": {
+           "const": {
+            "val": "0ms"
+           }
+          },
+          "alignCdEnd": true
+         }
+        },
+        "castSpell": {
+         "spellId": {
+          "itemId": 10725
+         }
+        }
+       }
       }
      ]
     },

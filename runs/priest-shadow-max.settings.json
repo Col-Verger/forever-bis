@@ -32,7 +32,7 @@
      "enchant": 8218
     },
     {
-     "id": 226955
+     "id": 273922
     },
     {
      "id": 272411
@@ -57,7 +57,7 @@
      "enchant": 2544
     },
     {
-     "id": 226959,
+     "id": 273923,
      "enchant": 8492
     },
     {
@@ -118,6 +118,20 @@
   "rotation": {
    "type": "TypeAPL",
    "prepullActions": [
+    {
+     "action": {
+      "castSpell": {
+       "spellId": {
+        "itemId": 13937
+       }
+      }
+     },
+     "doAtValue": {
+      "const": {
+       "val": "-3s"
+      }
+     }
+    },
     {
      "action": {
       "condition": {
@@ -783,6 +797,7 @@
      3731,
      0,
      1428900,
+     0,
      0,
      0,
      0,

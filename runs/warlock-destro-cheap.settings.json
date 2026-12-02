@@ -37,7 +37,7 @@
      "randomSuffix": 0
     },
     {
-     "id": 226911,
+     "id": 13253,
      "enchant": 0,
      "randomSuffix": 0
     },
@@ -196,6 +196,44 @@
   "rotation": {
    "type": "TypeAPL",
    "prepullActions": [
+    {
+     "action": {
+      "castSpell": {
+       "spellId": {
+        "itemId": 13937
+       }
+      }
+     },
+     "doAtValue": {
+      "math": {
+       "op": "OpMul",
+       "lhs": {
+        "math": {
+         "op": "OpAdd",
+         "lhs": {
+          "spellCastTime": {
+           "spellId": {
+            "spellId": 17924
+           }
+          }
+         },
+         "rhs": {
+          "spellTravelTime": {
+           "spellId": {
+            "spellId": 17924
+           }
+          }
+         }
+        }
+       },
+       "rhs": {
+        "const": {
+         "val": "-0.9"
+        }
+       }
+      }
+     }
+    },
     {
      "action": {
       "castSpell": {
