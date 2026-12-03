@@ -1,9 +1,9 @@
 {
  "builds": [
   {
-   "id": "warlock-destro-cheap",
+   "id": "mage-arcanefire-cheap",
    "status": "ok",
-   "value": 884.57,
+   "value": 918.19,
    "metric": "dps"
   }
  ]

@@ -37,7 +37,7 @@
      "randomSuffix": 0
     },
     {
-     "id": 18407,
+     "id": 273941,
      "enchant": 8492,
      "randomSuffix": 0
     },
@@ -52,7 +52,7 @@
      "randomSuffix": 0
     },
     {
-     "id": 273943,
+     "id": 11822,
      "enchant": 8492,
      "randomSuffix": 0
     },
@@ -202,7 +202,8 @@
      "action": {
       "castSpell": {
        "spellId": {
-        "itemId": 13937
+        "spellId": 11661,
+        "rank": 9
        }
       }
      },
@@ -242,8 +243,7 @@
      "action": {
       "castSpell": {
        "spellId": {
-        "spellId": 11661,
-        "rank": 9
+        "itemId": 13937
        }
       }
      },
@@ -291,6 +291,13 @@
     }
    ],
    "priorityList": [
+    {
+     "action": {
+      "groupReference": {
+       "groupName": "Cooldowns (Aff)"
+      }
+     }
+    },
     {
      "action": {
       "autocastOtherCooldowns": {}
@@ -342,7 +349,7 @@
         "spellId": 603
        },
        "target": {
-        "type": "Target"
+        "type": "NextTarget"
        }
       }
      }
@@ -393,109 +400,6 @@
        "or": {
         "vals": [
          {
-          "auraIsActive": {
-           "auraId": {
-            "spellId": 17941
-           },
-           "includeReactionTime": true
-          }
-         },
-         {
-          "and": {
-           "vals": [
-            {
-             "variableRef": {
-              "name": "Improved Shadow Bolt Known"
-             }
-            },
-            {
-             "auraIsKnown": {
-              "auraId": {
-               "spellId": 1323392
-              }
-             }
-            },
-            {
-             "auraIsActive": {
-              "auraId": {
-               "spellId": 1323392
-              },
-              "includeReactionTime": true
-             }
-            },
-            {
-             "or": {
-              "vals": [
-               {
-                "auraIsInactive": {
-                 "sourceUnit": {
-                  "type": "CurrentTarget"
-                 },
-                 "auraId": {
-                  "spellId": 17794
-                 },
-                 "includeReactionTime": true
-                }
-               },
-               {
-                "cmp": {
-                 "op": "OpLt",
-                 "lhs": {
-                  "auraRemainingTime": {
-                   "sourceUnit": {
-                    "type": "CurrentTarget"
-                   },
-                   "auraId": {
-                    "spellId": 17794
-                   }
-                  }
-                 },
-                 "rhs": {
-                  "math": {
-                   "op": "OpAdd",
-                   "lhs": {
-                    "spellCastTime": {
-                     "spellId": {
-                      "spellId": 11661,
-                      "rank": 9
-                     }
-                    }
-                   },
-                   "rhs": {
-                    "spellTravelTime": {
-                     "spellId": {
-                      "spellId": 11661,
-                      "rank": 9
-                     }
-                    }
-                   }
-                  }
-                 }
-                }
-               }
-              ]
-             }
-            }
-           ]
-          }
-         }
-        ]
-       }
-      },
-      "castSpell": {
-       "spellId": {
-        "spellId": 11661,
-        "rank": 9
-       }
-      }
-     }
-    },
-    {
-     "action": {
-      "condition": {
-       "or": {
-        "vals": [
-         {
           "and": {
            "vals": [
             {
@@ -508,85 +412,6 @@
             }
            ]
           }
-         },
-         {
-          "and": {
-           "vals": [
-            {
-             "variableRef": {
-              "name": "Improved Shadow Bolt Known"
-             }
-            },
-            {
-             "auraIsKnown": {
-              "auraId": {
-               "spellId": 1323392
-              }
-             }
-            },
-            {
-             "auraIsActive": {
-              "auraId": {
-               "spellId": 1323392
-              },
-              "includeReactionTime": true
-             }
-            },
-            {
-             "or": {
-              "vals": [
-               {
-                "auraIsInactive": {
-                 "sourceUnit": {
-                  "type": "CurrentTarget"
-                 },
-                 "auraId": {
-                  "spellId": 17794
-                 },
-                 "includeReactionTime": true
-                }
-               },
-               {
-                "cmp": {
-                 "op": "OpLt",
-                 "lhs": {
-                  "auraRemainingTime": {
-                   "sourceUnit": {
-                    "type": "CurrentTarget"
-                   },
-                   "auraId": {
-                    "spellId": 17794
-                   }
-                  }
-                 },
-                 "rhs": {
-                  "math": {
-                   "op": "OpAdd",
-                   "lhs": {
-                    "spellCastTime": {
-                     "spellId": {
-                      "spellId": 11661,
-                      "rank": 9
-                     }
-                    }
-                   },
-                   "rhs": {
-                    "spellTravelTime": {
-                     "spellId": {
-                      "spellId": 11661,
-                      "rank": 9
-                     }
-                    }
-                   }
-                  }
-                 }
-                }
-               }
-              ]
-             }
-            }
-           ]
-          }
          }
         ]
        }
@@ -600,6 +425,7 @@
      }
     },
     {
+     "hide": true,
      "action": {
       "condition": {
        "or": {
@@ -666,7 +492,7 @@
        }
       },
       "groupReference": {
-       "groupName": "Cooldowns"
+       "groupName": "Cooldowns (Non-aff)"
       }
      }
     },
@@ -722,7 +548,7 @@
            },
            "rhs": {
             "const": {
-             "val": "30%"
+             "val": "6%"
             }
            }
           }
@@ -735,7 +561,7 @@
            },
            "rhs": {
             "const": {
-             "val": "60s"
+             "val": "15s"
             }
            }
           }
@@ -826,85 +652,6 @@
                 "spellId": 11713
                },
                "includeReactionTime": true
-              }
-             },
-             {
-              "auraIsInactive": {
-               "sourceUnit": {
-                "type": "Target"
-               },
-               "auraId": {
-                "spellId": 603
-               },
-               "includeReactionTime": true
-              }
-             }
-            ]
-           }
-          },
-          {
-           "and": {
-            "vals": [
-             {
-              "cmp": {
-               "op": "OpGe",
-               "lhs": {
-                "spellChanneledTicks": {
-                 "spellId": {
-                  "spellId": 1316697,
-                  "rank": 1
-                 }
-                }
-               },
-               "rhs": {
-                "const": {
-                 "val": "2"
-                }
-               }
-              }
-             },
-             {
-              "variableRef": {
-               "name": "Blood Fury Ready"
-              }
-             },
-             {
-              "or": {
-               "vals": [
-                {
-                 "cmp": {
-                  "op": "OpEq",
-                  "lhs": {
-                   "numberTargets": {}
-                  },
-                  "rhs": {
-                   "const": {
-                    "val": "1"
-                   }
-                  }
-                 }
-                },
-                {
-                 "cmp": {
-                  "op": "OpLe",
-                  "lhs": {
-                   "dotRemainingTime": {
-                    "targetUnit": {
-                     "type": "Target"
-                    },
-                    "spellId": {
-                     "spellId": 603
-                    }
-                   }
-                  },
-                  "rhs": {
-                   "const": {
-                    "val": "15"
-                   }
-                  }
-                 }
-                }
-               ]
               }
              }
             ]
@@ -1459,112 +1206,77 @@
       {
        "action": {
         "condition": {
-         "and": {
+         "or": {
           "vals": [
            {
-            "not": {
-             "val": {
-              "dotIsActive": {
-               "spellId": {
-                "spellId": 11713,
-                "rank": 6
+            "and": {
+             "vals": [
+              {
+               "not": {
+                "val": {
+                 "dotIsActive": {
+                  "spellId": {
+                   "spellId": 11672,
+                   "rank": 6
+                  }
+                 }
+                }
+               }
+              },
+              {
+               "cmp": {
+                "op": "OpGt",
+                "lhs": {
+                 "remainingTime": {}
+                },
+                "rhs": {
+                 "const": {
+                  "val": "6"
+                 }
+                }
                }
               }
-             }
+             ]
             }
            },
            {
-            "cmp": {
-             "op": "OpGt",
-             "lhs": {
-              "remainingTime": {}
-             },
-             "rhs": {
-              "const": {
-               "val": "12"
-              }
-             }
-            }
-           }
-          ]
-         }
-        },
-        "castSpell": {
-         "spellId": {
-          "spellId": 18288
-         }
-        }
-       }
-      },
-      {
-       "action": {
-        "condition": {
-         "and": {
-          "vals": [
-           {
-            "not": {
-             "val": {
-              "dotIsActive": {
-               "spellId": {
-                "spellId": 11713,
-                "rank": 6
+            "and": {
+             "vals": [
+              {
+               "cmp": {
+                "op": "OpLt",
+                "lhs": {
+                 "dotRemainingTime": {
+                  "targetUnit": {
+                   "type": "Target"
+                  },
+                  "spellId": {
+                   "spellId": 11672,
+                   "rank": 6
+                  }
+                 }
+                },
+                "rhs": {
+                 "const": {
+                  "val": "1.5"
+                 }
+                }
+               }
+              },
+              {
+               "cmp": {
+                "op": "OpGt",
+                "lhs": {
+                 "remainingTime": {}
+                },
+                "rhs": {
+                 "const": {
+                  "val": "8"
+                 }
+                }
                }
               }
-             }
-            }
-           },
-           {
-            "cmp": {
-             "op": "OpGt",
-             "lhs": {
-              "remainingTime": {}
-             },
-             "rhs": {
-              "const": {
-               "val": "12"
-              }
-             }
-            }
-           }
-          ]
-         }
-        },
-        "castSpell": {
-         "spellId": {
-          "spellId": 11713,
-          "rank": 6
-         }
-        }
-       }
-      },
-      {
-       "action": {
-        "condition": {
-         "and": {
-          "vals": [
-           {
-            "not": {
-             "val": {
-              "dotIsActive": {
-               "spellId": {
-                "spellId": 11672,
-                "rank": 6
-               }
-              }
-             }
-            }
-           },
-           {
-            "cmp": {
-             "op": "OpGt",
-             "lhs": {
-              "remainingTime": {}
-             },
-             "rhs": {
-              "const": {
-               "val": "9"
-              }
-             }
+             ]
             }
            }
           ]
@@ -1588,8 +1300,8 @@
              "val": {
               "dotIsActive": {
                "spellId": {
-                "spellId": 18881,
-                "rank": 4
+                "spellId": 11713,
+                "rank": 6
                }
               }
              }
@@ -1602,46 +1314,8 @@
               "remainingTime": {}
              },
              "rhs": {
-              "dotBaseDuration": {
-               "spellId": {
-                "spellId": 18881,
-                "rank": 4
-               }
-              }
-             }
-            }
-           },
-           {
-            "auraIsInactive": {
-             "sourceUnit": {
-              "type": "Target"
-             },
-             "auraId": {
-              "spellId": 17794
-             },
-             "includeReactionTime": true
-            }
-           },
-           {
-            "not": {
-             "val": {
-              "auraIsActive": {
-               "auraId": {
-                "spellId": 20572
-               },
-               "includeReactionTime": true
-              }
-             }
-            }
-           },
-           {
-            "not": {
-             "val": {
-              "spellIsChanneling": {
-               "spellId": {
-                "spellId": 1316697,
-                "rank": 1
-               }
+              "const": {
+               "val": "6"
               }
              }
             }
@@ -1651,8 +1325,98 @@
         },
         "castSpell": {
          "spellId": {
-          "spellId": 18881,
-          "rank": 4
+          "spellId": 11713,
+          "rank": 6
+         }
+        }
+       }
+      },
+      {
+       "action": {
+        "condition": {
+         "and": {
+          "vals": [
+           {
+            "or": {
+             "vals": [
+              {
+               "and": {
+                "vals": [
+                 {
+                  "not": {
+                   "val": {
+                    "dotIsActive": {
+                     "spellId": {
+                      "spellId": 18881
+                     }
+                    }
+                   }
+                  }
+                 },
+                 {
+                  "cmp": {
+                   "op": "OpGt",
+                   "lhs": {
+                    "remainingTime": {}
+                   },
+                   "rhs": {
+                    "const": {
+                     "val": "10"
+                    }
+                   }
+                  }
+                 }
+                ]
+               }
+              },
+              {
+               "and": {
+                "vals": [
+                 {
+                  "cmp": {
+                   "op": "OpLt",
+                   "lhs": {
+                    "dotRemainingTime": {
+                     "targetUnit": {
+                      "type": "Target"
+                     },
+                     "spellId": {
+                      "spellId": 18881
+                     }
+                    }
+                   },
+                   "rhs": {
+                    "const": {
+                     "val": "3"
+                    }
+                   }
+                  }
+                 },
+                 {
+                  "cmp": {
+                   "op": "OpGt",
+                   "lhs": {
+                    "remainingTime": {}
+                   },
+                   "rhs": {
+                    "const": {
+                     "val": "10"
+                    }
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             ]
+            }
+           }
+          ]
+         }
+        },
+        "castSpell": {
+         "spellId": {
+          "spellId": 18881
          }
         }
        }
@@ -1660,7 +1424,7 @@
      ]
     },
     {
-     "name": "Cooldowns",
+     "name": "Cooldowns (Non-aff)",
      "actions": [
       {
        "action": {
@@ -2214,6 +1978,189 @@
          "spellId": {
           "spellId": 11689,
           "rank": 6
+         }
+        }
+       }
+      }
+     ]
+    },
+    {
+     "name": "Cooldowns (Aff)",
+     "actions": [
+      {
+       "action": {
+        "condition": {
+         "and": {
+          "vals": [
+           {
+            "not": {
+             "val": {
+              "dotIsActive": {
+               "spellId": {
+                "spellId": 11713,
+                "rank": 6
+               }
+              }
+             }
+            }
+           },
+           {
+            "cmp": {
+             "op": "OpGt",
+             "lhs": {
+              "remainingTime": {}
+             },
+             "rhs": {
+              "const": {
+               "val": "12"
+              }
+             }
+            }
+           }
+          ]
+         }
+        },
+        "castSpell": {
+         "spellId": {
+          "spellId": 18288
+         }
+        }
+       }
+      },
+      {
+       "action": {
+        "condition": {
+         "and": {
+          "vals": [
+           {
+            "dotIsActive": {
+             "targetUnit": {
+              "type": "Target"
+             },
+             "spellId": {
+              "spellId": 11713
+             }
+            }
+           },
+           {
+            "dotIsActive": {
+             "targetUnit": {
+              "type": "Target"
+             },
+             "spellId": {
+              "spellId": 11672,
+              "rank": 6
+             }
+            }
+           },
+           {
+            "dotIsActive": {
+             "targetUnit": {
+              "type": "Target"
+             },
+             "spellId": {
+              "spellId": 18881
+             }
+            }
+           }
+          ]
+         }
+        },
+        "castSpell": {
+         "spellId": {
+          "spellId": 20572
+         }
+        }
+       }
+      },
+      {
+       "action": {
+        "condition": {
+         "and": {
+          "vals": [
+           {
+            "dotIsActive": {
+             "targetUnit": {
+              "type": "Target"
+             },
+             "spellId": {
+              "spellId": 11713
+             }
+            }
+           },
+           {
+            "dotIsActive": {
+             "targetUnit": {
+              "type": "Target"
+             },
+             "spellId": {
+              "spellId": 11672,
+              "rank": 6
+             }
+            }
+           },
+           {
+            "dotIsActive": {
+             "targetUnit": {
+              "type": "Target"
+             },
+             "spellId": {
+              "spellId": 18881
+             }
+            }
+           }
+          ]
+         }
+        },
+        "castSpell": {
+         "spellId": {
+          "itemId": 272438
+         }
+        }
+       }
+      },
+      {
+       "action": {
+        "condition": {
+         "and": {
+          "vals": [
+           {
+            "dotIsActive": {
+             "targetUnit": {
+              "type": "Target"
+             },
+             "spellId": {
+              "spellId": 11713
+             }
+            }
+           },
+           {
+            "dotIsActive": {
+             "targetUnit": {
+              "type": "Target"
+             },
+             "spellId": {
+              "spellId": 11672,
+              "rank": 6
+             }
+            }
+           },
+           {
+            "dotIsActive": {
+             "targetUnit": {
+              "type": "Target"
+             },
+             "spellId": {
+              "spellId": 18881
+             }
+            }
+           }
+          ]
+         }
+        },
+        "castSpell": {
+         "spellId": {
+          "itemId": 250937
          }
         }
        }

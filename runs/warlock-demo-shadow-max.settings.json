@@ -206,44 +206,6 @@
      "action": {
       "castSpell": {
        "spellId": {
-        "itemId": 13937
-       }
-      }
-     },
-     "doAtValue": {
-      "math": {
-       "op": "OpMul",
-       "lhs": {
-        "math": {
-         "op": "OpAdd",
-         "lhs": {
-          "spellCastTime": {
-           "spellId": {
-            "spellId": 11661
-           }
-          }
-         },
-         "rhs": {
-          "spellTravelTime": {
-           "spellId": {
-            "spellId": 11661
-           }
-          }
-         }
-        }
-       },
-       "rhs": {
-        "const": {
-         "val": "-0.9"
-        }
-       }
-      }
-     }
-    },
-    {
-     "action": {
-      "castSpell": {
-       "spellId": {
         "spellId": 11661
        }
       }
@@ -618,7 +580,8 @@
       },
       "castSpell": {
        "spellId": {
-        "spellId": 11661
+        "spellId": 11661,
+        "rank": 9
        }
       }
      }
@@ -742,7 +705,8 @@
      "action": {
       "castSpell": {
        "spellId": {
-        "spellId": 11661
+        "spellId": 11661,
+        "rank": 9
        }
       }
      }
@@ -1575,6 +1539,7 @@
        }
       },
       {
+       "hide": true,
        "action": {
         "condition": {
          "and": {
@@ -1680,7 +1645,7 @@
         },
         "castSpell": {
          "spellId": {
-          "itemId": 18820
+          "itemId": 272438
          }
         }
        }
@@ -1998,7 +1963,8 @@
         },
         "castSpell": {
          "spellId": {
-          "spellId": 11661
+          "spellId": 11661,
+          "rank": 9
          }
         }
        }
