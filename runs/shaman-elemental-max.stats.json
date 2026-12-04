@@ -42,6 +42,7 @@
   "AttackPower": 320,
   "BonusArmor": 80,
   "CritRating": 42,
+  "FireDamage": 10,
   "FireResistance": 35,
   "FrostResistance": 35,
   "HealingPower": 490,

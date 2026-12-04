@@ -4,7 +4,7 @@
  "metric": "dps",
  "value": 465.36,
  "margin": 0.35,
- "hps": 0,
+ "hps": 12.9,
  "threat": 388.1,
  "title": {
   "ru": "Смайт",
@@ -23,7 +23,7 @@
  "seed": 20261120,
  "searchIterations": 2500,
  "warnings": [],
- "simmedAt": "2026-12-03T05:22Z",
- "simCommit": "f0f0bb0",
+ "simmedAt": "2026-12-04T06:16Z",
+ "simCommit": "fc3a562",
  "simLink": "https://www.wowsims.com/forever/priest/dps/#eNrsUk9IVGsUP+e7d2bOnHnz7vXjPd71ew/fOGRNA4P3zjSL2szoKghMpNmrqDFgYDoQtLI/i4ocDUJwrIXpQoXAisLaBOXComCICGsRYgRRCUZQ27h3yqiMIIRazO+D8x3O+c6P33f4cYjQRAsjOI0ohYVqwaCg6VPtrNPQapg1enqQdXp5Flmn8bLJOo2shlmnk14sVnKvftrLh714d8J9/2zYjUujbjxz02SN3vQysE4z54zodnMxH3vVa7/rbB26gLNozu0u5pcmjZVJ4/mkMTuNy3g8v4bXp434iI/nBVTxU5Dl6uo2GZbYddXH8KMjq76t+vb38m2zTmjhDRFJJ9PJVNpOOXbKtm3Htp1Eyk47ace2bTuZSC0KrSxCTwSsiKMaSw4oH2t0ryUaYB9rCWdARlQd18QN0qXoBOWVHbtBBVmj8W1SmEI6qpG3yCiHoyEOJgPsi/lo4tDXQ0m7QX3qbTBCdL4y4v92xO3JRpXgevk/hy4jsU7zV1osZDP+J/mltoLg6mZMKWJ/zE9jj1EqZbERDXMo6Wot5lyt3u+KOfkvofqHQyWsPC+PolrPPjaDJfSzTgvv9yqu3N5n/yZUNUwldJlu51TlkrWf6XQ6dqlVrWeyTv33/V28Dsigqiz9Ws7SXoiuNdF1RAMAANiRPaVBSfujrz/fPVBIDBzIF7rnNHELSbnS0MJoWQQBAGCwJ1sDAADwV7a2NObiTqa+x8OjTHJGWIFIJr6Gv8aQhezm8u3ZmG/rxS/qU/fTTTsBAKBtKtsEAAAA2Xbsm32Lh0NtHfmuyL6O/v3dhROIYwgAALCciRONtFiDDx4Gm/0mRjCGHwYAXVSgAw=="
 }
