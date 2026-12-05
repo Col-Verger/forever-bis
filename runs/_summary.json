@@ -1,9 +1,9 @@
 {
  "builds": [
   {
-   "id": "warlock-smruin-cheap",
+   "id": "hunter-sv-weave-cheap",
    "status": "ok",
-   "value": 754.49,
+   "value": 985.27,
    "metric": "dps"
   }
  ]

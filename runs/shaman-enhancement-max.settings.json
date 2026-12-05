@@ -146,7 +146,8 @@
     11952,
     12662,
     15723,
-    17747
+    17747,
+    20520
    ],
    "extraIds": [
     12217,
@@ -468,6 +469,41 @@
       "castSpell": {
        "spellId": {
         "otherId": "OtherActionResourcePotion"
+       }
+      }
+     }
+    },
+    {
+     "action": {
+      "condition": {
+       "and": {
+        "vals": [
+         {
+          "selectedConjured": {
+           "conjuredId": {
+            "itemId": 20520
+           }
+          }
+         },
+         {
+          "cmp": {
+           "op": "OpLt",
+           "lhs": {
+            "currentManaPercent": {}
+           },
+           "rhs": {
+            "const": {
+             "val": "70%"
+            }
+           }
+          }
+         }
+        ]
+       }
+      },
+      "castSpell": {
+       "spellId": {
+        "itemId": 20520
        }
       }
      }
@@ -948,7 +984,8 @@
     }
    ]
   },
-  "reactionTimeMs": 100,
+  "reactionTimeMs": 150,
+  "reactionTimeMaxMs": 350,
   "distanceFromTarget": 5,
   "healingModel": {}
  },

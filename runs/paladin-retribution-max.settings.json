@@ -73,13 +73,13 @@
      "id": 284716
     },
     {
-     "id": 19325
+     "id": 272406
     },
     {
      "id": 22321
     },
     {
-     "id": 19289
+     "id": 272437
     },
     {
      "id": 272682,
@@ -1831,7 +1831,8 @@
     }
    ]
   },
-  "reactionTimeMs": 100,
+  "reactionTimeMs": 150,
+  "reactionTimeMaxMs": 350,
   "distanceFromTarget": 25
  },
  "encounter": {

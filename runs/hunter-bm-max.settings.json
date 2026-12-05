@@ -41,7 +41,7 @@
      "id": 271956
     },
     {
-     "id": 272414,
+     "id": 13340,
      "enchant": 7667
     },
     {
@@ -703,6 +703,7 @@
   "reactionTimeMs": 150,
   "reactionTimeMaxMs": 350,
   "channelClipDelayMs": 100,
+  "channelClipDelayMaxMs": 250,
   "distanceFromTarget": 12
  },
  "encounter": {

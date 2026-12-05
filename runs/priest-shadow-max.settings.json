@@ -28,11 +28,11 @@
      "enchant": 2544
     },
     {
-     "id": 22403,
+     "id": 18404,
      "enchant": 8218
     },
     {
-     "id": 273922
+     "id": 226955
     },
     {
      "id": 272411
@@ -57,7 +57,7 @@
      "enchant": 2544
     },
     {
-     "id": 273923,
+     "id": 226959,
      "enchant": 8492
     },
     {
@@ -751,8 +751,10 @@
     }
    ]
   },
-  "reactionTimeMs": 100,
+  "reactionTimeMs": 150,
+  "reactionTimeMaxMs": 350,
   "channelClipDelayMs": 100,
+  "channelClipDelayMaxMs": 250,
   "distanceFromTarget": 20
  },
  "encounter": {

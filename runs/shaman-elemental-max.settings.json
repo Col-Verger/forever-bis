@@ -277,6 +277,41 @@
     {
      "action": {
       "condition": {
+       "and": {
+        "vals": [
+         {
+          "selectedConjured": {
+           "conjuredId": {
+            "itemId": 20520
+           }
+          }
+         },
+         {
+          "cmp": {
+           "op": "OpLt",
+           "lhs": {
+            "currentManaPercent": {}
+           },
+           "rhs": {
+            "const": {
+             "val": "70%"
+            }
+           }
+          }
+         }
+        ]
+       }
+      },
+      "castSpell": {
+       "spellId": {
+        "itemId": 20520
+       }
+      }
+     }
+    },
+    {
+     "action": {
+      "condition": {
        "cmp": {
         "op": "OpLt",
         "lhs": {
@@ -755,7 +790,8 @@
     }
    ]
   },
-  "reactionTimeMs": 100,
+  "reactionTimeMs": 150,
+  "reactionTimeMaxMs": 350,
   "distanceFromTarget": 20,
   "healingModel": {}
  },

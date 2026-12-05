@@ -30,7 +30,7 @@
   "equipment": {
    "items": [
     {
-     "id": 226887
+     "id": 18421
     },
     {
      "id": 15411,
@@ -47,7 +47,7 @@
      "id": 226886
     },
     {
-     "id": 226885,
+     "id": 18375,
      "enchant": 7656
     },
     {
@@ -66,7 +66,7 @@
      "enchant": 911
     },
     {
-     "id": 284716
+     "id": 272408
     },
     {
      "id": 19325
@@ -664,6 +664,7 @@
   "reactionTimeMs": 150,
   "reactionTimeMaxMs": 350,
   "channelClipDelayMs": 100,
+  "channelClipDelayMaxMs": 250,
   "distanceFromTarget": 5
  },
  "encounter": {

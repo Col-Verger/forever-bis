@@ -36,7 +36,7 @@
      "randomSuffix": 0
     },
     {
-     "id": 273945,
+     "id": 271940,
      "enchant": 8207,
      "randomSuffix": 0
     },
@@ -1669,22 +1669,53 @@
       {
        "action": {
         "condition": {
-         "cmp": {
-          "op": "OpLt",
-          "lhs": {
-           "auraNumStacks": {
-            "sourceUnit": {
-             "type": "CurrentTarget"
-            },
-            "auraId": {
-             "spellId": 11597
-            },
-            "includeReactionTime": true
-           }
-          },
-          "rhs": {
-           "const": {
-            "val": "5"
+         "not": {
+          "val": {
+           "or": {
+            "vals": [
+             {
+              "cmp": {
+               "op": "OpGe",
+               "lhs": {
+                "auraNumStacks": {
+                 "sourceUnit": {
+                  "type": "CurrentTarget"
+                 },
+                 "auraId": {
+                  "spellId": 11597
+                 },
+                 "includeReactionTime": true
+                }
+               },
+               "rhs": {
+                "const": {
+                 "val": "5"
+                }
+               }
+              }
+             },
+             {
+              "auraIsActive": {
+               "sourceUnit": {
+                "type": "CurrentTarget"
+               },
+               "auraId": {
+                "spellId": 11198,
+                "tag": -1
+               }
+              }
+             },
+             {
+              "auraIsActive": {
+               "sourceUnit": {
+                "type": "CurrentTarget"
+               },
+               "auraId": {
+                "spellId": 11198
+               }
+              }
+             }
+            ]
            }
           }
          }
@@ -1704,34 +1735,69 @@
       {
        "action": {
         "condition": {
-         "and": {
-          "vals": [
-           {
-            "variableRef": {
-             "name": "Delay Check"
-            }
-           },
-           {
-            "cmp": {
-             "op": "OpLe",
-             "lhs": {
-              "auraRemainingTime": {
+         "not": {
+          "val": {
+           "or": {
+            "vals": [
+             {
+              "not": {
+               "val": {
+                "and": {
+                 "vals": [
+                  {
+                   "variableRef": {
+                    "name": "Delay Check"
+                   }
+                  },
+                  {
+                   "cmp": {
+                    "op": "OpLe",
+                    "lhs": {
+                     "auraRemainingTime": {
+                      "sourceUnit": {
+                       "type": "CurrentTarget"
+                      },
+                      "auraId": {
+                       "spellId": 11597
+                      }
+                     }
+                    },
+                    "rhs": {
+                     "const": {
+                      "val": "10s"
+                     }
+                    }
+                   }
+                  }
+                 ]
+                }
+               }
+              }
+             },
+             {
+              "auraIsActive": {
                "sourceUnit": {
                 "type": "CurrentTarget"
                },
                "auraId": {
-                "spellId": 11597
+                "spellId": 11198,
+                "tag": -1
                }
               }
              },
-             "rhs": {
-              "const": {
-               "val": "10s"
+             {
+              "auraIsActive": {
+               "sourceUnit": {
+                "type": "CurrentTarget"
+               },
+               "auraId": {
+                "spellId": 11198
+               }
               }
              }
-            }
+            ]
            }
-          ]
+          }
          }
         },
         "castSpell": {

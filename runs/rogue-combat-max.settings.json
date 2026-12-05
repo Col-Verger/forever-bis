@@ -1432,6 +1432,14 @@
                }
               ]
              }
+            },
+            {
+             "auraIsActive": {
+              "auraId": {
+               "spellId": 14177
+              },
+              "includeReactionTime": true
+             }
             }
            ]
           }

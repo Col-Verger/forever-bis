@@ -409,6 +409,13 @@
               },
               "includeReactionTime": true
              }
+            },
+            {
+             "auraIsKnown": {
+              "auraId": {
+               "spellId": 17941
+              }
+             }
             }
            ]
           }
