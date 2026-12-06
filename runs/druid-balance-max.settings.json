@@ -125,111 +125,52 @@
       }
      },
      "doAtValue": {
-      "math": {
-       "op": "OpSub",
-       "lhs": {
-        "const": {
-         "val": "0s"
-        }
-       },
-       "rhs": {
-        "variableRef": {
-         "name": "ley to wrath"
-        }
-       }
+      "const": {
+       "val": "-4s"
       }
      }
     },
     {
      "action": {
-      "condition": {
-       "spellIsKnown": {
-        "spellId": {
-         "spellId": 1259705
-        }
+      "castSpell": {
+       "spellId": {
+        "spellId": 1259705
        }
-      },
-      "groupReference": {
-       "groupName": "Read Leyline, then Wrath twice"
       }
      },
      "doAtValue": {
-      "math": {
-       "op": "OpSub",
-       "lhs": {
-        "const": {
-         "val": "0s"
-        }
-       },
-       "rhs": {
-        "variableRef": {
-         "name": "ley to wrath"
-        }
-       }
+      "const": {
+       "val": "-4s"
       }
      }
     },
     {
      "action": {
-      "groupReference": {
-       "groupName": "Read Leyline, then Wrath twice"
+      "castSpell": {
+       "spellId": {
+        "spellId": 9912,
+        "rank": 8
+       }
       }
      },
      "doAtValue": {
-      "math": {
-       "op": "OpAdd",
-       "lhs": {
-        "math": {
-         "op": "OpSub",
-         "lhs": {
-          "const": {
-           "val": "0s"
-          }
-         },
-         "rhs": {
-          "variableRef": {
-           "name": "wrath to pull"
-          }
-         }
-        }
-       },
-       "rhs": {
-        "const": {
-         "val": "0.05s"
-        }
-       }
+      "const": {
+       "val": "-2.4s"
       }
      }
     },
     {
      "action": {
-      "groupReference": {
-       "groupName": "Read Leyline, then Wrath twice"
+      "castSpell": {
+       "spellId": {
+        "spellId": 9912,
+        "rank": 8
+       }
       }
      },
      "doAtValue": {
-      "math": {
-       "op": "OpAdd",
-       "lhs": {
-        "math": {
-         "op": "OpSub",
-         "lhs": {
-          "const": {
-           "val": "0s"
-          }
-         },
-         "rhs": {
-          "variableRef": {
-           "name": "wrath flight"
-          }
-         }
-        }
-       },
-       "rhs": {
-        "const": {
-         "val": "0.05s"
-        }
-       }
+      "const": {
+       "val": "-0.9s"
       }
      }
     }
@@ -237,8 +178,102 @@
    "priorityList": [
     {
      "action": {
-      "groupReference": {
-       "groupName": "Spellblasting or a mana potion"
+      "condition": {
+       "cmp": {
+        "op": "OpLt",
+        "lhs": {
+         "currentManaPercent": {}
+        },
+        "rhs": {
+         "const": {
+          "val": "80%"
+         }
+        }
+       }
+      },
+      "castSpell": {
+       "spellId": {
+        "otherId": "OtherActionResourcePotion"
+       }
+      }
+     }
+    },
+    {
+     "action": {
+      "castSpell": {
+       "spellId": {
+        "otherId": "OtherActionOffensivePotion"
+       }
+      }
+     }
+    },
+    {
+     "action": {
+      "condition": {
+       "and": {
+        "vals": [
+         {
+          "selectedConjured": {
+           "conjuredId": {
+            "itemId": 20520
+           }
+          }
+         },
+         {
+          "cmp": {
+           "op": "OpLt",
+           "lhs": {
+            "currentManaPercent": {}
+           },
+           "rhs": {
+            "const": {
+             "val": "70%"
+            }
+           }
+          }
+         }
+        ]
+       }
+      },
+      "castSpell": {
+       "spellId": {
+        "itemId": 20520
+       }
+      }
+     }
+    },
+    {
+     "action": {
+      "condition": {
+       "and": {
+        "vals": [
+         {
+          "selectedConjured": {
+           "conjuredId": {
+            "itemId": 12662
+           }
+          }
+         },
+         {
+          "cmp": {
+           "op": "OpLt",
+           "lhs": {
+            "currentManaPercent": {}
+           },
+           "rhs": {
+            "const": {
+             "val": "70%"
+            }
+           }
+          }
+         }
+        ]
+       }
+      },
+      "castSpell": {
+       "spellId": {
+        "itemId": 12662
+       }
       }
      }
     },
@@ -250,108 +285,16 @@
     {
      "action": {
       "condition": {
-       "or": {
-        "vals": [
-         {
-          "and": {
-           "vals": [
-            {
-             "cmp": {
-              "op": "OpGe",
-              "lhs": {
-               "remainingTime": {}
-              },
-              "rhs": {
-               "const": {
-                "val": "380s"
-               }
-              }
-             }
-            },
-            {
-             "cmp": {
-              "op": "OpLt",
-              "lhs": {
-               "math": {
-                "op": "OpAdd",
-                "lhs": {
-                 "math": {
-                  "op": "OpMul",
-                  "lhs": {
-                   "currentManaRegen": {}
-                  },
-                  "rhs": {
-                   "const": {
-                    "val": "100"
-                   }
-                  }
-                 }
-                },
-                "rhs": {
-                 "currentMana": {}
-                }
-               }
-              },
-              "rhs": {
-               "maxMana": {}
-              }
-             }
-            }
-           ]
-          }
-         },
-         {
-          "and": {
-           "vals": [
-            {
-             "cmp": {
-              "op": "OpLt",
-              "lhs": {
-               "currentManaPercent": {}
-              },
-              "rhs": {
-               "const": {
-                "val": "40%"
-               }
-              }
-             }
-            },
-            {
-             "or": {
-              "vals": [
-               {
-                "cmp": {
-                 "op": "OpGt",
-                 "lhs": {
-                  "remainingTime": {}
-                 },
-                 "rhs": {
-                  "const": {
-                   "val": "30s"
-                  }
-                 }
-                }
-               },
-               {
-                "cmp": {
-                 "op": "OpLt",
-                 "lhs": {
-                  "currentManaPercent": {}
-                 },
-                 "rhs": {
-                  "const": {
-                   "val": "10%"
-                  }
-                 }
-                }
-               }
-              ]
-             }
-            }
-           ]
-          }
+       "cmp": {
+        "op": "OpLt",
+        "lhs": {
+         "currentManaPercent": {}
+        },
+        "rhs": {
+         "const": {
+          "val": "40%"
          }
-        ]
+        }
        }
       },
       "castSpell": {
@@ -363,1026 +306,184 @@
     },
     {
      "action": {
-      "groupReference": {
-       "groupName": "Hurricane on several targets"
+      "condition": {
+       "or": {
+        "vals": [
+         {
+          "cmp": {
+           "op": "OpGe",
+           "lhs": {
+            "numberTargets": {}
+           },
+           "rhs": {
+            "const": {
+             "val": "5"
+            }
+           }
+          }
+         },
+         {
+          "and": {
+           "vals": [
+            {
+             "cmp": {
+              "op": "OpEq",
+              "lhs": {
+               "numberTargets": {}
+              },
+              "rhs": {
+               "const": {
+                "val": "4"
+               }
+              }
+             }
+            },
+            {
+             "dotIsActiveOnAllTargets": {
+              "spellId": {
+               "spellId": 9835,
+               "rank": 10
+              }
+             }
+            },
+            {
+             "dotIsActiveOnAllTargets": {
+              "spellId": {
+               "spellId": 24977,
+               "rank": 5
+              }
+             }
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      "castSpell": {
+       "spellId": {
+        "spellId": 17402,
+        "rank": 3
+       }
       }
      }
     },
     {
      "action": {
-      "groupReference": {
-       "groupName": "Refresh Moonfire and Insect Swarm"
+      "condition": {
+       "cmp": {
+        "op": "OpLe",
+        "lhs": {
+         "remainingTime": {}
+        },
+        "rhs": {
+         "const": {
+          "val": "2.5s"
+         }
+        }
+       }
+      },
+      "castSpell": {
+       "spellId": {
+        "spellId": 9835,
+        "rank": 10
+       }
       }
      }
     },
     {
      "action": {
-      "groupReference": {
-       "groupName": "Starfire with Eclipse, otherwise Wrath"
+      "condition": {
+       "cmp": {
+        "op": "OpGt",
+        "lhs": {
+         "remainingTime": {}
+        },
+        "rhs": {
+         "const": {
+          "val": "8s"
+         }
+        }
+       }
+      },
+      "multidot": {
+       "spellId": {
+        "spellId": 9835,
+        "rank": 10
+       },
+       "maxDots": 4,
+       "maxOverlap": {}
       }
      }
-    }
-   ],
-   "groups": [
-    {
-     "name": "Read Leyline, then Wrath twice",
-     "actions": [
-      {
-       "action": {
-        "condition": {
-         "spellIsKnown": {
-          "spellId": {
-           "spellId": 1259705
-          }
-         }
-        },
-        "castSpell": {
-         "spellId": {
-          "spellId": 1259705
-         }
-        }
-       }
-      },
-      {
-       "action": {
-        "castSpell": {
-         "spellId": {
-          "spellId": 9912,
-          "rank": 8
-         }
-        }
-       }
-      }
-     ]
     },
     {
-     "name": "Spellblasting or a mana potion",
-     "actions": [
-      {
-       "action": {
-        "condition": {
-         "or": {
-          "vals": [
-           {
-            "variableRef": {
-             "name": "spellblast"
-            }
-           },
-           {
-            "variableRef": {
-             "name": "no mana potion needed"
-            }
-           }
-          ]
-         }
+     "action": {
+      "condition": {
+       "cmp": {
+        "op": "OpGt",
+        "lhs": {
+         "remainingTime": {}
         },
-        "castSpell": {
-         "spellId": {
-          "otherId": "OtherActionOffensivePotion"
+        "rhs": {
+         "const": {
+          "val": "8s"
          }
         }
        }
       },
-      {
-       "action": {
-        "condition": {
-         "not": {
-          "val": {
-           "or": {
-            "vals": [
-             {
-              "variableRef": {
-               "name": "spellblast"
-              }
-             },
-             {
-              "variableRef": {
-               "name": "no mana potion needed"
-              }
-             }
-            ]
-           }
-          }
-         }
-        },
-        "castSpell": {
-         "spellId": {
-          "otherId": "OtherActionResourcePotion"
-         }
-        }
-       }
+      "multidot": {
+       "spellId": {
+        "spellId": 24977,
+        "rank": 5
+       },
+       "maxDots": 4,
+       "maxOverlap": {}
       }
-     ]
+     }
     },
     {
-     "name": "Hurricane on several targets",
-     "actions": [
-      {
-       "action": {
-        "condition": {
-         "and": {
-          "vals": [
-           {
-            "auraIsKnown": {
-             "auraId": {
-              "spellId": 1323400
-             }
-            }
+     "action": {
+      "condition": {
+       "and": {
+        "vals": [
+         {
+          "auraIsActive": {
+           "auraId": {
+            "spellId": 408255
            },
-           {
-            "auraIsActive": {
-             "auraId": {
-              "spellId": 1323400
-             }
-            }
-           },
-           {
-            "cmp": {
-             "op": "OpGe",
-             "lhs": {
-              "numberTargets": {}
-             },
-             "rhs": {
-              "const": {
-               "val": "3"
-              }
-             }
-            }
-           }
-          ]
-         }
-        },
-        "castSpell": {
-         "spellId": {
-          "spellId": 17402,
-          "rank": 3
-         }
-        }
-       }
-      },
-      {
-       "action": {
-        "condition": {
-         "cmp": {
-          "op": "OpGe",
-          "lhs": {
-           "numberTargets": {}
-          },
-          "rhs": {
-           "const": {
-            "val": "5"
-           }
+           "includeReactionTime": true
           }
-         }
-        },
-        "castSpell": {
-         "spellId": {
-          "spellId": 17402,
-          "rank": 3
-         }
-        }
-       }
-      },
-      {
-       "action": {
-        "condition": {
-         "and": {
-          "vals": [
-           {
-            "cmp": {
-             "op": "OpGe",
-             "lhs": {
-              "numberTargets": {}
-             },
-             "rhs": {
-              "const": {
-               "val": "3"
-              }
-             }
-            }
-           },
-           {
-            "cmp": {
-             "op": "OpLt",
-             "lhs": {
-              "remainingTime": {}
-             },
-             "rhs": {
-              "const": {
-               "val": "14s"
-              }
-             }
-            }
-           }
-          ]
-         }
-        },
-        "castSpell": {
-         "spellId": {
-          "spellId": 17402,
-          "rank": 3
-         }
-        }
-       }
-      },
-      {
-       "action": {
-        "condition": {
-         "and": {
-          "vals": [
-           {
-            "cmp": {
-             "op": "OpEq",
-             "lhs": {
-              "numberTargets": {}
-             },
-             "rhs": {
-              "const": {
-               "val": "4"
-              }
-             }
-            }
-           },
-           {
-            "dotIsActiveOnAllTargets": {
-             "spellId": {
-              "spellId": 9835,
-              "rank": 10
-             }
-            }
-           },
-           {
-            "dotIsActiveOnAllTargets": {
-             "spellId": {
-              "spellId": 24977,
-              "rank": 5
-             }
-            }
-           }
-          ]
-         }
-        },
-        "castSpell": {
-         "spellId": {
-          "spellId": 17402,
-          "rank": 3
-         }
-        }
-       }
-      }
-     ]
-    },
-    {
-     "name": "Refresh Moonfire and Insect Swarm",
-     "actions": [
-      {
-       "action": {
-        "condition": {
-         "cmp": {
-          "op": "OpLe",
-          "lhs": {
-           "remainingTime": {}
-          },
-          "rhs": {
-           "const": {
-            "val": "2.5s"
-           }
-          }
-         }
-        },
-        "castSpell": {
-         "spellId": {
-          "spellId": 9835,
-          "rank": 10
-         }
-        }
-       }
-      },
-      {
-       "action": {
-        "condition": {
-         "cmp": {
-          "op": "OpGt",
-          "lhs": {
-           "remainingTime": {}
-          },
-          "rhs": {
-           "const": {
-            "val": "8s"
-           }
-          }
-         }
-        },
-        "multidot": {
-         "spellId": {
-          "spellId": 9835,
-          "rank": 10
          },
-         "maxDots": 4,
-         "maxOverlap": {}
-        }
-       }
-      },
-      {
-       "action": {
-        "condition": {
-         "cmp": {
-          "op": "OpGt",
-          "lhs": {
-           "remainingTime": {}
-          },
-          "rhs": {
-           "const": {
-            "val": "8s"
+         {
+          "not": {
+           "val": {
+            "spellIsCasting": {
+             "spellId": {
+              "spellId": 9876,
+              "rank": 6
+             }
+            }
            }
           }
          }
-        },
-        "multidot": {
-         "spellId": {
-          "spellId": 24977,
-          "rank": 5
-         },
-         "maxDots": 4,
-         "maxOverlap": {}
-        }
+        ]
+       }
+      },
+      "castSpell": {
+       "spellId": {
+        "spellId": 9876,
+        "rank": 6
        }
       }
-     ]
+     }
     },
     {
-     "name": "Starfire with Eclipse, otherwise Wrath",
-     "actions": [
-      {
-       "action": {
-        "condition": {
-         "and": {
-          "vals": [
-           {
-            "auraIsKnown": {
-             "auraId": {
-              "spellId": 1323400
-             }
-            }
-           },
-           {
-            "auraIsActive": {
-             "auraId": {
-              "spellId": 1323400
-             },
-             "includeReactionTime": true
-            }
-           },
-           {
-            "cmp": {
-             "op": "OpLt",
-             "lhs": {
-              "numberTargets": {}
-             },
-             "rhs": {
-              "const": {
-               "val": "3"
-              }
-             }
-            }
-           }
-          ]
-         }
-        },
-        "castSpell": {
-         "spellId": {
-          "spellId": 9876,
-          "rank": 6
-         }
-        }
-       }
-      },
-      {
-       "action": {
-        "condition": {
-         "and": {
-          "vals": [
-           {
-            "or": {
-             "vals": [
-              {
-               "not": {
-                "val": {
-                 "auraIsKnown": {
-                  "auraId": {
-                   "spellId": 1323400
-                  }
-                 }
-                }
-               }
-              },
-              {
-               "not": {
-                "val": {
-                 "auraIsActive": {
-                  "auraId": {
-                   "spellId": 1323400
-                  }
-                 }
-                }
-               }
-              }
-             ]
-            }
-           },
-           {
-            "not": {
-             "val": {
-              "spellIsHitCapped": {
-               "spellId": {
-                "spellId": 9912,
-                "rank": 8
-               }
-              }
-             }
-            }
-           },
-           {
-            "or": {
-             "vals": [
-              {
-               "and": {
-                "vals": [
-                 {
-                  "dotIsActive": {
-                   "spellId": {
-                    "spellId": 9835,
-                    "rank": 10
-                   }
-                  }
-                 },
-                 {
-                  "cmp": {
-                   "op": "OpLe",
-                   "lhs": {
-                    "dotRemainingTime": {
-                     "spellId": {
-                      "spellId": 9835,
-                      "rank": 10
-                     }
-                    }
-                   },
-                   "rhs": {
-                    "spellCastTime": {
-                     "spellId": {
-                      "spellId": 9912,
-                      "rank": 8
-                     }
-                    }
-                   }
-                  }
-                 }
-                ]
-               }
-              },
-              {
-               "and": {
-                "vals": [
-                 {
-                  "dotIsActive": {
-                   "spellId": {
-                    "spellId": 24977,
-                    "rank": 5
-                   }
-                  }
-                 },
-                 {
-                  "cmp": {
-                   "op": "OpLe",
-                   "lhs": {
-                    "dotRemainingTime": {
-                     "spellId": {
-                      "spellId": 24977,
-                      "rank": 5
-                     }
-                    }
-                   },
-                   "rhs": {
-                    "spellCastTime": {
-                     "spellId": {
-                      "spellId": 9912,
-                      "rank": 8
-                     }
-                    }
-                   }
-                  }
-                 }
-                ]
-               }
-              }
-             ]
-            }
-           }
-          ]
-         }
-        },
-        "castSpell": {
-         "spellId": {
-          "spellId": 9912,
-          "rank": 8
-         }
-        }
-       }
-      },
-      {
-       "action": {
-        "condition": {
-         "and": {
-          "vals": [
-           {
-            "auraIsActive": {
-             "auraId": {
-              "spellId": 408255
-             }
-            }
-           },
-           {
-            "or": {
-             "vals": [
-              {
-               "cmp": {
-                "op": "OpGt",
-                "lhs": {
-                 "auraNumStacks": {
-                  "auraId": {
-                   "spellId": 408255
-                  }
-                 }
-                },
-                "rhs": {
-                 "const": {
-                  "val": "1"
-                 }
-                }
-               }
-              },
-              {
-               "not": {
-                "val": {
-                 "spellIsCasting": {
-                  "spellId": {
-                   "spellId": 9876,
-                   "rank": 6
-                  }
-                 }
-                }
-               }
-              }
-             ]
-            }
-           }
-          ]
-         }
-        },
-        "castSpell": {
-         "spellId": {
-          "spellId": 9876,
-          "rank": 6
-         }
-        }
-       }
-      },
-      {
-       "action": {
-        "castSpell": {
-         "spellId": {
-          "spellId": 9912,
-          "rank": 8
-         }
-        }
-       }
-      }
-     ]
-    }
-   ],
-   "valueVariables": [
-    {
-     "name": "wrath flight",
-     "value": {
-      "spellTravelTime": {
+     "action": {
+      "castSpell": {
        "spellId": {
         "spellId": 9912,
         "rank": 8
        }
-      }
-     }
-    },
-    {
-     "name": "wrath to pull",
-     "value": {
-      "math": {
-       "op": "OpAdd",
-       "lhs": {
-        "spellCastTime": {
-         "spellId": {
-          "spellId": 9912,
-          "rank": 8
-         }
-        }
-       },
-       "rhs": {
-        "variableRef": {
-         "name": "wrath flight"
-        }
-       }
-      }
-     }
-    },
-    {
-     "name": "ley to wrath",
-     "value": {
-      "math": {
-       "op": "OpAdd",
-       "lhs": {
-        "math": {
-         "op": "OpAdd",
-         "lhs": {
-          "spellGcdHastedDuration": {
-           "spellId": {
-            "spellId": 9912,
-            "rank": 8
-           }
-          }
-         },
-         "rhs": {
-          "variableRef": {
-           "name": "wrath to pull"
-          }
-         }
-        }
-       },
-       "rhs": {
-        "const": {
-         "val": "50ms"
-        }
-       }
-      }
-     }
-    },
-    {
-     "name": "potion window",
-     "value": {
-      "min": {
-       "vals": [
-        {
-         "remainingTime": {}
-        },
-        {
-         "const": {
-          "val": "120s"
-         }
-        }
-       ]
-      }
-     }
-    },
-    {
-     "name": "rune ready in",
-     "value": {
-      "spellTimeToReady": {
-       "spellId": {
-        "itemId": 12662
-       }
-      }
-     }
-    },
-    {
-     "name": "innervate ready in",
-     "value": {
-      "spellTimeToReady": {
-       "spellId": {
-        "spellId": 29166
-       }
-      }
-     }
-    },
-    {
-     "name": "mana at window end",
-     "value": {
-      "math": {
-       "op": "OpAdd",
-       "lhs": {
-        "math": {
-         "op": "OpMul",
-         "lhs": {
-          "const": {
-           "val": "-45"
-          }
-         },
-         "rhs": {
-          "variableRef": {
-           "name": "potion window"
-          }
-         }
-        }
-       },
-       "rhs": {
-        "currentMana": {}
-       }
-      }
-     }
-    },
-    {
-     "name": "spellblast",
-     "value": {
-      "or": {
-       "vals": [
-        {
-         "cmp": {
-          "op": "OpGe",
-          "lhs": {
-           "variableRef": {
-            "name": "mana at window end"
-           }
-          },
-          "rhs": {
-           "const": {
-            "val": "0"
-           }
-          }
-         }
-        },
-        {
-         "and": {
-          "vals": [
-           {
-            "cmp": {
-             "op": "OpLt",
-             "lhs": {
-              "variableRef": {
-               "name": "rune ready in"
-              }
-             },
-             "rhs": {
-              "variableRef": {
-               "name": "potion window"
-              }
-             }
-            }
-           },
-           {
-            "cmp": {
-             "op": "OpGe",
-             "lhs": {
-              "variableRef": {
-               "name": "mana at window end"
-              }
-             },
-             "rhs": {
-              "const": {
-               "val": "-1200"
-              }
-             }
-            }
-           }
-          ]
-         }
-        },
-        {
-         "and": {
-          "vals": [
-           {
-            "cmp": {
-             "op": "OpLt",
-             "lhs": {
-              "math": {
-               "op": "OpAdd",
-               "lhs": {
-                "variableRef": {
-                 "name": "innervate ready in"
-                }
-               },
-               "rhs": {
-                "const": {
-                 "val": "20s"
-                }
-               }
-              }
-             },
-             "rhs": {
-              "variableRef": {
-               "name": "potion window"
-              }
-             }
-            }
-           },
-           {
-            "cmp": {
-             "op": "OpGe",
-             "lhs": {
-              "variableRef": {
-               "name": "mana at window end"
-              }
-             },
-             "rhs": {
-              "const": {
-               "val": "-3000"
-              }
-             }
-            }
-           }
-          ]
-         }
-        },
-        {
-         "and": {
-          "vals": [
-           {
-            "cmp": {
-             "op": "OpLt",
-             "lhs": {
-              "variableRef": {
-               "name": "rune ready in"
-              }
-             },
-             "rhs": {
-              "variableRef": {
-               "name": "potion window"
-              }
-             }
-            }
-           },
-           {
-            "cmp": {
-             "op": "OpLt",
-             "lhs": {
-              "math": {
-               "op": "OpAdd",
-               "lhs": {
-                "variableRef": {
-                 "name": "innervate ready in"
-                }
-               },
-               "rhs": {
-                "const": {
-                 "val": "20s"
-                }
-               }
-              }
-             },
-             "rhs": {
-              "variableRef": {
-               "name": "potion window"
-              }
-             }
-            }
-           },
-           {
-            "cmp": {
-             "op": "OpGe",
-             "lhs": {
-              "variableRef": {
-               "name": "mana at window end"
-              }
-             },
-             "rhs": {
-              "const": {
-               "val": "-4200"
-              }
-             }
-            }
-           }
-          ]
-         }
-        }
-       ]
-      }
-     }
-    },
-    {
-     "name": "no mana potion needed",
-     "value": {
-      "or": {
-       "vals": [
-        {
-         "cmp": {
-          "op": "OpLt",
-          "lhs": {
-           "math": {
-            "op": "OpMul",
-            "lhs": {
-             "const": {
-              "val": "73.3"
-             }
-            },
-            "rhs": {
-             "variableRef": {
-              "name": "potion window"
-             }
-            }
-           }
-          },
-          "rhs": {
-           "math": {
-            "op": "OpAdd",
-            "lhs": {
-             "math": {
-              "op": "OpAdd",
-              "lhs": {
-               "math": {
-                "op": "OpMul",
-                "lhs": {
-                 "currentManaRegen": {}
-                },
-                "rhs": {
-                 "variableRef": {
-                  "name": "potion window"
-                 }
-                }
-               }
-              },
-              "rhs": {
-               "currentMana": {}
-              }
-             }
-            },
-            "rhs": {
-             "const": {
-              "val": "-1000"
-             }
-            }
-           }
-          }
-         }
-        },
-        {
-         "and": {
-          "vals": [
-           {
-            "cmp": {
-             "op": "OpLt",
-             "lhs": {
-              "variableRef": {
-               "name": "rune ready in"
-              }
-             },
-             "rhs": {
-              "variableRef": {
-               "name": "potion window"
-              }
-             }
-            }
-           },
-           {
-            "cmp": {
-             "op": "OpLt",
-             "lhs": {
-              "math": {
-               "op": "OpMul",
-               "lhs": {
-                "const": {
-                 "val": "73.3"
-                }
-               },
-               "rhs": {
-                "variableRef": {
-                 "name": "potion window"
-                }
-               }
-              }
-             },
-             "rhs": {
-              "math": {
-               "op": "OpAdd",
-               "lhs": {
-                "math": {
-                 "op": "OpAdd",
-                 "lhs": {
-                  "math": {
-                   "op": "OpMul",
-                   "lhs": {
-                    "currentManaRegen": {}
-                   },
-                   "rhs": {
-                    "variableRef": {
-                     "name": "potion window"
-                    }
-                   }
-                  }
-                 },
-                 "rhs": {
-                  "currentMana": {}
-                 }
-                }
-               },
-               "rhs": {
-                "const": {
-                 "val": "200"
-                }
-               }
-              }
-             }
-            }
-           }
-          ]
-         }
-        }
-       ]
       }
      }
     }

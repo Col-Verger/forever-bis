@@ -39,8 +39,8 @@
   "CritRating": 35,
   "FireResistance": 35,
   "FrostResistance": 35,
-  "HealingPower": 409,
-  "Health": 6202,
+  "HealingPower": 402,
+  "Health": 6082,
   "HitRating": 20,
   "HolyDamage": 40,
   "Intellect": 421,
@@ -49,10 +49,10 @@
   "NatureResistance": 35,
   "ShadowDamage": 40,
   "ShadowResistance": 35,
-  "SpellDamage": 616,
+  "SpellDamage": 609,
   "SpellPiercing": 5,
-  "Spirit": 295,
-  "Stamina": 339,
+  "Spirit": 303,
+  "Stamina": 331,
   "Strength": 55
  }
 }

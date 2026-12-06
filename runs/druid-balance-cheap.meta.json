@@ -2,10 +2,10 @@
  "status": "ok",
  "budget": "cheap",
  "metric": "dps",
- "value": 861.01,
- "margin": 0.75,
+ "value": 851.49,
+ "margin": 0.73,
  "hps": 0,
- "threat": 857.9,
+ "threat": 851.0,
  "title": {
   "ru": "Баланс (Мункин)",
   "en": "Balance (Moonkin)"
@@ -23,7 +23,7 @@
  "seed": 20261120,
  "searchIterations": 2500,
  "warnings": [],
- "simmedAt": "2026-12-05T05:00Z",
- "simCommit": "0f5a06a",
- "simLink": "https://www.wowsims.com/forever/druid/balance/#eNrEVl1sHFcV3nNnPHv3rNe7vnHTyW1qX69jZzvxurOz3sTGqvxDqUpJUOUgARYPjL3jeKr1rLUz6So8laiolZCqUEKjuhJFTVUhC/owD4hG4kf0JVQCWVWI+BEQHKEgGSIblAj8hHZm117HDnGiiN4He3zPd77zf66RUkiBCgIYUYH/dD+Np+K8ilH6m9WEurYPo3TlAqiLYyjT368mMErfWk6pP+nAKP3takL9wQQq9D1LXR/BKP3dakL98wjK9MpqAmX6hwB+NUTJ9I3lFMr0w/cBZfqj5RRK9Nw8KnS9pN4cwQjK9P3lVDqbumxn/lHSb08P/fpW8vnX3oFFIDfGlyD+mn3jYvIvF5N/vZi8Bi/ba/DB95MTMgUVLpH9hULeMAw9lyvoei5v5LLZQqGQv0ykZUJXyOUOPIJR3oJSar2UFj55nBKmoIxEd3n7htKGrSXrjPDKoloxvTmcxAGMfSwrKNMP1o+vgMDOScssiuPWmZLtWP3Cm7Mc8cUaVnhVe8baA+cU9uyFKO8TnQLr9klnEx/bUJKYqIa4slg4XSrxGEaxRR/QCy5+eW/chk+epMB29TXkni3Zp+a8JmrWy0PqkwtWqTRdMl3Pdk6JckWYYt50TLFQ9uyyw2ROPhVh3wH+OuArwF8GHGejyLQUVRh5LsIpKijnh3QXn9AOU4l1+uQxCmyfT1JUYtLrNMKj2IJSTtc5mYpw6SyN4Ch7Ctu1JJUYma7LB/VezPC+4LolYA6u87p7JzKn9/JaAW9eB9bDu1egEw8+e7pSsWdMxxJlR7jWi1bFLAnPrJyyPJdleN8K9GD3pDVbsdw5caJcdmbtiiVMpyg+67jWjCdOVs3KPMvyIyuQwb6TnlkJEFXbmxOfmSnZC67VL8renFWp2q4VJl+VtKfvVRr2CN/X1HG8/pvFeawWTYbSH5/QFuGeZRjmx/BJnsXkhtKK6G6CkW8oj+IjTrkZLRzLKlpFLiNROXuKj2A+nXswdVX7O9wjvUP8KGosg7GPgihfvf48xnxofKa0NqowaQUitSlFyNc6JiPRjVeAdfKDO+SFJnmB5/Ew693J0WiJRpfkBt0mtRE+jFl2JFCDJrVBxEtKLelIV49j/JJSU2mh3/oQtpS1b8JeGqWLPx7MgLw1A8ZAweUNdtbNuwL7YSsHEznkTsTr4pTMIyzNxS6Q1oZPNYz2R7LXZgw6pJ9pzWWI+0DDTxUCU9K2QtScVej5E+wd4G8DfhvYOUDBOzGRjjfTBH9uVbQt3Yr4ETS6F7/Cp8L6G5u5fUw7QGUWe6FxwXGRbOJrTqKxmXs8qHEqM3xhqxpN6M0hYc/wp3GYHWt48rNbKmo8g/u1DtrCYr9oXIbB5UIv/wmNGLeCbZ48g2/fjwyXNi0bhTv2Mjvkk24KrNm7nSvWeGb788CO+iRPgfX6JB0oRzeVd9v9QSsV9HnXSGOiPo5V2ymWq6z9rNSG5LkIBpicobvGAUxUTjuWqFhm8YywHUaXoPYW3p42upDZjmNVXjS9JnlsCeqr0/g0smDmTa9uQFhOkWV9olFgaZ90UYkFw5UdLNRd3eZPbZsb70nN24RdkPh5CQ9paaqwRzeUjt1MhAXScYp9Cfs1jUosJN8WyG4GMaP1/S/e4G3L5gxdxzKbx3FtlErssE8OUagr7UxIuD4M3X1wg3ld1/G7wN6C+wzn/+XgoKHrxtvkLluefYPwswRntSKVWI9PBJVY0GDH8gP5Xes+4pMhCuwJn/RRCN/7+kN/ly5pVKaWqAvAzt9voora9F59G/bJ0fvzrZ5f/W/kDVgjxa9LkeAMjq1JfyL/ljZgWqk9hBhJf0+KBaKXZsfaQ1DH2IHFN2vnl6Pds8G5Omr8h6hRMar9nEQ+keONPVy+z+3O1/fDbffv/qow/rAjGQ5+Tr471mAe+yosLP0LvhafNO2i+ELw78erAG9CKL42qlF67vPqSx9fiU3IAjLwLPx3ADN10Eo="
+ "simmedAt": "2026-12-06T04:32Z",
+ "simCommit": "010d84c",
+ "simLink": "https://www.wowsims.com/forever/druid/balance/#eNrEUc9LY1cYfd99N+99+Z4xz6vI9Yo1BiwhbSSJeVTrIjHdlFb7Q/oH1KCWgIXSCIWuLBTalVgoFu1GVIpI66KLUoXSATfOYoYwODI/YMZxGBwISjKDzoyr4b0YnJEshTmLx+Gc85377v0IEWyQEALBJKhDH1q2pb4jE2+WArLcTCbu/wZyIUMc75QCZOLvRVv+10Im3ioF5J9ZMvCPcVkZIBNvlwLy/gBx3CkFiONdL75bTXGcK9rEcWsdiOM/RZt0nP2aDKxMyqMB0ojjetEOx+ztfORwMn6S67t+HPxsZgkWgB0MroE1kz9YDj5YDj5aDu7Bj/kybKwGsxxBwiZrdZzeZDIZTySceDzRm0zEYo7j9G4zvchwnz3TSZCpfKTblcmwST7SY6kCNRMqgzhuVIbOxVbyK5N8EcR/h8N+MskXS/bU1+M9/QXRrtqoKRpEXbCcpryavni34sSkFKgMjynxropSSLxF/iU0iNuri3Bx6r14tzqzRFRFqFN0EC6h+9MnuXrhqiO4Yu9rokO1X8ykqoV49BDE5+pT+kANkh1tREPo+6C54wQOxcQ7ngqvqCmiTcO9LGFpiKxNA8mI+PCXLVAu0/H0JxCdqoNE1EYu2EeaqxNP9jgFVZsTXarTa/Z5AYM4sb5C1jqzba40EVahOpGG2mlexn059y2svwGJ4//HUgI1hhuInoB7loG/DqsaEZY6X5PUH7M5KLOxH3TNQypT1u+x5/op5Ly9kBZe1P2ai+mJTJNHtJZM28K8i6vprgkPu+nkCybNUDp6hWlvBFOZy+37uH7f23+9pq9ccwYv+yb93ndkJVNrznwJ36w9he+tkdH8WOiL0W+/Gp/6GWAeqvZeOoo4+4mcvrHjz/IQROBDeDkAUEmuQw=="
 }

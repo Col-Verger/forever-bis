@@ -5,9 +5,9 @@
   "DodgePercent": 19.6182,
   "ExpertisePercent": 0.5,
   "MainHandCritRating": 84,
-  "MainHandDps": 47.241379310344826,
+  "MainHandDps": 50,
   "MainHandHitRating": 30,
-  "MeleeCritPercent": 29.8091,
+  "MeleeCritPercent": 27.8091,
   "MeleeHastePercent": 2.0100000000000007,
   "MeleeHitPercent": 8,
   "MeleeSpeedMultiplier": 1.0201,
@@ -44,7 +44,7 @@
   "ArcaneResistance": 35,
   "Armor": 3240,
   "ArmorNoMods": 385,
-  "AttackPower": 1375,
+  "AttackPower": 1384,
   "CritRating": 84,
   "ExpertiseRating": 5,
   "FireResistance": 48,
@@ -59,6 +59,6 @@
   "ShadowResistance": 35,
   "Spirit": 152,
   "Stamina": 272,
-  "Strength": 146
+  "Strength": 155
  }
 }

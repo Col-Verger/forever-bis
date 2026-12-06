@@ -2,10 +2,10 @@
  "status": "ok",
  "budget": "max",
  "metric": "dps",
- "value": 1008.95,
- "margin": 0.67,
+ "value": 999.61,
+ "margin": 0.6,
  "hps": 0,
- "threat": 1038.1,
+ "threat": 880.1,
  "title": {
   "ru": "MM (без пета)",
   "en": "MM (no pet)"
@@ -18,12 +18,12 @@
   "ru": "Ротация симулятора: turret",
   "en": "the sim's turret rotation"
  },
- "talents": "5-0053452511522051-5",
+ "talents": "502-0053552501520051-5",
  "iterations": 10000,
  "seed": 20261120,
  "searchIterations": 2500,
  "warnings": [],
- "simmedAt": "2026-12-05T04:35Z",
- "simCommit": "0f5a06a",
- "simLink": "https://www.wowsims.com/forever/hunter/dps/#eNrEVH+IFOUbv3dmdubd5+67O/feqvMdf/S6YV3L3bE7uqVXuXtCdRTJ5RpCBTnuzu4OtzvvsvOuh/1RF/SHhGYWiJ7+YWkllwVK/ZEQhUFUJJmJBYbIZWBBdChGbgQxs97d3J0RgdD7x8zzft73+Tw/3ud5gGCkIg1tRmVUQ6MIHURIPxzBsirqz4KCP3w/ql1qBwVf2oW07QpI+OyXKsj4QFm7ei8o+JP3otoPEVDwqVGkXfaQX86r2ktZkPDO0yooePcx1CL49byq7fII9p5WQcJ/7kEg4p1VkPCxdxEo+I83otq5GLSBgs98rWp7Q/GUOnFB7f7utWjyty2rD+xGQzteR2MI9uQ+HTpqfvD09wPjKLTD/vFQ9CJ6wZ5EHx2JrpNb0ZwQYuneZDK9clXaSKdSacNIplO96c8E6bQgTAi7O2A5LJhABNSNdTM/THnZotyslywexyCD1GuscmEBhHUFQt0SvsamYGMGlvGVaTjpAoXYOOqEaFPuABhqVCq0bjol68aN1BoX1np3mnInRB93LZpz7JpVp7ky4zoGuVvEJ0eH4vpxYREWSfuYMI3pMkgg9KbIQj0GaiKCZSL0t7XQtNvfRpbqi0GNR6DjOAqDiK8xIqihac+Jrmvwv3g7hA0PwviqrU8J5CH9AbiP9EMf6Qm61qhWmUMHzZHhADpQz5uO5TsMeEIIgTg4OJBo/chT+hP/loR0t1TBD1/C315fP0sO33DzK0ay+lowSPJv2LX4wptbCJBl9PvnMATDmc0Q4J5xYbl+G3Q1ZRUivrJdtQozNmR85BAiy/QlgSuPNirc7vWvhEDE38TIc+TJjWWLVizT5bRgVs2SRb0ScK08cwqUFWnedLntlHqoy6jN6Yhpc5c2HG5XqMMcy7viVapbZtyl5ha21aK2S+uWWdjWp/9jcRFGMjlu1vkUT9EulXk/LVmcckar26hbY5yO2LzMGpxWmGs7JWo6dKDBmc/Vp/fAssQSLBDlC1kCQZX0Vr3nyoxxX30ChUHZZFaGqe1oYuKAML0jPyHyKvI3M9Z6aIWxYd9OybQdam216tu8iPLcZg7ldtXqoznOanSkbFcsT23amztdOmI7hUbNS0K+wlyLsjqtNxzHz6HpFFpEnjnLzJf9vNEtVpHVLTpiVnyzzOnTH4M18XsgTVYCXMFTLw4r9NuhsylHoGNTy4pvAiJNuR3CDzdc7vONoy6YmwMVkRVEz3HTKXgmiqw+y+8+XYmHQDwhtSWs+QPIq3u/Ys61e+3g9Tl+cz+alt8KyEcC8nhAfjsgH92PDH1u1RJ/KvF6wzIWzy1XEgYFQkWz4nqH87o2qDm31gKHS+b1UpA3FkwX8UdZyjBiwcHZQo208eDsByB366v8MSiR0ElBwCHdyyTQxDIsTyFdxwUVCyT0s+LtQle8n7E08GrEIxBJ68QnuCzsQZNC4XmxzV/d2UnxgvC72EQvokWwALrw2CtIbe5Ad7XOJzObpfhBMexvRovZzhYcy/5/bJ+3Ps8sL/rrXMa4LmgKzSQ+Ftr+k8Wzt5bvkZvz3fHOLPzwqfTArY5kjf/dcDg7xZzdjGrjV9Ez7RtMu0A3+v2zHaF9qHV8MZPA+OX12uiZs+F1REMUdaMkWo2yaBANoRr6awB3DvqB"
+ "simmedAt": "2026-12-06T04:35Z",
+ "simCommit": "010d84c",
+ "simLink": "https://www.wowsims.com/forever/hunter/dps/#eNrEVV9sFNUa3zOzO3P2K3SnhwLDULiHvQF6N+1mO7D3Qu+Fbrm50HtvLullqyRqItPubHfS3TmbmbNt6oNW4gMaENGEQOEBBZVUNIHogyRGgy9qJCISMMEQUjFBE2MDgUiNiZnZbjttMcaExPOw853f+b7fd873b4FgpCAV7UIFVEYjCB1DSDusYEkRtSdBxu+9E1Nv1IGMb+xH6h4ZwvjSpwpI+GhBvf13kPGHb8fUr+tBxudHkHrTQ76/qqjPZyCM911QQMYHTqMqwQ9XFXW/R3DoggJh/PNBBCLeV4IwPv0WAhn/9GpMvdwIIZDxxc8V9VAk3qaMX1Oav3w5lrrbu+HoAdT97CtoFOGD2VPGu49/1TmG5L3W3W3fHI9dR89YE+j9k7EtUvU1Z4Ul6ZTemkql16XTejrVltZTqXRba/ojIXxBEMaF3fWwChaPIwJKj2P0DVBeMCk3nH6TxzFIEG7V17uwGKKaDJHmML7DarA+A0v41jSccoFC4xhqgNiktACgu1IsUsew+80pjbaNLmz2dCalBog95Jo0a1tl06HZAuMaBqlZxOdGuuPaGWEpFkndqDCNaRKEQWhtI0u0RlAS9VgiQnuoiqbd9hBZoS0HJV4PC86gKIj4DiOCEpm+OdlEVmy1Bk3KHFpiTu2dbjt9mBWL5nBSa5piFcdRSIuACCi9G3nmIr7CyD/Jmp4hNt/6f5Uit1q969O85bg8qS2bx6N7H/xFI9E0FRbG6yCqe7wY37a0mkAGSCZrOmXT5jTLLbufMptWypQzyguOOe2RDhWsokn/TQvGoElLhm14Km7ZcMykthYaEjEcIUJvyCMGMZ1avYVMeVDEKpYquWSb9i/4B2mHJGkJ5qJSKjGbdhlDAwG00+kzbNPPEOBxIQJiV1dnovohj2mP/F4S0lw1BT/fYXzl3vZZcnQqJp8xktE2g05Sv8Kuxpfc30OArEPbNIch+JzZDAHumSus0v4EiyYlBep9Y6tk5mZ8SPjkcURWak0BlZmCqGX9KfJoT8GkRdNwOc0ZJaPfpF7Nu2Yfs3OU5Wmf4Xopb6EuoxanQ4bFXVqxuVWkNrNNT8VrTbfAuEuNXjZoUsuljmnkhpPab3YTYaQjyw2H13jyVn+Bt9N+k3u1UxqmbplxOmTxAqtwWmSuV36GTTsrnPlcSa0FViaasEDkT6QwCEpYqzZ4tsAY983HURTknUZxgFq2KiaOCtM78i0iLyF/M+OthRYZG/D99BuWTc1B0xn2XtTHLWZTbpXMJM1yVp6q99LwzG3WunTIsnOVsheEviJz/aZ2Krbtx9Cwc1Uiz51p9BX8uNFeM+817pBRHKh2V1L7P2yM/w3SZB3ALVzLOKzW/gwNk1I9LNhZ9eK7gPpJqQ6i/6m43OcbQ4tgbgwURFYTLcsNO+e5yDNn1r2TmhyPgHg2HEqY8yeuV/d+xVyu89rBG2z4tSNoWn49IJ8MyGMB+Y2AfOoI0rW5VUv8Mcydiqkvn1uuJAoyRPJG0fUO53Vt0HJurQUOm+b1UpC3MRgu4s/uNl1vDP5TVFE9rW+dnQDyV229P1nDJHJOEHBE8yIJNLESSzVk0RlBwQKJfCd7u8gt76OvCGSNeAQiqZ74BDeFg2hCyD0thvzVnJkQrwk/ipPoObQMlsJiPPoiUib3InXhX6oaEx27wvFjYtTfjOQzDVW4MbNs9LC3Pu5YlffX5Q79nqDKtCPxgRD6QxbPPFi+/96fb82bs/AT59OdD/olG/3fHScyNebMLlQeu42eqNthWDna43fQHoQOo+rx9Y4Exi9sV0cuXopuISqiqBml0AaUQV2oG5XRLwMAwQY4iw=="
 }

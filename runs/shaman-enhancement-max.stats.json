@@ -19,15 +19,15 @@
   "RangedHitPercent": 8,
   "RangedHitRating": 50,
   "RangedSpeedMultiplier": 1.030301,
-  "SchoolHitPercentArcane": 8,
-  "SchoolHitPercentFire": 8,
-  "SchoolHitPercentFrost": 8,
-  "SchoolHitPercentHoly": 8,
-  "SchoolHitPercentNature": 8,
-  "SchoolHitPercentShadow": 8,
+  "SchoolHitPercentArcane": 17,
+  "SchoolHitPercentFire": 17,
+  "SchoolHitPercentFrost": 17,
+  "SchoolHitPercentHoly": 17,
+  "SchoolHitPercentNature": 17,
+  "SchoolHitPercentShadow": 17,
   "SpellCritPercent": 24.116500000000002,
   "SpellHastePercent": 1.0000000000000009,
-  "SpellHitPercent": 8
+  "SpellHitPercent": 17
  },
  "sets": [
   "The Five Thunders (2pc)",

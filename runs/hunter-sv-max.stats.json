@@ -33,21 +33,21 @@
   "ArcaneResistance": 27,
   "Armor": 4055,
   "ArmorNoMods": 385,
-  "AttackPower": 1626,
+  "AttackPower": 1635,
   "CritRating": 84,
   "FireResistance": 40,
   "FrostResistance": 27,
-  "HealingPower": 30,
+  "HealingPower": 10,
   "Health": 5793.700000000001,
   "HitRating": 50,
   "Intellect": 210,
-  "MP5": 71,
+  "MP5": 61,
   "Mana": 4590,
   "NatureResistance": 34,
   "RangedAttackPower": 2106,
   "ShadowResistance": 27,
   "Spirit": 154,
   "Stamina": 272,
-  "Strength": 161
+  "Strength": 170
  }
 }

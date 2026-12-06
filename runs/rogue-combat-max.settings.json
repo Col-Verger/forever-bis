@@ -81,7 +81,7 @@
      "randomSuffix": 0
     },
     {
-     "id": 871,
+     "id": 272684,
      "enchant": 1900,
      "randomSuffix": 0
     },
@@ -368,6 +368,11 @@
           "variableRef": {
            "name": "Vanish - Ambush"
           }
+         },
+         {
+          "variableRef": {
+           "name": "Vanish - Ghostly Missed"
+          }
          }
         ]
        }
@@ -386,59 +391,146 @@
        "and": {
         "vals": [
          {
-          "not": {
-           "val": {
-            "spellIsReady": {
-             "spellId": {
-              "spellId": 1857,
-              "rank": 2
+          "or": {
+           "vals": [
+            {
+             "not": {
+              "val": {
+               "spellIsReady": {
+                "spellId": {
+                 "spellId": 14278
+                }
+               }
+              }
+             }
+            },
+            {
+             "not": {
+              "val": {
+               "talentIsKnown": {
+                "talentId": {
+                 "spellId": 14278,
+                 "rank": 1
+                }
+               }
+              }
              }
             }
-           }
+           ]
           }
          },
          {
-          "not": {
-           "val": {
-            "spellIsReady": {
-             "spellId": {
-              "spellId": 14278
+          "or": {
+           "vals": [
+            {
+             "not": {
+              "val": {
+               "spellIsReady": {
+                "spellId": {
+                 "spellId": 14183
+                }
+               }
+              }
+             }
+            },
+            {
+             "not": {
+              "val": {
+               "talentIsKnown": {
+                "talentId": {
+                 "spellId": 14183,
+                 "rank": 1
+                }
+               }
+              }
              }
             }
-           }
+           ]
           }
          },
          {
-          "not": {
-           "val": {
-            "spellIsReady": {
-             "spellId": {
-              "spellId": 14183
+          "or": {
+           "vals": [
+            {
+             "not": {
+              "val": {
+               "spellIsReady": {
+                "spellId": {
+                 "spellId": 1857,
+                 "rank": 2
+                }
+               }
+              }
+             }
+            },
+            {
+             "not": {
+              "val": {
+               "variableRef": {
+                "name": "Use Vanish for Damage"
+               }
+              }
              }
             }
-           }
+           ]
           }
          },
          {
-          "not": {
-           "val": {
-            "spellIsReady": {
-             "spellId": {
-              "spellId": 14177
+          "or": {
+           "vals": [
+            {
+             "not": {
+              "val": {
+               "spellIsReady": {
+                "spellId": {
+                 "spellId": 14177
+                }
+               }
+              }
+             }
+            },
+            {
+             "not": {
+              "val": {
+               "talentIsKnown": {
+                "talentId": {
+                 "spellId": 14177,
+                 "rank": 1
+                }
+               }
+              }
              }
             }
-           }
+           ]
           }
          },
          {
-          "not": {
-           "val": {
-            "spellIsReady": {
-             "spellId": {
-              "spellId": 13877
+          "or": {
+           "vals": [
+            {
+             "not": {
+              "val": {
+               "spellIsReady": {
+                "spellId": {
+                 "spellId": 13877
+                }
+               }
+              }
+             }
+            },
+            {
+             "not": {
+              "val": {
+               "talentIsKnown": {
+                "talentId": {
+                 "spellId": 13877,
+                 "rank": 1
+                }
+               }
+              }
              }
             }
-           }
+           ]
           }
          },
          {
@@ -542,11 +634,24 @@
     {
      "action": {
       "condition": {
-       "auraIsActive": {
-        "auraId": {
-         "spellId": 6774
-        },
-        "includeReactionTime": true
+       "or": {
+        "vals": [
+         {
+          "auraIsActive": {
+           "auraId": {
+            "spellId": 6774
+           },
+           "includeReactionTime": true
+          }
+         },
+         {
+          "dotIsActive": {
+           "spellId": {
+            "spellId": 1325758
+           }
+          }
+         }
+        ]
        }
       },
       "autocastOtherCooldowns": {}
@@ -1141,9 +1246,40 @@
               },
               "rhs": {
                "const": {
-                "val": "3"
+                "val": "4"
                }
               }
+             }
+            },
+            {
+             "and": {
+              "vals": [
+               {
+                "not": {
+                 "val": {
+                  "talentIsKnown": {
+                   "talentId": {
+                    "spellId": 1316709,
+                    "rank": 1
+                   }
+                  }
+                 }
+                }
+               },
+               {
+                "cmp": {
+                 "op": "OpGe",
+                 "lhs": {
+                  "currentComboPoints": {}
+                 },
+                 "rhs": {
+                  "const": {
+                   "val": "3"
+                  }
+                 }
+                }
+               }
+              ]
              }
             }
            ]
@@ -1229,6 +1365,18 @@
            "val": {
             "variableRef": {
              "name": "Expose - Prevent Other Finishers"
+            }
+           }
+          }
+         },
+         {
+          "not": {
+           "val": {
+            "talentIsKnown": {
+             "talentId": {
+              "spellId": 1316709,
+              "rank": 1
+             }
             }
            }
           }
@@ -1454,15 +1602,29 @@
           }
          },
          {
-          "not": {
-           "val": {
-            "talentIsKnown": {
-             "talentId": {
-              "spellId": 1316709,
-              "rank": 1
+          "or": {
+           "vals": [
+            {
+             "not": {
+              "val": {
+               "talentIsKnown": {
+                "talentId": {
+                 "spellId": 1316709,
+                 "rank": 1
+                }
+               }
+              }
+             }
+            },
+            {
+             "talentIsKnown": {
+              "talentId": {
+               "spellId": 1310711,
+               "rank": 1
+              }
              }
             }
-           }
+           ]
           }
          },
          {
@@ -1494,6 +1656,14 @@
                "const": {
                 "val": "3s"
                }
+              }
+             }
+            },
+            {
+             "talentIsKnown": {
+              "talentId": {
+               "spellId": 1310711,
+               "rank": 1
               }
              }
             }
@@ -1607,6 +1777,11 @@
                    "val": "2s"
                   }
                  }
+                }
+               },
+               {
+                "variableRef": {
+                 "name": "Use Ambush with Ghostly"
                 }
                }
               ]
@@ -2255,13 +2430,21 @@
      }
     },
     {
+     "name": "Use Ambush with Ghostly",
+     "value": {
+      "const": {
+       "val": "false"
+      }
+     }
+    },
+    {
      "name": "Use Ambush when Vanishing",
      "value": {
       "and": {
        "vals": [
         {
          "const": {
-          "val": "true"
+          "val": "false"
          }
         },
         {
@@ -2851,33 +3034,14 @@
           },
           "rhs": {
            "const": {
-            "val": "8s"
+            "val": "6s"
            }
           }
          }
         },
         {
-         "auraIsInactive": {
-          "auraId": {
-           "spellId": 1329326
-          },
-          "includeReactionTime": true
-         }
-        },
-        {
          "or": {
           "vals": [
-           {
-            "not": {
-             "val": {
-              "spellIsReady": {
-               "spellId": {
-                "spellId": 14278
-               }
-              }
-             }
-            }
-           },
            {
             "and": {
              "vals": [
@@ -2919,6 +3083,15 @@
               }
              ]
             }
+           },
+           {
+            "not": {
+             "val": {
+              "variableRef": {
+               "name": "Use Ambush with Ghostly"
+              }
+             }
+            }
            }
           ]
          }
@@ -2959,31 +3132,22 @@
          }
         },
         {
-         "not": {
-          "val": {
-           "variableRef": {
-            "name": "Use Ambush Opener"
-           }
-          }
-         }
-        },
-        {
          "variableRef": {
           "name": "Use Vanish for Damage"
          }
         },
         {
-         "variableRef": {
-          "name": "Current Points less than 5"
-         }
-        },
-        {
          "not": {
           "val": {
            "variableRef": {
-            "name": "SnD Fall Imminent"
+            "name": "Use Ambush when Vanishing"
            }
           }
+         }
+        },
+        {
+         "variableRef": {
+          "name": "Current Points less than 5"
          }
         },
         {
@@ -3045,17 +3209,13 @@
          }
         },
         {
-         "not": {
-          "val": {
-           "variableRef": {
-            "name": "Use Ambush Opener"
-           }
-          }
+         "variableRef": {
+          "name": "Use Vanish for Damage"
          }
         },
         {
          "variableRef": {
-          "name": "Use Vanish for Damage"
+          "name": "Use Ambush when Vanishing"
          }
         },
         {
@@ -3072,15 +3232,6 @@
          }
         },
         {
-         "not": {
-          "val": {
-           "variableRef": {
-            "name": "SnD Fall Imminent"
-           }
-          }
-         }
-        },
-        {
          "cmp": {
           "op": "OpGe",
           "lhs": {
@@ -3089,6 +3240,57 @@
           "rhs": {
            "const": {
             "val": "1s"
+           }
+          }
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "name": "Vanish - Ghostly Missed",
+     "value": {
+      "and": {
+       "vals": [
+        {
+         "talentIsKnown": {
+          "talentId": {
+           "spellId": 14278,
+           "rank": 1
+          }
+         }
+        },
+        {
+         "not": {
+          "val": {
+           "dotIsActive": {
+            "spellId": {
+             "spellId": 11290
+            }
+           }
+          }
+         }
+        },
+        {
+         "not": {
+          "val": {
+           "spellIsReady": {
+            "spellId": {
+             "spellId": 14278
+            }
+           }
+          }
+         }
+        },
+        {
+         "not": {
+          "val": {
+           "auraIsActive": {
+            "auraId": {
+             "spellId": 1329326
+            },
+            "includeReactionTime": true
            }
           }
          }
