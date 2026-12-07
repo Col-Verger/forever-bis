@@ -113,6 +113,7 @@
   "talentsString": "5532220115001321--5553",
   "profession1": "Enchanting",
   "profession2": "Leatherworking",
+  "cooldowns": {},
   "rotation": {
    "type": "TypeAPL",
    "prepullActions": [
@@ -125,52 +126,111 @@
       }
      },
      "doAtValue": {
-      "const": {
-       "val": "-4s"
+      "math": {
+       "op": "OpSub",
+       "lhs": {
+        "const": {
+         "val": "0s"
+        }
+       },
+       "rhs": {
+        "variableRef": {
+         "name": "ley to wrath"
+        }
+       }
       }
      }
     },
     {
      "action": {
-      "castSpell": {
-       "spellId": {
-        "spellId": 1259705
+      "condition": {
+       "spellIsKnown": {
+        "spellId": {
+         "spellId": 1259705
+        }
        }
+      },
+      "groupReference": {
+       "groupName": "Read Leyline, then Wrath twice"
       }
      },
      "doAtValue": {
-      "const": {
-       "val": "-4s"
+      "math": {
+       "op": "OpSub",
+       "lhs": {
+        "const": {
+         "val": "0s"
+        }
+       },
+       "rhs": {
+        "variableRef": {
+         "name": "ley to wrath"
+        }
+       }
       }
      }
     },
     {
      "action": {
-      "castSpell": {
-       "spellId": {
-        "spellId": 9912,
-        "rank": 8
-       }
+      "groupReference": {
+       "groupName": "Read Leyline, then Wrath twice"
       }
      },
      "doAtValue": {
-      "const": {
-       "val": "-2.4s"
+      "math": {
+       "op": "OpAdd",
+       "lhs": {
+        "math": {
+         "op": "OpSub",
+         "lhs": {
+          "const": {
+           "val": "0s"
+          }
+         },
+         "rhs": {
+          "variableRef": {
+           "name": "wrath to pull"
+          }
+         }
+        }
+       },
+       "rhs": {
+        "const": {
+         "val": "0.05s"
+        }
+       }
       }
      }
     },
     {
      "action": {
-      "castSpell": {
-       "spellId": {
-        "spellId": 9912,
-        "rank": 8
-       }
+      "groupReference": {
+       "groupName": "Read Leyline, then Wrath twice"
       }
      },
      "doAtValue": {
-      "const": {
-       "val": "-0.9s"
+      "math": {
+       "op": "OpAdd",
+       "lhs": {
+        "math": {
+         "op": "OpSub",
+         "lhs": {
+          "const": {
+           "val": "0s"
+          }
+         },
+         "rhs": {
+          "variableRef": {
+           "name": "wrath flight"
+          }
+         }
+        }
+       },
+       "rhs": {
+        "const": {
+         "val": "0.05s"
+        }
+       }
       }
      }
     }
@@ -444,29 +504,8 @@
     {
      "action": {
       "condition": {
-       "and": {
-        "vals": [
-         {
-          "auraIsActive": {
-           "auraId": {
-            "spellId": 408255
-           },
-           "includeReactionTime": true
-          }
-         },
-         {
-          "not": {
-           "val": {
-            "spellIsCasting": {
-             "spellId": {
-              "spellId": 9876,
-              "rank": 6
-             }
-            }
-           }
-          }
-         }
-        ]
+       "variableRef": {
+        "name": "eclipse_handler"
        }
       },
       "castSpell": {
@@ -484,6 +523,193 @@
         "spellId": 9912,
         "rank": 8
        }
+      }
+     }
+    }
+   ],
+   "groups": [
+    {
+     "name": "Read Leyline, then Wrath twice",
+     "actions": [
+      {
+       "action": {
+        "condition": {
+         "spellIsKnown": {
+          "spellId": {
+           "spellId": 1259705
+          }
+         }
+        },
+        "castSpell": {
+         "spellId": {
+          "spellId": 1259705
+         }
+        }
+       }
+      },
+      {
+       "action": {
+        "castSpell": {
+         "spellId": {
+          "spellId": 9912,
+          "rank": 8
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "valueVariables": [
+    {
+     "name": "wrath flight",
+     "value": {
+      "spellTravelTime": {
+       "spellId": {
+        "spellId": 9912,
+        "rank": 8
+       }
+      }
+     }
+    },
+    {
+     "name": "wrath to pull",
+     "value": {
+      "math": {
+       "op": "OpAdd",
+       "lhs": {
+        "spellCastTime": {
+         "spellId": {
+          "spellId": 9912,
+          "rank": 8
+         }
+        }
+       },
+       "rhs": {
+        "variableRef": {
+         "name": "wrath flight"
+        }
+       }
+      }
+     }
+    },
+    {
+     "name": "ley to wrath",
+     "value": {
+      "math": {
+       "op": "OpAdd",
+       "lhs": {
+        "math": {
+         "op": "OpAdd",
+         "lhs": {
+          "spellGcdHastedDuration": {
+           "spellId": {
+            "spellId": 9912,
+            "rank": 8
+           }
+          }
+         },
+         "rhs": {
+          "variableRef": {
+           "name": "wrath to pull"
+          }
+         }
+        }
+       },
+       "rhs": {
+        "const": {
+         "val": "50ms"
+        }
+       }
+      }
+     }
+    },
+    {
+     "name": "eclipse_handler",
+     "value": {
+      "or": {
+       "vals": [
+        {
+         "and": {
+          "vals": [
+           {
+            "auraIsActive": {
+             "auraId": {
+              "spellId": 408255
+             },
+             "includeReactionTime": true
+            }
+           },
+           {
+            "not": {
+             "val": {
+              "spellIsCasting": {
+               "spellId": {
+                "spellId": 9876,
+                "rank": 6
+               }
+              }
+             }
+            }
+           }
+          ]
+         }
+        },
+        {
+         "and": {
+          "vals": [
+           {
+            "cmp": {
+             "op": "OpGe",
+             "lhs": {
+              "auraNumStacks": {
+               "auraId": {
+                "spellId": 408255
+               },
+               "includeReactionTime": true
+              }
+             },
+             "rhs": {
+              "const": {
+               "val": "2"
+              }
+             }
+            }
+           },
+           {
+            "spellIsCasting": {
+             "spellId": {
+              "spellId": 9876,
+              "rank": 6
+             }
+            }
+           }
+          ]
+         }
+        },
+        {
+         "and": {
+          "vals": [
+           {
+            "spellIsHitCapped": {
+             "spellId": {
+              "spellId": 9912,
+              "rank": 8
+             }
+            }
+           },
+           {
+            "spellIsCasting": {
+             "spellId": {
+              "spellId": 9912,
+              "rank": 8
+             }
+            }
+           }
+          ]
+         }
+        }
+       ]
       }
      }
     }

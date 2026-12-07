@@ -1,9 +1,9 @@
 {
  "builds": [
   {
-   "id": "mage-frost-max",
+   "id": "paladin-protection-max",
    "status": "ok",
-   "value": 877.52,
+   "value": 572.64,
    "metric": "dps"
   }
  ]

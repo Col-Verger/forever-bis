@@ -265,7 +265,7 @@
      }
     },
     {
-     "notes": "Five or more targets: Volley.",
+     "notes": "Four or more targets: Volley.",
      "action": {
       "condition": {
        "cmp": {
@@ -275,7 +275,7 @@
         },
         "rhs": {
          "const": {
-          "val": "5"
+          "val": "4"
          }
         }
        }
@@ -334,21 +334,8 @@
      }
     },
     {
-     "notes": "Serpent Sting on up to three targets while I have mana to spare.",
+     "notes": "Serpent Sting on up to three targets.",
      "action": {
-      "condition": {
-       "cmp": {
-        "op": "OpGt",
-        "lhs": {
-         "currentManaPercent": {}
-        },
-        "rhs": {
-         "const": {
-          "val": "50%"
-         }
-        }
-       }
-      },
       "multidot": {
        "spellId": {
         "spellId": 13555,
