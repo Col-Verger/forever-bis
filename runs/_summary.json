@@ -1,9 +1,9 @@
 {
  "builds": [
   {
-   "id": "paladin-protection-max",
+   "id": "hunter-mm-max",
    "status": "ok",
-   "value": 572.64,
+   "value": 999.61,
    "metric": "dps"
   }
  ]
