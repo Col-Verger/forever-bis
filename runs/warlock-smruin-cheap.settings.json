@@ -12,7 +12,7 @@
      "randomSuffix": 0
     },
     {
-     "id": 22403,
+     "id": 19426,
      "enchant": 8218,
      "randomSuffix": 0
     },
@@ -37,7 +37,7 @@
      "randomSuffix": 0
     },
     {
-     "id": 18407,
+     "id": 20716,
      "enchant": 0,
      "randomSuffix": 0
     },
@@ -175,7 +175,8 @@
     6373
    ],
    "mhWeaponImbueId": 13603,
-   "resourcePotId": 13444
+   "resourcePotId": 13444,
+   "offensivePotId": 250937
   },
   "buffs": {
    "greaterBlessingOfKings": true,

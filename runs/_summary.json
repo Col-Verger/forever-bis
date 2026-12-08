@@ -1,9 +1,9 @@
 {
  "builds": [
   {
-   "id": "hunter-mm-max",
+   "id": "priest-shadow-max",
    "status": "ok",
-   "value": 999.61,
+   "value": 918.27,
    "metric": "dps"
   }
  ]

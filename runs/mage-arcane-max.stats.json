@@ -20,7 +20,7 @@
   "SchoolHitPercentHoly": 12,
   "SchoolHitPercentNature": 12,
   "SchoolHitPercentShadow": 12,
-  "SpellCritPercent": 21.3232,
+  "SpellCritPercent": 21.508,
   "SpellHitPercent": 12
  },
  "sets": [
@@ -43,9 +43,9 @@
   "HealingPower": 436,
   "Health": 4885,
   "HitRating": 60,
-  "Intellect": 424,
+  "Intellect": 435,
   "MP5": 86,
-  "Mana": 7293,
+  "Mana": 7458,
   "NatureResistance": 50,
   "ShadowResistance": 50,
   "SpellDamage": 643,
