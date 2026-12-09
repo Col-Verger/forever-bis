@@ -2,7 +2,7 @@
  "status": "ok",
  "budget": "max",
  "metric": "dps",
- "value": 860.59,
+ "value": 857.97,
  "margin": 0.9,
  "hps": 36.7,
  "threat": 680.3,
@@ -23,7 +23,7 @@
  "seed": 20261120,
  "searchIterations": 2500,
  "warnings": [],
- "simmedAt": "2026-12-08T17:26Z",
- "simCommit": "b8eceff",
+ "simmedAt": "2026-12-09T02:56Z",
+ "simCommit": "9d41fb0",
  "simLink": "https://www.wowsims.com/forever/warlock/dps/#eNrEUl1MHFUU3jO/d84uO7MXouON1WEbWrIUGBZXbTVhQbRUk4Y0vK1NhP4x8rMNoE3rC6YtNJVusYDAEpMWSByI3RKCFZr4gNoUjCRIG2OwxoohMWhSmiY1wRfD7GLB4ptJz8s997vfd07udw5SAhroYEA1HIWLADYAdbHfFCJpCnsPZfLXZdCX01EmC92gx8MokI9uayiTvllN/yIDJTJdr39agjL5oBf0ey+hRL50AIEsngeUSedtbVUvkcSbSTj2h4YC+SoBKJCrsxrypL0OZXI3AXpvGHkyVI08uVXtnwNtysq+W2s+qCqP9cNZaIZ356VL8ghJpHWn96Sf18fZBLu/5YdnLuZfyu/PH8gfzD9tfvva+O6T1imrxWq3PrQuWB1Wp9VlJZq+boXrrXCjFaZaYSYG3R3Q2wFjtvqZrV611c9tddxWJ2z1hq1O2+o3tnplRv1uTJsb026OaX/+qvX1+T7u812AJz9JO53TktOacyZnZs+V/SP7H1T9fuLmWYiD+FMMrpcPg7o4oP48oMasXwbUkbLFghEYePsOnLKWYcJWSwQCOlzjng6GQqZpBs2CwlDQLDBDublmKGQGzZBpFk5xwiznXuDGJcxAmYnIa/dq/QrKKOYW5IUaqcC4XS7qZR6U/SLy87xrCVw0AQTYEGAPsC7APLoDvaPgRp78KFBOE3VAFtCJQD3XQPkHZRIKyAUbcQ/djd55aQPf40ck/SA6GG4PZBGRcq+72JZRjhGgZDj1xDzz8sOSqAeeIIJD9K5IblRKo9E6o8k6ULMAblReiUZrD0aP1TfSrSzT4UqbcVmyNM1gFJVRkFAgXW3goOciNI/tQD81UF2RPIjFR6L1x40mq+4Qpvnda/TlGLDUSbezrEe4c+BDnkxGNGQkzolOTneyFzAz8CwRKVmSVrGeCPOtSF70lJa/WmHsjdYbpdGKpLRnnbQnQl9mu9AfMIhIlSVptfFkB2yqTU++aciUOJciPtq4878bd65r3BmhhawAs+k29AVUwlOuysVkFJEvNLMcKDkzB3rebHQcHIpQhclrZq6lQxGdD2asmwFdEwWPrzeO1lAL3asLGUytxsPLZAQDLNsZK7/ZWP+1Uxt+PLnZj4OFG+906wpnYEpxLoIpr0+2wVra0gbv8y4nngvHee+xyoba6IGa3Ma6hnes+hGei3OIBCXCG1yZ4Z/lFIfbfDjsS6oywk/Fe1djuijzsBPfFwWHOF02igLL4Hos0RT+f+u9sXm9bZc34IMzoeKdTrZvMFycAsNvwdHh+3DCva/SOmhUVDYcOdR0BqA35cydogAh7Xv15rlbSkmaAS9CGMqgHNoB/h4AhGtTng=="
 }

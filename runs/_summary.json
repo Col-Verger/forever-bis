@@ -1,10 +1,11 @@
 {
  "builds": [
   {
-   "id": "priest-shadow-max",
+   "id": "priest-shadow-cheap",
    "status": "ok",
-   "value": 918.27,
+   "value": 892.03,
    "metric": "dps"
   }
  ]
-}
+}]
+}}
