@@ -2,10 +2,10 @@
  "status": "ok",
  "budget": "max",
  "metric": "dps",
- "value": 471.67,
+ "value": 468.94,
  "margin": 0.35,
  "hps": 13.7,
- "threat": 393.3,
+ "threat": 391.1,
  "title": {
   "ru": "Смайт",
   "en": "Smite"
@@ -23,7 +23,7 @@
  "seed": 20261120,
  "searchIterations": 2500,
  "warnings": [],
- "simmedAt": "2026-12-09T02:57Z",
- "simCommit": "9d41fb0",
+ "simmedAt": "2026-12-09T17:29Z",
+ "simCommit": "43f41e0",
  "simLink": "https://www.wowsims.com/forever/priest/dps/#eNrsUk1IVFEUPue+NzN3zjS956XoeQsbh6xpYPC+N82iNjO6CgITafYpagwUmA4ErexnEYqTbYQZa1G6UCHQorA2QT9gUDBFhCWECEGUghDUNt6bMiojCKEW81249+Ocew7fOXwU4miihRGcQBTMQvnI4EHTJ9tJ50MrYdL4m5Ok88GVMOl8tGySzoc9PlhE0nnB4wPevTDjRi56vPTe/VlYdu/5ETd+6Z7LF56ZBKTzyctGdK85l4t9OK4+dbQOXcMpNKcPFnLzY8bSmPF2zJiawEU8n1vFOxNGfNhHswyq+CuIcnV1GwyLHbjlI/jTEVXfVn37f/m2Wedo4V0WSTkpJ5lSSVsllVK2UnYiqVJ2ylZKKSeRnGNamYVeM1hiZzUSFJA+0viTlmiAfKQl7D4RkXVUEze4LlgHSC9sqwYZJI2P7hHMZMKWjbRLRCkcDVHQCZAv5uNXT/1c5KgG+S23TgnnVyol/l9L3JxolAmqFzspdAM56Xz2ZouFZMY3c7/QlhBc3YRJyckf8/PiKxRSWmREwxRyXK2FrKvVm66QFds5ym0UKmHle3kE5Rr7mgyW0E86f/j5sKTK6w27laOsIV5Ct9ODrKw8ovZ7O52fm2mVa0zUyR2/38VyQARlZem3s5b2jnWuss4zGgAAwL7MgAYlbVNPb66rL5/oO5HLd01r7D5y6UpDC6NlFgQAgP7uTA0AAMCWTG2p6OJxur7bw8u0M8msQCQdX8V/Y8h8ZmP7HVq/3+7rP8THn6aa9gMAQNt4pgkAAAAyR7Fn6iOeDrW15zojR9p7j3XlLyAWEQAAYDEd53y4xep//iLY7DcxgjH8MgAd1KBu"
 }
