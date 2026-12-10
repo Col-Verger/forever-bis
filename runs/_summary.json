@@ -1,9 +1,9 @@
 {
  "builds": [
   {
-   "id": "priest-shadow-cheap",
+   "id": "warlock-affwrack-cheap",
    "status": "ok",
-   "value": 892.03,
+   "value": 958.23,
    "metric": "dps"
   }
  ]
