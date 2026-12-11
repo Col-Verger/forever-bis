@@ -16,7 +16,7 @@
      "randomSuffix": 0
     },
     {
-     "id": 226936,
+     "id": 280454,
      "enchant": 0,
      "randomSuffix": 0
     },
@@ -26,27 +26,27 @@
      "randomSuffix": 0
     },
     {
-     "id": 13314,
+     "id": 280450,
      "enchant": 0,
      "randomSuffix": 0
     },
     {
-     "id": 226929,
+     "id": 19595,
      "enchant": 7665,
      "randomSuffix": 0
     },
     {
      "id": 226930,
-     "enchant": 2615,
+     "enchant": 931,
      "randomSuffix": 0
     },
     {
-     "id": 272393,
+     "id": 278659,
      "enchant": 0,
      "randomSuffix": 0
     },
     {
-     "id": 226933,
+     "id": 278389,
      "enchant": 2544,
      "randomSuffix": 0
     },
@@ -71,7 +71,7 @@
      "randomSuffix": 0
     },
     {
-     "id": 13968,
+     "id": 278304,
      "enchant": 0,
      "randomSuffix": 0
     },
@@ -225,29 +225,39 @@
      },
      "doAtValue": {
       "math": {
-       "op": "OpMul",
+       "op": "OpAdd",
        "lhs": {
         "math": {
-         "op": "OpAdd",
+         "op": "OpMul",
          "lhs": {
-          "spellCastTime": {
-           "spellId": {
-            "spellId": 10181
+          "math": {
+           "op": "OpAdd",
+           "lhs": {
+            "spellCastTime": {
+             "spellId": {
+              "spellId": 10181
+             }
+            }
+           },
+           "rhs": {
+            "spellTravelTime": {
+             "spellId": {
+              "spellId": 10181
+             }
+            }
            }
           }
          },
          "rhs": {
-          "spellTravelTime": {
-           "spellId": {
-            "spellId": 10181
-           }
+          "const": {
+           "val": "-1"
           }
          }
         }
        },
        "rhs": {
         "const": {
-         "val": "-1"
+         "val": "0.05s"
         }
        }
       }

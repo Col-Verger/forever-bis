@@ -1,9 +1,9 @@
 {
  "builds": [
   {
-   "id": "warlock-affwrack-cheap",
+   "id": "hunter-sv-weave-cheap",
    "status": "ok",
-   "value": 958.23,
+   "value": 1032.58,
    "metric": "dps"
   }
  ]
