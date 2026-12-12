@@ -1,10 +1,9 @@
 {
  "builds": [
   {
-   "id": "warrior-fury-2h-max",
-   "status": "ok",
-   "value": 958.35,
-   "metric": "dps"
+   "id": "shaman-enhancement",
+   "status": "failed",
+   "reason": "FileNotFoundError: [Errno 2] No such file or directory: 'forever/ui/specs/shaman/enhancement/builds/default.build.json'"
   }
  ]
 }

@@ -2,16 +2,16 @@
  "pseudo": {
   "BlockValueMultiplier": 1,
   "CastSpeedMultiplier": 1,
-  "DodgePercent": 29.95,
+  "DodgePercent": 29.65,
   "FeralCombatSkill": 1,
-  "MainHandCritRating": 63,
+  "MainHandCritRating": 77,
   "MainHandDps": 78.5,
   "MainHandHitRating": 20,
-  "MeleeCritPercent": 48.45,
+  "MeleeCritPercent": 47.15,
   "MeleeHitPercent": 4,
   "MeleeSpeedMultiplier": 1,
-  "RangedCritPercent": 48.45,
-  "RangedCritRating": 63,
+  "RangedCritPercent": 47.15,
+  "RangedCritRating": 77,
   "RangedCritSuppressionPercent": 4.8,
   "RangedHitPercent": 4,
   "RangedHitRating": 20,
@@ -22,7 +22,7 @@
   "SchoolHitPercentHoly": 4,
   "SchoolHitPercentNature": 4,
   "SchoolHitPercentShadow": 4,
-  "SpellCritPercent": 27.642,
+  "SpellCritPercent": 26.642,
   "SpellHitPercent": 4
  },
  "sets": [
@@ -31,16 +31,16 @@
   "Feralheart Raiment (4pc)"
  ],
  "stats": {
-  "Agility": 501,
+  "Agility": 495,
   "ArcaneResistance": 40,
-  "Armor": 2985,
+  "Armor": 2973,
   "ArmorNoMods": 885,
-  "AttackPower": 1784,
-  "CritRating": 63,
+  "AttackPower": 1778,
+  "CritRating": 77,
   "FireResistance": 40,
   "FrostResistance": 40,
   "HealingPower": 65,
-  "Health": 7400.400000000001,
+  "Health": 7321.650000000001,
   "HitRating": 20,
   "Intellect": 260,
   "MP5": 53,
@@ -49,7 +49,7 @@
   "RangedAttackPower": 124,
   "ShadowResistance": 40,
   "Spirit": 200,
-  "Stamina": 363,
+  "Stamina": 358,
   "Strength": 371
  }
 }

@@ -33,7 +33,7 @@
      "id": 280898
     },
     {
-     "id": 278271,
+     "id": 18404,
      "enchant": 904
     },
     {
@@ -62,13 +62,13 @@
      "enchant": 1508
     },
     {
-     "id": 280894
+     "id": 278919
     },
     {
      "id": 278433
     },
     {
-     "id": 19325
+     "id": 278426
     },
     {
      "id": 22321
@@ -684,10 +684,25 @@
      }
     },
     {
+     "notes": "Raptor Strike ready: the instant Multi-Shot, so the walk in waits for nothing. Otherwise Aimed Shot, which shares its cooldown.",
      "action": {
       "condition": {
-       "variableRef": {
-        "name": "Use Multi-Shot"
+       "and": {
+        "vals": [
+         {
+          "variableRef": {
+           "name": "Use Multi-Shot"
+          }
+         },
+         {
+          "spellIsReady": {
+           "spellId": {
+            "spellId": 14266,
+            "rank": 8
+           }
+          }
+         }
+        ]
        }
       },
       "castSpell": {
@@ -700,63 +715,28 @@
     {
      "action": {
       "condition": {
-       "and": {
-        "vals": [
-         {
-          "variableRef": {
-           "name": "Use Aimed Shot"
-          }
-         },
-         {
-          "or": {
-           "vals": [
-            {
-             "cmp": {
-              "op": "OpLe",
-              "lhs": {
-               "math": {
-                "op": "OpAdd",
-                "lhs": {
-                 "spellCastTime": {
-                  "spellId": {
-                   "spellId": 20904,
-                   "rank": 6
-                  }
-                 }
-                },
-                "rhs": {
-                 "variableRef": {
-                  "name": "Time to melee"
-                 }
-                }
-               }
-              },
-              "rhs": {
-               "autoTimeToNext": {
-                "autoType": "MainHandAuto"
-               }
-              }
-             }
-            },
-            {
-             "not": {
-              "val": {
-               "variableRef": {
-                "name": "Melee weave"
-               }
-              }
-             }
-            }
-           ]
-          }
-         }
-        ]
+       "variableRef": {
+        "name": "Use Aimed Shot"
        }
       },
       "castSpell": {
        "spellId": {
         "spellId": 20904,
         "rank": 6
+       }
+      }
+     }
+    },
+    {
+     "action": {
+      "condition": {
+       "variableRef": {
+        "name": "Use Multi-Shot"
+       }
+      },
+      "castSpell": {
+       "spellId": {
+        "spellId": 2643
        }
       }
      }
@@ -1229,7 +1209,7 @@
      "name": "Use Aimed Shot",
      "value": {
       "const": {
-       "val": "false"
+       "val": "true"
       }
      }
     },
@@ -1270,48 +1250,6 @@
      "value": {
       "const": {
        "val": "true"
-      }
-     }
-    },
-    {
-     "name": "Time to melee",
-     "value": {
-      "math": {
-       "op": "OpMul",
-       "lhs": {
-        "const": {
-         "val": "1s"
-        }
-       },
-       "rhs": {
-        "math": {
-         "op": "OpDiv",
-         "lhs": {
-          "math": {
-           "op": "OpSub",
-           "lhs": {
-            "unitDistance": {
-             "sourceUnit": {
-              "type": "Self"
-             }
-            }
-           },
-           "rhs": {
-            "variableRef": {
-             "name": "Melee spot"
-            }
-           }
-          }
-         },
-         "rhs": {
-          "unitMovementSpeed": {
-           "sourceUnit": {
-            "type": "Self"
-           }
-          }
-         }
-        }
-       }
       }
      }
     },

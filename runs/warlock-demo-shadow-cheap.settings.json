@@ -7,12 +7,12 @@
   "equipment": {
    "items": [
     {
-     "id": 22267,
+     "id": 280887,
      "enchant": 2544,
      "randomSuffix": 0
     },
     {
-     "id": 22403,
+     "id": 278495,
      "enchant": 8218,
      "randomSuffix": 0
     },
@@ -37,7 +37,7 @@
      "randomSuffix": 0
     },
     {
-     "id": 278413,
+     "id": 280888,
      "enchant": 0,
      "randomSuffix": 0
     },
@@ -47,7 +47,7 @@
      "randomSuffix": 0
     },
     {
-     "id": 278389,
+     "id": 280886,
      "enchant": 2544,
      "randomSuffix": 0
     },
@@ -57,12 +57,12 @@
      "randomSuffix": 0
     },
     {
-     "id": 272406,
+     "id": 278395,
      "enchant": 0,
      "randomSuffix": 0
     },
     {
-     "id": 278395,
+     "id": 22339,
      "enchant": 0,
      "randomSuffix": 0
     },
