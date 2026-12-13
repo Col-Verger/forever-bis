@@ -1,9 +1,10 @@
 {
  "builds": [
   {
-   "id": "mage-arcanefire",
-   "status": "failed",
-   "reason": "cannot resolve item 'Mageblood Elixir' in db.json \u2014 check configs"
+   "id": "warlock-smruin-cheap",
+   "status": "ok",
+   "value": 855.68,
+   "metric": "dps"
   }
  ]
 }

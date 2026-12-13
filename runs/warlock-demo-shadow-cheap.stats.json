@@ -20,7 +20,7 @@
   "SchoolHitPercentHoly": 12.4,
   "SchoolHitPercentNature": 12.4,
   "SchoolHitPercentShadow": 12.4,
-  "SpellCritPercent": 16.2605,
+  "SpellCritPercent": 16.5575,
   "SpellHastePercent": 2.0000000000000018,
   "SpellHitPercent": 12.4
  },
@@ -31,7 +31,7 @@
  ],
  "stats": {
   "Agility": 172,
-  "ArcaneResistance": 34,
+  "ArcaneResistance": 27,
   "Armor": 1351,
   "ArmorNoMods": 385,
   "AttackPower": 60,
@@ -40,19 +40,19 @@
   "FireDamage": 10,
   "FireResistance": 27,
   "FrostResistance": 27,
-  "HealingPower": 406,
-  "Health": 6829,
+  "HealingPower": 404,
+  "Health": 6784,
   "HitRating": 104,
-  "Intellect": 337,
+  "Intellect": 355,
   "MP5": 56,
-  "Mana": 7070.2,
+  "Mana": 7380.7,
   "NatureResistance": 71,
   "ShadowDamage": 111,
   "ShadowResistance": 27,
-  "SpellDamage": 619,
+  "SpellDamage": 617,
   "SpellPiercing": 4,
   "Spirit": 242,
-  "Stamina": 353,
+  "Stamina": 350,
   "Strength": 70
  }
 }
