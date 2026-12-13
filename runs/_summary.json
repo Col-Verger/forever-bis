@@ -1,9 +1,9 @@
 {
  "builds": [
   {
-   "id": "shaman-enhancement",
+   "id": "mage-arcanefire",
    "status": "failed",
-   "reason": "FileNotFoundError: [Errno 2] No such file or directory: 'forever/ui/specs/shaman/enhancement/builds/default.build.json'"
+   "reason": "cannot resolve item 'Mageblood Elixir' in db.json \u2014 check configs"
   }
  ]
 }
