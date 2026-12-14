@@ -1,29 +1,30 @@
 {
  "status": "ok",
  "budget": "max",
+ "phase": "preraid",
  "metric": "dps",
- "value": 1012.12,
- "margin": 1.24,
+ "value": 1051.63,
+ "margin": 1.13,
  "hps": 0,
- "threat": 738.2,
+ "threat": 766.1,
  "title": {
   "ru": "Энх",
   "en": "Enhancement"
  },
  "buildName": {
-  "ru": "Enhancement (тестовый билд)",
-  "en": "Enhancement (the sim testing build)"
+  "ru": "Enhancement (стандартный билд)",
+  "en": "Enhancement (the standard build)"
  },
  "rotation": {
-  "ru": "Стандартная ротация билда (с подменой оружия)",
-  "en": "the build's rotation (with weapon swap)"
+  "ru": "Стандартная ротация симулятора",
+  "en": "the sim's default rotation"
  },
- "talents": "053303102-053030310051012251-02",
+ "talents": "053303102-055030110051212151-01",
  "iterations": 10000,
  "seed": 20261120,
  "searchIterations": 2500,
  "warnings": [],
- "simmedAt": "2026-12-07T04:08Z",
- "simCommit": "1df3853",
- "simLink": "https://www.wowsims.com/forever/shaman/enhancement/#eNrsVV9sU1UYP9+59/aeflt37s4GXo6ItWbYNNbedlQEH9bhHzBGhaqPRjoZ4yauGNsYw9MWMZAZEQGnGzFOtocr0TGn4AY6zR5km5lpkKiBqGSTiNEGkumWaExM23Wsy/QBTXjZd1/O+X7f9zvnd77v3INVDAwwwQs7oAWgC8ABEER+Xs2ooctdqLPxrMe8XIUu9sHz5rcuVNmprAd1djhjmFN3o84yWY85WYE6G816zO9ygy+zHrNbR5WN5SOHjvMcgc4GvjHMHypQZX+1A6qsPWOgyt7vBVTYy83oYhebzF8rkKDK+jKG7xgYI7b/x7fAmm7Y/NvWNkj1sder3qh6xRyUUzd1hd4OHQl1h3pCL1oDG/duesHebe+3X7UP2AftQ/Zrdm/69B4Y2QPj+6DjIHzo8OMOP+Hwjxw+4PBBh590+CmHf+zwTxw+5PBPHX7a4aMOH3P4Fw4/Ns5nJo03D1cegPK+J6Ybftn1VRs4XdAJ6uCT5+qPAv+pm++zL3fzi9380LbJjRdgtx1o0XCAkiW7JhOfLR3dfzSTrn9XQ/Ivn87+bIfCJSNiqV2X2vX6tusGV+H1OUlvtqK1tVZt2IoErWitlR9a0bAVjkSi4aAVGaFqhrJzlEzQ3124DJnMvURDM6bPjTpqwegd0RQK1KWGCpuO+3TUUAmuueprLfpqU1iNbqmj5lfZ2JZZb+Rq5PliZDglbpQrsDLAmSJoA5F5951WjVSRmqa4XQbQK1ah+whzoWo4XbAwdq1VI2chsVLKxWANFWO6Ib8Q93mwrB9YQZgJRYlilVyJVYFKpgqtTaGM5gCkkdSsWOGVq+bjMIcXRS5kUEsYWuMLcaUEPx8XqqTriQjLEPrFamRn1Ny2f34Ay32I7AjMn/XnZuyE3QaUURGSQTQCFQyEMgEkR4cQngATlz9qJ5uebvQ+lni2qTHtje9MJ9L2zqSokbfmE7TShAosr3/kvrkwUwm8BP/IsVxWbxCo+TWW2WJA4ayt5pRAWWibs3tAlMlCD+isd4tYIyN4m6hB95iawwdnTDQDyxmIsuF8OQbz5cjvJZrPQnbpuTm6jmkzMAqlGxT3y3txnViLZROMocuvsOFWQN4P5bPrU0MzAW8ILGOa0IZprmrYSQsFy8ZlcTB/kVJdyuK6rk3K/NOILEP34yk72eR96J7NYq7Wl2g7tCqEEEJIdaxNIZ2KSO1INCeSwcbkjkTyqcbmxmS6T6FXlO/pH+DKXRIGvgx1E0IIadkeqywmr+jsyNlo3S3b8/Z1XeQdaureusAVuD6/onTs/+V7cHG+1e+V+HvGo/XrCCGExHti9YQQQgiJbYVnjk7BrrJ4wt4229p7ATqAEEIIuVAXYGz/w2bLmbPuDQYDL/jBgrsgBptgM/w9AMzMTVQ="
+ "simmedAt": "2026-12-14T08:51Z",
+ "simCommit": "8adde72",
+ "simLink": "https://www.wowsims.com/forever/shaman/enhancement/#eNrEU11sVMUXv+d+7J097XZupx8M8/+jy5pqs3HZe3fZgPDQpWKAGKVd9NHINnx4EwTCNiaSGNuAgTQKCFptiUlL+3BDtNYGkKJU0gdpS6obIETghRSJgK5oGtqIMTF3P2q3oA+GxHOTycxvfnPO+c1vLs4jYAAHP6yHV2A7tAB0ATgATBJ3kMiGLt5AnZw+TvmdCtTJ9/uBf+dBlZzL+FAnh9MGn1yOOklnfPx6GepkNOPjv7rIUMbHd1WiSsayzK+P5TN8m/Hx7pWokva0gSr5ox1QJZ/1uePldkCd/N4O/OflKKFK+tNGYAiMEbv2Qjc1p5qWfnOXNvyyoA1S/eSDig8r9vNBMbmgK9wdPhLuCfeG3zJPrtq7epe92z5gv2sftA/Z79nv233NZ/fAyB4Y3wcdh+CYQ4879IRDP3foSYcOOvSUQ79w6JcOPe3QIYd+5dCzDh116JhDzzn003E6fd346HD5QfD2vzTV9OPOC23QCdi+bvDlj5NXVvQkj0LFjR76Qw/dZ/evfttuWXW5h96wzsDdBddgt70siNI/fB5yaw3/qcydM6nek3PjlPyoGYtGzahlRkJmLGZGTcsyzZgVsSJWzAqZ1oispmVyRZYm5F4dF2IVlt3zlKD3xZS9dbP/uacb2kAmcoCgB9VQ1ExhFRLh+jY0zQNe1FELxRbFUliJXqGjVquQqURARw2V0OK/UJW0FtDobHSsMY9GZqNXC1wrhfNm0Ntvcsj3YZkp9j8xH8uDlChMbpJElr8kViNUlDln/xfivk2zRmioGFNN2aM04MOSASA5JRwKmphfPIIVwXKiMq1NkYnsbqAcSc2om8uAIoaraS5DncNovS+HModxNcFUIS+T2BIRw0XsybmmYGkAkRwBV9CtNbnVgLsiJ2zXMGBhEUIjWEaAKRMgucoRrAngWL3O3rp5y0b/C8kdmzc2+xPbmpPN9ratrEY8lj2gFR8ow9IVa5+ZoXEl+A78bY5qUVnPUKvVSLrRgNy9m6+mGIrcm7m4B9hiEcEnWA16x1QXGpzmyIPVBFjJcNaNwawb2fKx7G0gufkaKxG5Z6CTvkZWKlAQ9NRqpGOKBy9BcYusUazFlaweq4OVxMO8t4lbZ7g1nzSKdABK883IhsYB5wWriMa0Ydk1EzvlnAeZhChMiisWy1QeLLOo4X+lOVI1y3BGzqs5s2/KG1oVKRuV8TZF6lQ8DVuSr2/ccQ9y1cGAQJfildxo2RQvL3Dnd3a4MVq3cFM2LtVFfpO57q8LnpGl/ySa4w8337MPzvf4J0V473hsxcNW8lR2TPTGC5nj62H70UnYWZJI2hvy/8legA7IbV+rCxJy4Hnecv6it94g4IdaMGEpxGE1NMCfAwBs9VGD"
 }

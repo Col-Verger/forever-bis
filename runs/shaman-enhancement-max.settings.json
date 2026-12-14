@@ -1,99 +1,103 @@
 {
+ "settings": {
+  "iterations": 10000,
+  "fixedRngSeed": "20261120"
+ },
+ "raidBuffs": {
+  "arcaneIntellect": true,
+  "prayerOfSpirit": true,
+  "markOfTheWild": true,
+  "powerWordFortitude": true,
+  "strengthOfEarthTotem": 1,
+  "graceOfAirTotem": 1,
+  "windfuryTotem": true,
+  "battleShout": 1,
+  "leaderOfThePack": true,
+  "moonkinAura": true
+ },
+ "debuffs": {
+  "huntersMark": true,
+  "judgementOfWisdom": true,
+  "curseOfElements": true,
+  "curseOfRecklessness": true,
+  "faerieFire": true,
+  "exposeArmor": true,
+  "sunderArmor": true,
+  "giftOfArthas": true
+ },
+ "partyBuffs": {},
  "player": {
-  "apiVersion": 2,
-  "name": "shaman-enhancement",
+  "name": "Player",
   "race": "RaceDwarf",
   "class": "ClassShaman",
   "equipment": {
    "items": [
     {
-     "id": 227021,
-     "enchant": 2543,
-     "randomSuffix": 0
+     "id": 252605,
+     "enchant": 2543
     },
     {
-     "id": 15411,
-     "enchant": 856,
-     "randomSuffix": 0
+     "id": 18404,
+     "enchant": 856
     },
     {
-     "id": 227003,
-     "enchant": 0,
-     "randomSuffix": 0
+     "id": 227019
     },
     {
      "id": 272411,
-     "enchant": 7667,
-     "randomSuffix": 0
+     "enchant": 7667
     },
     {
      "id": 227024,
-     "enchant": 1891,
-     "randomSuffix": 0
+     "enchant": 1891
     },
     {
      "id": 227017,
-     "enchant": 1885,
-     "randomSuffix": 0
+     "enchant": 7665
     },
     {
-     "id": 227022,
-     "enchant": 931,
-     "randomSuffix": 0
+     "id": 227006,
+     "enchant": 2563
     },
     {
-     "id": 227018,
-     "enchant": 0,
-     "randomSuffix": 0
+     "id": 227018
     },
     {
-     "id": 252606,
-     "enchant": 2543,
-     "randomSuffix": 0
+     "id": 252486,
+     "enchant": 2543
     },
     {
-     "id": 273336,
-     "enchant": 1887,
-     "randomSuffix": 0
+     "id": 227023,
+     "enchant": 8737
     },
     {
-     "id": 19325,
-     "enchant": 0,
-     "randomSuffix": 0
+     "id": 272406
     },
     {
-     "id": 272406,
-     "enchant": 0,
-     "randomSuffix": 0
+     "id": 19325
     },
     {
-     "id": 22321,
-     "enchant": 0,
-     "randomSuffix": 0
+     "id": 22321
     },
     {
-     "id": 13965,
-     "enchant": 0,
-     "randomSuffix": 0
+     "id": 19289
     },
     {
-     "id": 13285,
-     "enchant": 1900,
-     "randomSuffix": 0
+     "id": 19323,
+     "enchant": 7662
     },
     {},
     {
-     "id": 272432,
-     "enchant": 0,
-     "randomSuffix": 0
+     "id": 272432
     }
    ]
   },
   "consumables": {
    "flaskId": 13512,
-   "foodId": 20452,
+   "foodId": 250067,
    "conjuredId": 12662,
-   "mhImbueId": 12404,
+   "explosiveId": 260814,
+   "mhImbueId": 3824,
    "potions": [
     1072,
     2455,
@@ -146,108 +150,27 @@
     11952,
     12662,
     15723,
-    17747,
-    20520
+    17747
    ],
    "extraIds": [
+    10646,
     12217,
-    8410
+    12460,
+    8410,
+    12451
    ],
    "elixirIds": [
+    250341,
     250343,
     13454,
-    250351,
-    250341,
-    12820,
-    9187
+    9264,
+    13452,
+    9088,
+    250329,
+    6373
    ],
+   "swapMhImbueId": 3829,
    "resourcePotId": 13444
-  },
-  "bonusStats": {
-   "apiVersion": 2,
-   "stats": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "pseudoStats": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ]
   },
   "itemSwap": {
    "items": [
@@ -266,98 +189,13 @@
     {},
     {},
     {
-     "id": 19323,
+     "id": 9449,
      "enchant": 1900
     },
     {},
     {}
    ],
-   "prepullBonusStats": {
-    "apiVersion": 2,
-    "stats": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    "pseudoStats": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ]
-   }
+   "prepullBonusStats": {}
   },
   "buffs": {
    "greaterBlessingOfKings": true,
@@ -367,17 +205,35 @@
   "enhancementShaman": {
    "options": {
     "classOptions": {
-     "imbueMh": "WindfuryWeapon"
+     "imbueMh": "WindfuryWeapon",
+     "imbueMhSwap": "WindfuryWeapon"
     }
    }
   },
-  "talentsString": "053303102-053030310051012251-02",
+  "talentsString": "053303102-055030110051212151-01",
   "profession1": "Engineering",
   "profession2": "Leatherworking",
   "cooldowns": {},
   "rotation": {
    "type": "TypeAPL",
    "prepullActions": [
+    {
+     "action": {
+      "condition": {
+       "variableRef": {
+        "name": "Using MCP"
+       }
+      },
+      "itemSwap": {
+       "swapSet": "Swap1"
+      }
+     },
+     "doAtValue": {
+      "const": {
+       "val": "-30s"
+      }
+     }
+    },
     {
      "action": {
       "castSpell": {
@@ -396,7 +252,8 @@
      "action": {
       "castSpell": {
        "spellId": {
-        "spellId": 10614
+        "spellId": 10614,
+        "rank": 3
        }
       }
      },
@@ -410,7 +267,8 @@
      "action": {
       "castSpell": {
        "spellId": {
-        "spellId": 10497
+        "spellId": 10497,
+        "rank": 4
        }
       }
      },
@@ -439,7 +297,8 @@
      "action": {
       "castSpell": {
        "spellId": {
-        "spellId": 10587
+        "spellId": 10587,
+        "rank": 4
        }
       }
      },
@@ -448,6 +307,22 @@
        "val": "-1s"
       }
      }
+    },
+    {
+     "action": {
+      "castSpell": {
+       "spellId": {
+        "spellId": 16362,
+        "rank": 4
+       }
+      }
+     },
+     "doAtValue": {
+      "const": {
+       "val": "-10s"
+      }
+     },
+     "hide": true
     }
    ],
    "priorityList": [
@@ -461,7 +336,7 @@
         },
         "rhs": {
          "const": {
-          "val": "60%"
+          "val": "75%"
          }
         }
        }
@@ -469,41 +344,6 @@
       "castSpell": {
        "spellId": {
         "otherId": "OtherActionResourcePotion"
-       }
-      }
-     }
-    },
-    {
-     "action": {
-      "condition": {
-       "and": {
-        "vals": [
-         {
-          "selectedConjured": {
-           "conjuredId": {
-            "itemId": 20520
-           }
-          }
-         },
-         {
-          "cmp": {
-           "op": "OpLt",
-           "lhs": {
-            "currentManaPercent": {}
-           },
-           "rhs": {
-            "const": {
-             "val": "70%"
-            }
-           }
-          }
-         }
-        ]
-       }
-      },
-      "castSpell": {
-       "spellId": {
-        "itemId": 20520
        }
       }
      }
@@ -570,7 +410,8 @@
       },
       "castSpell": {
        "spellId": {
-        "spellId": 10614
+        "spellId": 10614,
+        "rank": 3
        }
       }
      }
@@ -619,7 +460,8 @@
       },
       "castSpell": {
        "spellId": {
-        "spellId": 10497
+        "spellId": 10497,
+        "rank": 4
        }
       }
      }
@@ -643,7 +485,8 @@
       },
       "castSpell": {
        "spellId": {
-        "spellId": 10587
+        "spellId": 10587,
+        "rank": 4
        }
       }
      }
@@ -659,10 +502,8 @@
        "and": {
         "vals": [
          {
-          "spellIsKnown": {
-           "spellId": {
-            "itemId": 9449
-           }
+          "variableRef": {
+           "name": "Using MCP"
           }
          },
          {
@@ -691,7 +532,7 @@
        }
       },
       "itemSwap": {
-       "swapSet": "Swap1"
+       "swapSet": "Main"
       }
      }
     },
@@ -767,16 +608,6 @@
       },
       {
        "action": {
-        "castSpell": {
-         "spellId": {
-          "spellId": 10414,
-          "rank": 7
-         }
-        }
-       }
-      },
-      {
-       "action": {
         "condition": {
          "and": {
           "vals": [
@@ -820,7 +651,18 @@
        "action": {
         "castSpell": {
          "spellId": {
-          "spellId": 408345
+          "spellId": 10414,
+          "rank": 7
+         }
+        }
+       }
+      },
+      {
+       "action": {
+        "castSpell": {
+         "spellId": {
+          "spellId": 408345,
+          "rank": 5
          }
         }
        }
@@ -836,10 +678,19 @@
          "and": {
           "vals": [
            {
-            "talentIsKnown": {
-             "talentId": {
-              "spellId": 16578,
-              "rank": 3
+            "cmp": {
+             "op": "OpGe",
+             "lhs": {
+              "talentRank": {
+               "talentId": {
+                "spellId": 16578
+               }
+              }
+             },
+             "rhs": {
+              "const": {
+               "val": "3"
+              }
              }
             }
            },
@@ -887,7 +738,8 @@
        "action": {
         "castSpell": {
          "spellId": {
-          "spellId": 408345
+          "spellId": 408345,
+          "rank": 5
          }
         }
        }
@@ -913,6 +765,16 @@
         "castSpell": {
          "spellId": {
           "spellId": 17364
+         }
+        }
+       }
+      },
+      {
+       "action": {
+        "castSpell": {
+         "spellId": {
+          "spellId": 10414,
+          "rank": 7
          }
         }
        }
@@ -957,16 +819,6 @@
          }
         }
        }
-      },
-      {
-       "action": {
-        "castSpell": {
-         "spellId": {
-          "spellId": 10414,
-          "rank": 7
-         }
-        }
-       }
       }
      ]
     }
@@ -984,31 +836,9 @@
     }
    ]
   },
-  "reactionTimeMs": 150,
-  "reactionTimeMaxMs": 350,
+  "reactionTimeMs": 100,
   "distanceFromTarget": 5,
   "healingModel": {}
- },
- "partyBuffs": {},
- "raidBuffs": {
-  "arcaneIntellect": true,
-  "prayerOfSpirit": true,
-  "markOfTheWild": true,
-  "powerWordFortitude": true,
-  "graceOfAirTotem": 1,
-  "battleShout": 1,
-  "leaderOfThePack": true,
-  "moonkinAura": true
- },
- "debuffs": {
-  "huntersMark": true,
-  "judgementOfWisdom": true,
-  "curseOfElements": true,
-  "curseOfRecklessness": true,
-  "faerieFire": true,
-  "exposeArmor": true,
-  "sunderArmor": true,
-  "giftOfArthas": true
  },
  "encounter": {
   "duration": 180,
@@ -1022,36 +852,46 @@
     "level": 63,
     "mobType": "MobTypeMechanical",
     "stats": [
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     320.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     0.0,
-     54.0,
-     0.0,
-     0.0,
-     3731.0,
-     0.0,
-     1428900.0
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     320,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     54,
+     0,
+     0,
+     3731,
+     0,
+     1428900,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
     ],
     "minBaseDamage": 2601,
     "damageSpread": 0.5,
@@ -1060,9 +900,5 @@
     "canCrush": true
    }
   ]
- },
- "settings": {
-  "iterations": 10000,
-  "fixedRngSeed": 20261120
  }
 }

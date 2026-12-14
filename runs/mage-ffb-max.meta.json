@@ -1,6 +1,7 @@
 {
  "status": "ok",
  "budget": "max",
+ "phase": "preraid",
  "metric": "dps",
  "value": 887.04,
  "margin": 1.09,
@@ -23,7 +24,7 @@
  "seed": 20261120,
  "searchIterations": 2500,
  "warnings": [],
- "simmedAt": "2026-12-14T05:44Z",
- "simCommit": "132f15d",
+ "simmedAt": "2026-12-14T08:44Z",
+ "simCommit": "8adde72",
  "simLink": "https://www.wowsims.com/forever/mage/dps/#eNrEkV1II1cUx3PujJkzJ6aZXK3c3voQY606bWAmY6DqQ0ah9ENbi/SpD6WxGkmJWor9oA/FlkILBSstCAb6gfrQSr+wT+ateUofFkSW3UdFEBY2y5rI4i4L7jL5WF1wfVrY/8Occ889/9/MOUMBBAMEROA3AO4XLAKfgfzFj2ig/II0PC4FxWELabh7zxA5l1S8XQqSit8thMmPxVlx8BRpWC4FRXmQNKyUgmJ3kFQ8+B5Iw1sN91EpKP4YJhWXtw1S8e6J9/z1xCAFl2ZIw5t/gVhxvWQZxI1BUrCSjUaMYqbnevatxVXYAFrMfJMprYUO1kL/wMmxsQdfZ4b9CAIsyLNoLJFIWJZl2XHHsm3HcmJxy0lYtuXYtmU7lhUvMnWbBfbZzyp1kiabSDHK2ajYZE+jwvUc85OKd34A6SeVWMym5whlvfboLt4lO6nFDKPC2Ts+qVeUesM+BEh/+ZO591PzmblZ/qn8mLL8AxqQL5E0BSo8WAAiFf/+FzgzmPc5BInGXf68uxeleYG3j5qjRFiBJlJwd0zWAo/KCLWbEoGHCtB8ahJQxw74eEI61Mu7qc1sReB6AbwZylui1uFQMBogvQJnRvci75QdJMw2VHigAEgq/pQXDWzcC3h1jJOsbfG/wohQzFU4u5TX5CvUzmWNv1nl54tvkL6jeulWeTTeXf8HW+VRevYrEKTgj+/KsBlCP2cTPqlREyn9/V38dfkqvSB7a6gH/tpxFRrH05dcwLrGJg/Z5JeKr6o+N6fgTGp6KpZOT1RJxBCi20z3eVpIu+Fq4mt1n8mtePo/2ZGu6koy/jsTWiRpHoLviWjefby8kfN5z//5UH39UmKov5qNr7tD9aL7Hny4cQSfB8ZTmcnI26mPpqfmvwVYqW9mL2kiLr0pFnYu68NqBHrg/gAnyMdh"
 }

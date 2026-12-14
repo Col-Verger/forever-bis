@@ -1,6 +1,7 @@
 {
  "status": "ok",
  "budget": "max",
+ "phase": "preraid",
  "metric": "dps",
  "value": 922.16,
  "margin": 0.78,
@@ -23,7 +24,7 @@
  "seed": 20261120,
  "searchIterations": 2500,
  "warnings": [],
- "simmedAt": "2026-12-13T14:07Z",
- "simCommit": "aedc298",
+ "simmedAt": "2026-12-14T08:57Z",
+ "simCommit": "8adde72",
  "simLink": "https://www.wowsims.com/forever/druid/balance/#eNrEkl1oHFUUx+fcmZ05ezabnb2t5faWJJPVlGXbxMlsRqN5yCaKiKZ+BEH0RTfNJFnYpiG7EiI+RBAUhFBBhOYpJBVKUB8WH2xeFAWpglJKLdoHWyNSYbUkSoOuUGVmszEbF8xDoefh7tlz/ud375xzCBFMEGABZwLku4QRMyJnycBvylGxvo8MvPq3KRYypOGVcpQ0fHMuTgZ+W46K9wbJwPm5uNjoIwO/K0fF1T7S8FI5SgZ+/mGsWn65qtRw/heTNPzrln8u3jJJxVMnfOFmVNzoI4U0/OCCmeg0z+eSv+btzZHer2/GnppfggVg1wdWIDKfu74c+2E59tNy7Bq8lluHc2djgxqCgFV2wHXTjuPY3d2ubXenne7OTtd10+eZeoHhFaassRWkI2TIEKnmRj5hlVgLMq6TRswuyHhFb6amvDdrFU9aM9PZ4gQNUxeFL2o6aXhuY2gNLGod9rKj1pA3m89Neket4oQ3aT3ra63iTO64twfm83T3XkDpErMReHuJte7g8Yoeo+hMVXfSmnopn5dhMihkd9lugZ7bG9spsXsReMO3Vtlj+dz4RHEHmh+SBymeiqHK2YgiDQqR2mt3SI2YEBylHniSH5UpsngrhZdQJ808uwi7q+63O+RWiqdkktp4C+ES+jPZHGkkrma4JtmDCm+Rh3ZreqpAvPEj8Kflk/SQHCAz1Yw6V9dA8csJXOrkR4Io7Ij2EK3qBoWShOUhiqzqSHoyhG99BtL3VKy8DrxNthBPmahx9pjix0lzutyCrNXxdtkWkEOBIOhmb2EwspU2NanwhLQaSJpqtwUaH7O/oscp5h3P56YK3gsT2cnRvDcd3KTj28d4RIaDP4gfHRNq6uH/GzS/S+7bsb9y67eO48j6mXNaYds5d9eu8XtKrB2B08K2psHaOI/Urzy/r8TSCLyjxBJBsbFd3Gifgxa79omC88p/esFzcjzYmEgJkDT8+KYQQM2JJqLfoNYnSvLDJFIHUOeRT/+VVWfu1CklF0RfQu09tZzv/8zegXU2+qqqBNaTWVe/Z3+oFRgJdp2UxKIaVnybG8vEA0fZnzm4cNq3L/rbxwK73O/8yYRh9ac+YcodsWLm9vIeb8w7/H5d/MxX7sDt/pIHgnP4TKZGzrwIUyu/w8uR4Wxu1HomOz3uFd8AOA3V9LX+FOKpJ8TcxUvhQc2CJDwK/wwAkotHWg=="
 }

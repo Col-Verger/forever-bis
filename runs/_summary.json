@@ -1,9 +1,9 @@
 {
  "builds": [
   {
-   "id": "hunter-sv-weave-raid",
+   "id": "warrior-protection-max",
    "status": "ok",
-   "value": 1070.62,
+   "value": 311.9,
    "metric": "dps"
   }
  ]
