@@ -11,7 +11,7 @@
      "randomSuffix": 0
     },
     {
-     "id": 22403,
+     "id": 278495,
      "enchant": 8218,
      "randomSuffix": 0
     },
@@ -26,12 +26,12 @@
      "randomSuffix": 0
     },
     {
-     "id": 280450,
+     "id": 226932,
      "enchant": 0,
      "randomSuffix": 0
     },
     {
-     "id": 19595,
+     "id": 226929,
      "enchant": 7665,
      "randomSuffix": 0
     },
@@ -66,7 +66,7 @@
      "randomSuffix": 0
     },
     {
-     "id": 22268,
+     "id": 278304,
      "enchant": 0,
      "randomSuffix": 0
     },
@@ -81,12 +81,12 @@
      "randomSuffix": 0
     },
     {
-     "id": 19315,
+     "id": 13353,
      "enchant": 7661,
      "randomSuffix": 0
     },
     {
-     "id": 13938,
+     "id": 278226,
      "enchant": 0,
      "randomSuffix": 0
     }
@@ -104,10 +104,10 @@
     13454,
     13447,
     250348,
-    20007
+    250341
    ],
    "foodId": 13931,
-   "mhImbueId": 20749,
+   "mhImbueId": 20750,
    "mhWeaponImbueId": 277502,
    "resourcePotId": 13444
   },

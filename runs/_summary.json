@@ -1,9 +1,9 @@
 {
  "builds": [
   {
-   "id": "warlock-smruin-cheap",
+   "id": "mage-arcane-max",
    "status": "ok",
-   "value": 855.68,
+   "value": 847.31,
    "metric": "dps"
   }
  ]
