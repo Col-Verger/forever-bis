@@ -1,6 +1,7 @@
-# Pre-Raid BiS · WoW Forever — все классы
+# BIS · WoW Forever — все классы
 
-Пререйд-BiS гайд **по всем 9 классам** для **WoW Forever, Фаза 1** — по образцу
+BIS-гайд **по всем 9 классам** для **WoW Forever, Фаза 1**: рейд (Hyjal Summit,
+Onyxia's Lair, The Barrow Deeps) и пререйд — по образцу
 [Forever Hunter guide](https://toxickevinferm.github.io/hunter-guide/prebis-new/).
 
 **Сайт: https://col-verger.github.io/forever-bis/** · репозиторий: [Col-Verger/forever-bis](https://github.com/Col-Verger/forever-bis)

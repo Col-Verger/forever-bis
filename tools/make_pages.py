@@ -106,7 +106,7 @@ def page_head(title, desc, canonical, date_iso, extra=''):
     ld = {
         '@context': 'https://schema.org', '@type': 'WebPage',
         'name': title, 'description': desc, 'url': canonical, 'inLanguage': 'ru',
-        'isPartOf': {'@type': 'WebSite', 'name': 'Pre-raid BiS · WoW Forever', 'url': BASE + '/'},
+        'isPartOf': {'@type': 'WebSite', 'name': 'BIS · WoW Forever', 'url': BASE + '/'},
     }
     if date_iso:
         ld['dateModified'] = date_iso
@@ -120,7 +120,7 @@ def page_head(title, desc, canonical, date_iso, extra=''):
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="{esc(canonical)}">
 <meta property="og:type" content="article">
-<meta property="og:site_name" content="Pre-raid BiS · WoW Forever">
+<meta property="og:site_name" content="BIS · WoW Forever">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{esc(canonical)}">
@@ -131,7 +131,7 @@ def page_head(title, desc, canonical, date_iso, extra=''):
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <span class="brand"><a href="{BASE}/">Pre-raid BiS</a></span><span class="tag">WoW Forever · Фаза 1</span>
+  <span class="brand"><a href="{BASE}/">BIS</a></span><span class="tag">WoW Forever · Фаза 1</span>
   <span class="tag">симуляции WoWSims Forever</span>
 </div></header>
 <main class="wrap">
@@ -194,7 +194,7 @@ def t05_block(G, cls_id):
 def render_spec(G, ci, cls, sp, L, spec_dir):
     cname = cls['name']['ru']
     sname = sp['name']['ru']
-    title = f'Пререйд-BiS · {cname} · {sname} — WoW Forever, Фаза 1'
+    title = f'BIS · {cname} · {sname} — WoW Forever, Фаза 1'
     metric = 'HPS' if (L.get('metric') == 'hps') else 'DPS'
     date = fmt_date(L.get('simmedAt'))
     wh = L.get('source') == 'wowhead'
@@ -206,7 +206,7 @@ def render_spec(G, ci, cls, sp, L, spec_dir):
         bits.append(f'{fmt_num(value)} {metric} в симуляции')
     if date:
         bits.append(f'прогон {date}')
-    desc = f'Пререйд-BiS ({cname}, {sname}): ' + ', '.join(bits) + \
+    desc = f'BIS ({cname}, {sname}): ' + ', '.join(bits) + \
            '. Список предметов по слотам с источниками, статы сета и ссылка на симуляцию.'
     canonical = f'{BASE}/spec/{cls["id"]}/{sp["id"]}/'
     gear = L.get('gear') or {}
@@ -286,7 +286,7 @@ def render_spec(G, ci, cls, sp, L, spec_dir):
 """
     html_out += f"""</main>
 <footer><div class="wrap">
-  <a href="{BASE}/">Pre-raid BiS · все классы</a> · <a href="{BASE}/spec/">все спеки</a> ·
+  <a href="{BASE}/">BIS · все классы</a> · <a href="{BASE}/spec/">все спеки</a> ·
   симуляции <a href="https://github.com/wowsims/forever" target="_blank" rel="noopener">WoWSims Forever</a>.
   Страница обновляется автоматически вместе с прогонами.
 </div></footer>
@@ -298,9 +298,9 @@ def render_spec(G, ci, cls, sp, L, spec_dir):
 
 
 def render_index(G, entries):
-    title = 'Пререйд-BiS по всем классам — WoW Forever, Фаза 1'
-    desc = ('Симмированные пререйд-BiS-сеты для всех классов и спеков WoW Forever: '
-            'статы, источники предметов, два бюджета и проверка в WoWSims Forever.')
+    title = 'BIS по всем классам — WoW Forever, Фаза 1'
+    desc = ('Симмированные BIS-сеты для всех классов и спеков WoW Forever: '
+            'рейд и пререйд, статы, источники предметов и проверка в WoWSims Forever.')
     canonical = f'{BASE}/spec/'
     html_out = page_head(title, desc, canonical, G['meta'].get('simmedAt'), '')
     html_out += f'<p class="crumb"><a href="{BASE}/">Все классы</a> / Спеки</p>\n<h1>Спеки</h1>\n'
@@ -316,7 +316,7 @@ def render_index(G, entries):
             html_out += (f'<a href="{esc(url)}">{esc(sp["name"]["ru"])}<span>{esc(val)}</span></a>')
         html_out += '</div>'
     html_out += f"""</main>
-<footer><div class="wrap"><a href="{BASE}/">Pre-raid BiS · интерактивная версия</a></div></footer>
+<footer><div class="wrap"><a href="{BASE}/">BIS · интерактивная версия</a></div></footer>
 </body></html>
 """
     os.makedirs(os.path.join(OUT, 'spec'), exist_ok=True)

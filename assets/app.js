@@ -1,4 +1,4 @@
-// Pre-raid BiS · Mage & Paladin · WoW Forever. Renders window.GUIDE (data.js, generated).
+// BIS · Mage & Paladin · WoW Forever. Renders window.GUIDE (data.js, generated).
 // Every number on the page comes from a real sim run; nothing is invented here.
 'use strict';
 const G = window.GUIDE;
@@ -347,10 +347,10 @@ function applyStatic() {
   document.querySelectorAll('[data-i18n-ph]').forEach(el => {
     el.placeholder = el.id === 'q' && innerWidth <= 480 ? T('search_ph_short') : T(el.dataset.i18nPh);
   });
-  document.title = lang() === 'ru' ? 'Пререйд-BiS · WoW Forever, Фаза 1' : 'Pre-raid BiS · WoW Forever, Phase 1';
+  document.title = lang() === 'ru' ? 'BIS · WoW Forever, Фаза 1' : 'BIS · WoW Forever, Phase 1';
   $('pagetitle').innerHTML = lang() === 'ru'
-    ? '<span class="nw">Пререйд-BiS</span> · <span class="nw">Фаза 1</span> · <span class="nw">все классы</span>'
-    : '<span class="nw">Pre-raid best in slot</span> · <span class="nw">Phase 1</span> · <span class="nw">every class</span>';
+    ? '<span class="nw">BIS</span> · <span class="nw">Фаза 1</span> · <span class="nw">все классы</span>'
+    : '<span class="nw">BIS</span> · <span class="nw">Phase 1</span> · <span class="nw">every class</span>';
   $('lede').textContent = L2(G.meta.lede);
   $('method').innerHTML = L2(G.method);
   const stamp = $('stamp');
@@ -1504,7 +1504,7 @@ function updatePlanProgress() {
 function planText() {
   const sp = curSpec(), L = loadout(sp);
   const budget = state.budget === 'cheap' ? T('budget_cheap') : T('budget_max');
-  const out = [`Pre-raid BiS · ${L2(sp.name)} · ${budget}`];
+  const out = [`BIS · ${L2(sp.name)} · ${budget}`];
   document.querySelectorAll('#plan [data-pgroup]').forEach(g => {
     if (![...g.querySelectorAll('label.prow')].some(r => !r.hidden)) return;
     out.push('', g.dataset.title || '');
