@@ -1,0 +1,30 @@
+{
+ "status": "ok",
+ "budget": "max",
+ "phase": "raid",
+ "metric": "dps",
+ "value": 942.34,
+ "margin": 0.56,
+ "hps": 108.3,
+ "threat": 699.0,
+ "title": {
+  "ru": "Шэдоу",
+  "en": "Shadow"
+ },
+ "buildName": {
+  "ru": "Shadow (стандартный билд)",
+  "en": "Shadow (the standard build)"
+ },
+ "rotation": {
+  "ru": "Стандартная ротация симулятора",
+  "en": "the sim's default rotation"
+ },
+ "talents": "00530200103-3-50042201251312051",
+ "iterations": 10000,
+ "seed": 20261120,
+ "searchIterations": 2500,
+ "warnings": [],
+ "simmedAt": "2026-12-14T06:17Z",
+ "simCommit": "5d7df50",
+ "simLink": "https://www.wowsims.com/forever/priest/dps/#eNrEVF1oHFUU3jO/Z85km8k12UxuYjtdpISVlNnZrNZEyDZqrZrWkraU6oux2e1u3OzqTmrEpyiCYiEGHyLJi9L0IQSl4kNQW1CqD1UQYii+CLYWij/4s4lodQUrM7M/CVafCp6H2XvPd8537jnfYUlHMMAECxYBmGACP6uhZMj8aVLx3IstZvkWUvHSdcOcT5GEJ38Me9+pFlLw3YL55iCpeHIOzLV+UvC875Dw6itAKv76lxEkf3DdCPzTPxgk4dlFIAmXVwwScWacVPzyc8P8qZ9CJOLFbPR240Ku++e8/dvjB6ZPwTwI3+xegvDbe6dzVxeav15ovrTQfBleyJXhvcXmQQnBhPeFbbadTNiObcftRE+iJ2nbvY5jx51kPBF37GT8giCuCPoV4ZxKjFQuk2is5aMqyST2JFzaThGiiqKSfKhUzOc5ktKtYHkWGiER0rhKcreGHx2OaqSS3BPfmXRZO2+jpigRvgMyibj2DA9+WCfvoHBFIcJ7R0pPWAdHjvm0Ms78uY9xbtKWiqKTtj93PDth3ZfPcIUkfG19iEV4a/Ux9xeK42nff2Z9iBl8yxXQSbunWMyPFicLLpO40Bdit/JOMipKmPSDRw5Yw+lMKe1m/bciTh9mXZzTlmgTkRN0tTILvH5iOm+0xZo4+ZCEH197mOkI3B8VLk+yB/leupv10dZYF8pM/17x4lT8bhZ49aLgtVeBzFgEFUZLUCP1nk9Cr8vrCawTgbc7bYEO+LpLtAHsuBHkc3sTfR4itStv4kRYUWQS9+1JmGIsunE0xNGrbCyvGEwL2jBmxp2tDTUYixkoMeGRkFeCJMe2baefWh4oFNIla0/x2AnXGj6RT7tsB7stmOCpelfkJStM6Ksm9+5Muk7XJgVYOKqT5tR0cFqry8X0Vam+X87khg1gYyxL2qpUXQR6lB0l8WUIVYeqjdW4uL+VcdulXfwO6oi1eyMfa8hbhwNIX4IG5suxy3Weqq4Xy7JMreiZ9SE6yo4ERdtjbZuLVjPpTp6syTz2D97/KrnNV4p5ucD0T8W6sp46BIkgwPnXAOdbYRbKwuhzYsi33lRZ/Er4XazAefDV9v4Lom+IWsizqUyqxT+EWlMd83OefTKwPePbFwPOH4KpWgOxD4XQ/2ITqZvL99CN+Xa8tcl/+rPk7pvdyV3+d/h0qsacegyeXPoFntWHR3Kj1qGR0vH0xEsAcxDAlwdiiDP7zanVi9qgYoAF3fD3AJerFOQ="
+}

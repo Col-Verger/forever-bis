@@ -1,0 +1,30 @@
+{
+ "status": "ok",
+ "budget": "max",
+ "phase": "raid",
+ "metric": "dps",
+ "value": 891.28,
+ "margin": 1.11,
+ "hps": 0,
+ "threat": 910.2,
+ "title": {
+  "ru": "Фаер (Frostfire)",
+  "en": "Fire (Frostfire)"
+ },
+ "buildName": {
+  "ru": "Frostfire Bolt",
+  "en": "Frostfire Bolt"
+ },
+ "rotation": {
+  "ru": "FFB (ротация симулятора)",
+  "en": "FFB (the sim's rotation)"
+ },
+ "talents": "-5550000123011303-2035010311013002",
+ "iterations": 10000,
+ "seed": 20261120,
+ "searchIterations": 2500,
+ "warnings": [],
+ "simmedAt": "2026-12-14T06:15Z",
+ "simCommit": "132f15d",
+ "simLink": "https://www.wowsims.com/forever/mage/dps/#eNrEkV1II1cUx3PujJkzJ6aZXK3c3voQY606bWAmY6DqQ0ah9ENbi/SpD6WxGkmJWor9oA/FlpYWClZaKBjoB+pDaz+xT+ateco+LIgsu4+KICxsljWRxV0W3GXysbrg+rSw/4c55557/r+Zc4YCCAYIiMBvANwvWAQ+AfmLH9FA+RlpeFQKioMW0nDnriFyLql4qxQkFb9dCJMfi7Ni/wnSsFwKivIgaVgpBcXOIKm4/x2Qhjcb7sNSUPw5TCr+uGWQineOveevxwYpuDRDGt74G8SySxr+8RWI64OkYCUbjRjFTM+17BuLK7AOtJj5OlNaDe2vhv6F4yNjF77MDPsRBFiQZ9FYIpGwLMuy445l247lxOKWk7Bsy7Fty3YsK15k6hYL7LGfVeokTTaRYpSzUbHBnkSF6znmJxVvfw/STyqxmE3PEMp67eFdvEt2UosZRoWzt3xSryj1hj0IkP7iR3PvpuYzc7P8Y/khZfl7NCBfIGkKVHiwAEQq/vMfcGYw73MIEo27/Fl3z0vzHG8fNUeJsAJNpODOmKwFHpURajclAg8VoPnEJKCOHfDxhHSol3dTm9mKwPUCeDOUN0Wtw6FgNEB6BU6N7kXeKTtImG2o8EABkFT8KS8a2LgX8MoYJ1nb4v+FEaGYK3B6Ka/Il6idyxp/o8rPF18jfVv10s3yaLy7/g82y6P09BcgSMEf3pZhM4R+ziZ8UqMmUvr7u/ir8mV6TvbWUPf9teMKNI4nLzmHdZVNHrDJzxVfVX1uTsGZ1PRULJ2eqJKIIUS3mO7ztJB2w9XE1+o+lVv2dCHZka7qcjL+OxNaJGkegO+xaN59tLyRs3nP/vVAfe1iYqi/mo2vuUP1ovsOvL9+CJ8GxlOZycibqQ+mp+a/AViub2Y3aSIuvS4Wti/pw2oEeuDeANC+xww="
+}

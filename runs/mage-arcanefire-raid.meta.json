@@ -1,0 +1,30 @@
+{
+ "status": "ok",
+ "budget": "max",
+ "phase": "raid",
+ "metric": "dps",
+ "value": 952.91,
+ "margin": 0.9,
+ "hps": 0,
+ "threat": 861.5,
+ "title": {
+  "ru": "Аркан-фаер",
+  "en": "Arcane Fire"
+ },
+ "buildName": {
+  "ru": "Arcane Fire (билд симулятора)",
+  "en": "Arcane Fire (the sim's build)"
+ },
+ "rotation": {
+  "ru": "Ротация Arcane Fire из симулятора",
+  "en": "the sim's Arcane Fire rotation"
+ },
+ "talents": "050205203100311531-525000012001-003",
+ "iterations": 10000,
+ "seed": 20261120,
+ "searchIterations": 2500,
+ "warnings": [],
+ "simmedAt": "2026-12-14T06:12Z",
+ "simCommit": "132f15d",
+ "simLink": "https://www.wowsims.com/forever/mage/dps/#eNrEUl1oHFUUnnNndubMWdZMbmO4vRGdbpsmmRK9M9tR0grZBtTaVhOKz9W1ScpikkoaVHyKQVAo1KIidJ8k7YMGBZm3BHzpg8SHQihqH1uKBcFFdrdoI0KUmZ39KRR9EXoeZs797v2+c853L2URHBDgwhcA3BTMhXdANixEB+XbZOG9ak7UdpGFN/92RKVIBm5Xc2Tg+eVeMnFzQXw1QRbWqzlRP0wWNqq5GDHwzkdAFv7eYt9t4Z9tOWTgXzvx9/Mdh3S8OE8WfvdHTvx2mDTSsTGXd53N8vCvc1MXVmEN6EL5g3L1cs+dyz3fwM495xa8X54wEQQo2GB7VagCFQaq4CtV8P2w4I+GQaiUUn6glD+qVGGTGVsse5vVMhSSJTOkO/W5vBexIdT5QMQEArcrzCQDV7anpF2xWqlJBrFRn54mjHNcr5/4T956/USbty/lrWxP5UXEHkW9m5Ce4s/IkA7wERJePwLPXgUkA+vrQkDcK0GBcvks2Q2IiX9+DDL98/1yHw14u9HgtAYWZYYtvDEpbbIoEyg1fy6m441JvlfuoV6vBw3OXtekRRnSfTV4G7JkP/fW2dOlpfLZBe7Kx0lKQdkoqX8trk/2KqTdHtJ4v+y7bzeR/3mS56XbdTDY1fQYz5/qTM/n5RtUkq9Sv9cXm3A1Of3tumhNKD0R4xttPPXp0x+P0wgf6nYghh4sc1Cm+5xkp/RR+Tw96x1CM5k+iNhTCDwxIVCDMh+xJ1DnvRF7JPbnmNa8Fv+cRDLJ8J8sDLZVbdmc7Oak0L1V6HbvRfkCPcZls88oaWtj8yWyrxvpmwiGOm+IBlZAkI6fnJLxtZidaxkbG+TH5FE6IEeaUm1+c7kKrWWnyL9o/cKma2z6PV1L4mCxovfMl87MjJYWT5cWZmbLizOJIDGE/BaztTiWZ4u9SaL1FXdXLsXx/fie2SR+Gg++ZMJyx70aaA8llor/r97xB+vt//o+/Mq18MhYkp28UjySgsXX4M21u/Bu9mSpPO2+Ulo8M7P0IcCl1Jlb4x7ixZfF8vUf7AnDhWH4ZwDlEfID"
+}

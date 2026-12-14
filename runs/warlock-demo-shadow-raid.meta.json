@@ -1,0 +1,30 @@
+{
+ "status": "ok",
+ "budget": "max",
+ "phase": "raid",
+ "metric": "dps",
+ "value": 1053.87,
+ "margin": 0.95,
+ "hps": 0,
+ "threat": 873.1,
+ "title": {
+  "ru": "Демо (Shadow Brand)",
+  "en": "Demo (Shadow Brand)"
+ },
+ "buildName": {
+  "ru": "Демонолог (Shadow Brand) (билд симулятора)",
+  "en": "Demo (Shadow Brand) (the sim's build)"
+ },
+ "rotation": {
+  "ru": "Ротация симулятора для этого билда",
+  "en": "the build's rotation"
+ },
+ "talents": "011-0005003231220301351-0550005003",
+ "iterations": 10000,
+ "seed": 20261120,
+ "searchIterations": 2500,
+ "warnings": [],
+ "simmedAt": "2026-12-14T06:51Z",
+ "simCommit": "132f15d",
+ "simLink": "https://www.wowsims.com/forever/warlock/dps/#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"
+}

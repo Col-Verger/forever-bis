@@ -1,0 +1,30 @@
+{
+ "status": "ok",
+ "budget": "max",
+ "phase": "raid",
+ "metric": "dps",
+ "value": 1038.43,
+ "margin": 0.63,
+ "hps": 81.5,
+ "threat": 860.0,
+ "title": {
+  "ru": "Аффли (Wrack)",
+  "en": "Affliction (Wrack)"
+ },
+ "buildName": {
+  "ru": "Аффликт (Wrack) (билд симулятора)",
+  "en": "Affliction (Wrack) (the sim's build)"
+ },
+ "rotation": {
+  "ru": "Ротация симулятора для этого билда",
+  "en": "the build's rotation"
+ },
+ "talents": "25500020135201351-0050203001-05",
+ "iterations": 10000,
+ "seed": 20261120,
+ "searchIterations": 2500,
+ "warnings": [],
+ "simmedAt": "2026-12-14T05:59Z",
+ "simCommit": "132f15d",
+ "simLink": "https://www.wowsims.com/forever/warlock/dps/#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"
+}

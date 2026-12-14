@@ -1,0 +1,30 @@
+{
+ "status": "ok",
+ "budget": "max",
+ "phase": "raid",
+ "metric": "dps",
+ "value": 898.36,
+ "margin": 0.84,
+ "hps": 36.8,
+ "threat": 722.2,
+ "title": {
+  "ru": "СМ/Ruin",
+  "en": "SM/Ruin"
+ },
+ "buildName": {
+  "ru": "SM/Ruin (билд симулятора)",
+  "en": "SM/Ruin (the sim's build)"
+ },
+ "rotation": {
+  "ru": "Ротация симулятора для этого билда",
+  "en": "the build's rotation"
+ },
+ "talents": "2550002013520105--0550205003",
+ "iterations": 10000,
+ "seed": 20261120,
+ "searchIterations": 2500,
+ "warnings": [],
+ "simmedAt": "2026-12-14T06:06Z",
+ "simCommit": "132f15d",
+ "simLink": "https://www.wowsims.com/forever/warlock/dps/#eNrEUl1MHFUU3jO/d84uO7MXouON1ek2tGQpMCyu2mrCgmipJg1peNs0Efo78rMNoE0bHzAt0LR0i/yksMSEAokDWkoQK/TFoDalRhKkjTEY01rDg2hSmsaaYNKanV0sWHwz8bzcc7/7fefkfucgJaCBDgYcgsPQB2ADUBf7RSGSprB3USZ/XgB9KR1lcvOhpsfDKJCxdh8K5HSjD2XySbtP/7gYZXK6B/S7L6FEvqhNAAJZOAsok98faEn15w+1JB77TUOBfDkCKJBLs4m874GGMrkzAnpPovxHTYA8uXHIPwfatJV1p9q8X1kW64dT0AjvzEvn5VEyknYuvTv9rD7BJtm9Dd8/05d3Pq8/byBvMK/J/Oa1iR3HrRNWs9VmvW+1Wx1Wp9VljTR81QJXWuBqC0y3wEwMznVATweM2+qntnrJVj+z1QlbnbTVq7Z6zVa/ttWLM+q349rcuHZ9XPvjZ6231/dBr68dnvwwrSm7Obsl+2T2zM6Le0b33K/89dj1UxAH8ccYXCkbBnVhQL05oMasnwbU0dKF/FEYeOsWnLCWYNJWiwUCOlzmng6GQqZpBs38glDQzDdDOTlmKGQGzZBpFkxzwiznvs1NSJiBMhOR1+5W+xWUUczJzw3VU4Fx213Uyzwo+0Xk53nXIrjoCBBgQ4DdwLoAc+lW9I6BG3nyg0A5TdQBWUAnAvVcBuVvlEkoIBesx510B3rnpTV8jx+R9IPoYLglkElEyr3uYhvGOEaAkuHUE/PMy49Koh54gggO0bssuVEpiUZrjAZrb9VtcKPySjRavS96pLaebmIbHa60HpclS9MMRlEZAwkF0tUKDnomQnPZVvRTA9VlyYNYdDBae9RosGr2Y5rfvUJfigFLnXQLy3yMOwc+5MlURENG4pzo5HQbewE3Bp4lIiWLUgLrjjDfsuRFT0nZq+XGrmitURItT0q7V0m7I/Rlth39AYOIVFmUEo2nOmBdbXryTUOmxLkU8fHGnf/euHNV484ILWD5mEU3oy+gEp5ylS4mo4h8gZnpQMmZOdDzZr3j4FCEKkxeMXMlHYrofDBj1Qzoiih4dLVxtIpa6E4sZDC1Go8uUxEMsCxnrPx6Y/3HTq358dR6Pw4WrL3TTcucgSnFmQimvD7eCitpcyu8x7uceC4c571HKuqqo3urcupr6t62akd5Ls4hEpQIb3Clhn+WUxxu44GwL6nKCD8V70nEtcKNB5z4rjA4xOmyURhYAtf/Eg3h/7beG+vX23xhDT44Eyra5mS7B8NFKTD8JhwevgfH3LsrrH1GeUXdwf0NJwF6Us7cKgwQ0rZLb5y7oRSnGfAihKEUyqAN4K8BAPFAVNc="
+}

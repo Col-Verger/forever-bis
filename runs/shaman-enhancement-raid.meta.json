@@ -1,0 +1,30 @@
+{
+ "status": "ok",
+ "budget": "max",
+ "phase": "raid",
+ "metric": "dps",
+ "value": 1051.63,
+ "margin": 1.13,
+ "hps": 0,
+ "threat": 766.1,
+ "title": {
+  "ru": "Энх",
+  "en": "Enhancement"
+ },
+ "buildName": {
+  "ru": "Enhancement (стандартный билд)",
+  "en": "Enhancement (the standard build)"
+ },
+ "rotation": {
+  "ru": "Стандартная ротация симулятора",
+  "en": "the sim's default rotation"
+ },
+ "talents": "053303102-055030110051212151-01",
+ "iterations": 10000,
+ "seed": 20261120,
+ "searchIterations": 2500,
+ "warnings": [],
+ "simmedAt": "2026-12-14T06:12Z",
+ "simCommit": "132f15d",
+ "simLink": "https://www.wowsims.com/forever/shaman/enhancement/#eNrEU11sVMUXv+d+7J097XZupx8M8/+jy5pqs3HZe3fZgPDQpWKAGKVd9NHINnx4EwTCNiaSGNuAgTQKCFptiUlL+3BDtNYGkKJU0gdpS6obIETghRSJgK5oGtqIMTF3P2q3oA+GxHOTycxvfnPO+c1vLs4jYAAHP6yHV2A7tAB0ATgATBJ3kMiGLt5AnZw+TvmdCtTJ9/uBf+dBlZzL+FAnh9MGn1yOOklnfPx6GepkNOPjv7rIUMbHd1WiSsayzK+P5TN8m/Hx7pWokva0gSr5ox1QJZ/1uePldkCd/N4O/OflKKFK+tNGYAiMEbv2Qjc1p5qWfnOXNvyyoA1S/eSDig8r9vNBMbmgK9wdPhLuCfeG3zJPrtq7epe92z5gv2sftA/Z79nv233NZ/fAyB4Y3wcdh+CYQ4879IRDP3foSYcOOvSUQ79w6JcOPe3QIYd+5dCzDh116JhDzzn003E6fd346HD5QfD2vzTV9OPOC23QCdi+bvDlj5NXVvQkj0LFjR76Qw/dZ/evfttuWXW5h96wzsDdBddgt70siNI/fB5yaw3/qcydM6nek3PjlPyoGYtGzahlRkJmLGZGTcsyzZgVsSJWzAqZ1oispmVyRZYm5F4dF2IVlt3zlKD3xZS9dbP/uacb2kAmcoCgB9VQ1ExhFRLh+jY0zQNe1FELxRbFUliJXqGjVquQqURARw2V0OK/UJW0FtDobHSsMY9GZqNXC1wrhfNm0Ntvcsj3YZkp9j8xH8uDlChMbpJElr8kViNUlDln/xfivk2zRmioGFNN2aM04MOSASA5JRwKmphfPIIVwXKiMq1NkYnsbqAcSc2om8uAIoaraS5DncNovS+HModxNcFUIS+T2BIRw0XsybmmYGkAkRwBV9CtNbnVgLsiJ2zXMGBhEUIjWEaAKRMgucoRrAngWL3O3rp5y0b/C8kdmzc2+xPbmpPN9ratrEY8lj2gFR8ow9IVa5+ZoXEl+A78bY5qUVnPUKvVSLrRgNy9m6+mGIrcm7m4B9hiEcEnWA16x1QXGpzmyIPVBFjJcNaNwawb2fKx7G0gufkaKxG5Z6CTvkZWKlAQ9NRqpGOKBy9BcYusUazFlaweq4OVxMO8t4lbZ7g1nzSKdABK883IhsYB5wWriMa0Ydk1EzvlnAeZhChMiisWy1QeLLOo4X+lOVI1y3BGzqs5s2/KG1oVKRuV8TZF6lQ8DVuSr2/ccQ9y1cGAQJfildxo2RQvL3Dnd3a4MVq3cFM2LtVFfpO57q8LnpGl/ySa4w8337MPzvf4J0V473hsxcNW8lR2TPTGC5nj62H70UnYWZJI2hvy/8legA7IbV+rCxJy4Hnecv6it94g4IdaMGEpxGE1NMCfAwBs9VGD"
+}

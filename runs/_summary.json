@@ -1,9 +1,9 @@
 {
  "builds": [
   {
-   "id": "mage-arcane-max",
+   "id": "hunter-sv-weave-raid",
    "status": "ok",
-   "value": 847.31,
+   "value": 1070.62,
    "metric": "dps"
   }
  ]

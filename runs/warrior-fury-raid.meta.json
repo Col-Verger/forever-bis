@@ -1,0 +1,30 @@
+{
+ "status": "ok",
+ "budget": "max",
+ "phase": "raid",
+ "metric": "dps",
+ "value": 982.05,
+ "margin": 1.04,
+ "hps": 0,
+ "threat": 826.7,
+ "title": {
+  "ru": "Фури (DW)",
+  "en": "Fury (DW)"
+ },
+ "buildName": {
+  "ru": "Fury (стандартный билд)",
+  "en": "Fury (standard build)"
+ },
+ "rotation": {
+  "ru": "Стандартная ротация фури",
+  "en": "the sim's Fury rotation"
+ },
+ "talents": "30303213002-050530045122100231",
+ "iterations": 10000,
+ "seed": 20261120,
+ "searchIterations": 2500,
+ "warnings": [],
+ "simmedAt": "2026-12-14T06:37Z",
+ "simCommit": "5d7df50",
+ "simLink": "https://www.wowsims.com/forever/warrior/dps/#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"
+}

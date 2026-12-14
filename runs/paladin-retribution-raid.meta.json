@@ -1,0 +1,30 @@
+{
+ "status": "ok",
+ "budget": "max",
+ "phase": "raid",
+ "metric": "dps",
+ "value": 1013.14,
+ "margin": 1.07,
+ "hps": 27.3,
+ "threat": 830.0,
+ "title": {
+  "ru": "Ретри",
+  "en": "Retribution"
+ },
+ "buildName": {
+  "ru": "Unsealed Wrath",
+  "en": "Unsealed Wrath"
+ },
+ "rotation": {
+  "ru": "Стандартная ротация симулятора",
+  "en": "the sim's default rotation"
+ },
+ "talents": "050050002-503-05233011201301351",
+ "iterations": 10000,
+ "seed": 20261120,
+ "searchIterations": 2500,
+ "warnings": [],
+ "simmedAt": "2026-12-14T06:24Z",
+ "simCommit": "132f15d",
+ "simLink": "https://www.wowsims.com/forever/paladin/retribution/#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"
+}

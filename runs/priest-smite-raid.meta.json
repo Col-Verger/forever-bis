@@ -1,0 +1,30 @@
+{
+ "status": "ok",
+ "budget": "max",
+ "phase": "raid",
+ "metric": "dps",
+ "value": 462.15,
+ "margin": 0.32,
+ "hps": 13.2,
+ "threat": 386.7,
+ "title": {
+  "ru": "Смайт",
+  "en": "Smite"
+ },
+ "buildName": {
+  "ru": "Smite (сохранённый билд)",
+  "en": "Smite (frozen upstream build)"
+ },
+ "rotation": {
+  "ru": "Ротация из сохранённого билда симулятора",
+  "en": "the saved sim build's Smite rotation"
+ },
+ "talents": "525235031030001001-30515100002-3",
+ "iterations": 10000,
+ "seed": 20261120,
+ "searchIterations": 2500,
+ "warnings": [],
+ "simmedAt": "2026-12-14T06:41Z",
+ "simCommit": "5d7df50",
+ "simLink": "https://www.wowsims.com/forever/priest/dps/#eNrsUk1oE1EQnnm7SV4m1t08FLdPqWmwGgOhbzfmoJekPQlCLcXcbWkrAYXSBgRPtVYQS2NPQqKC2h7SglAVpXpUkQoKQVRUBEtBEH+gINhTVXajFbUiSEEP+R7MG2bmG2aGj0IcTbQwgmVEwSyUdw0eNH2yi3Q++r6OdP7ys0k6H/H8kcEw6fzFkhcpIum84MWHPTvk2VOeLb1xaxY97vlPri0fd+sfL5kEpPPJs0Z0uzmbi709qD52tY9exCk0p3cXck/Hjflx49W4MVXGORzOLeCNshEf89EMgxr+CqJSO90qw2K7rvkI/vRETbc13f5fum3VOVp4k0VSTspJplTSVkmllK2UnUiqlJ2ylVLKSSRnmVZhoecM5tmQRoIC0kcav98WDZCPtIQ9ICKygcJxg+uCdYH0wrZqkkHS+JltgplM2LKZtogo1UVDFHQC5Iv5+IXDP5Mc1SS/5VagcH6uSvH/SnFzolkmqFFsptAV5KTzmattFpIZX8v9QptHcOcmTEpO/pifF5+hkNIiI1pHIcedtZB1Z/W2K2TFRo5yA4VKWC2vnEa57H1NBkvoJ53fWdwrqfp7y67nKMPES+h2up2V1U/Uf2+n82OX2+WyJxrkpt/f4l1ABGX16NezlvaadS+w7qMaAADAjsxJDUramr7+XM9APjFwKJfvmdbYLeTSHQ0tjFZYEAAABnszYQAAgHWZ+lLRxb10Y6+HJ2lnklmBSDq+gP9GkPnM6vbbs3K/rZd+iE88SLXsBACAjolMCwAAAGT2Y9/UBzwS6ujMdUf2dfYf6MmfQCwiAADAXDrO+VibNfjwUbDVb2IEY/hlACYeoag="
+}

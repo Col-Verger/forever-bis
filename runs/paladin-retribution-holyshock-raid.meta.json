@@ -1,0 +1,30 @@
+{
+ "status": "ok",
+ "budget": "max",
+ "phase": "raid",
+ "metric": "dps",
+ "value": 968.02,
+ "margin": 0.94,
+ "hps": 24.0,
+ "threat": 795.5,
+ "title": {
+  "ru": "Ретри (Holy Shock)",
+  "en": "Retribution (Holy Shock)"
+ },
+ "buildName": {
+  "ru": "Holy Shock",
+  "en": "Holy Shock"
+ },
+ "rotation": {
+  "ru": "Ротация симулятора: Holy Shock",
+  "en": "the sim's Holy Shock rotation"
+ },
+ "talents": "05025210221001--0523330110130035",
+ "iterations": 10000,
+ "seed": 20261120,
+ "searchIterations": 2500,
+ "warnings": [],
+ "simmedAt": "2026-12-14T06:32Z",
+ "simCommit": "5d7df50",
+ "simLink": "https://www.wowsims.com/forever/paladin/retribution/#eNrEV29sU1Ub33N7e3v6lNL2rNvuzti4731fYO81g9tbGjcWWNlAQZ1pNvlo5MrutpJuJb0dRuOfGf1giKKJZroRBlg0pEEQEwmgJHyQiCQmhBATSSBYNeqHmTmi0SZG09tua7eWEUPi+bAsz/Oc3zm/8/ye303RT8ALIkiwEwZhD4wCHAagnAjswxrCezn2LDrID+95xOlqdJDvXgdxIow8GZ9yo4McuOIVb7ejgxyccovfLkcHefM1n/hLLnJoyi3ebEeeHLAq33rJl0f45C+veLwTeTJ2xYs8+XMM0EYODiBPTp0AdJD0Va/4cztWIU9SH4O80Xsp2jwVU397svWzU77IdOMEuK9vHus9+8SN/XBcT+lpcKePwavRr1Oe/dHvU54L8GvjLXg5Og1nj3k6hTy7c5ykhlQtpAVUTQuoaqClRQ1pwWBQDQTUQFBVg6FLHH+F4zLckWpsQA+Sq7wdbd6ftu8DjnAyQQH5lqBq4hpsyICItZt3JaN79aQh6aYZHRg2+iR9JKEXCjXVRAn9afChJyssQ4yMxGJSQh8eMIoqtmIrrpQbsSEriFi7TTfnsXaP9A0YQ8ZwMgN+pF26mZRMI2bsShp9kmnoMdmJDrS3BNaGTHwA25aAqMc6C2JxrgiH+hnNgAfd3fG9hpSMS0NGzDDo/5iMTcoKIlBuQxXzZwUferYYMf1pqVvfHU9IXVvMDVXUw9wZQCTdXRHJfErfQ5ERJiBPTk4CXcaQERSa7eTTFNAgC6CYFWqwuncwPhLrkxJGf8IwBy1eFehSF3MyB9qbCbkRoXWsBl3vQg6SJycug3XQ7wfnD7KitJOFcT3TsF6pI0BdE1wuZSMnz1sbkFNNrFGqiY3aZxwcsTGrMepazWRzhXPnCuRyRLQpqyr1fa7QTs5HlDUV33vuigK5NglKsizZAFuH/80KEjZtN6URMzo8IPUaekyK90s90YHBpBEfMYcNM39PQi5OAr2P/R8bswJDcdGWrvjQkD7cV+jAmRQo17iFTX4fWArwfhq6o5CwVvYjzXAedA+VbB9cGKhJA0VvVnCjqzsXyEufuhMudM6QWV3MK6SuUt+XJ5YhzpC51o8DGwPcSNuXHBwU5Vr0ZzgfekruJml0x+JQhQt7Em50zZB58RYLecHdlEiR/GUmYX1WqEV/QeS5qNSfiA9J3V2RnKcAlVgT1mUFP9LimmR8toLT5ErkqKXVZGLE0FZj/Q7TKC8Qak13vx4zDW0lVhfXFVRRBFS/aK5pYUw0f7GB5aNaSPOXvpUdbQghbRO6iujQdbRl3ksRrwsOtJHTURGs2eMXzF7A1B4p/2R0PdUKDSpKo32fgyMc1ik1xE5JGvLn5CYRbetVU3u83OPSB+nWSlhgYfELsYKaiT7FQ+yUe6iqEAqZ2jeAdIGL9cZ76GVgnwM6rws5fV+cBDwL9DSgqNQSnjrPQSGcxwmoZsFgXWmYUxdzTTjmxrs0n/e8knyj0kAEimmYFWNpup21oUhr0Sk70J4mnJfM/8uVbs4ZXcnm8hy7SjmeSZXleCZ1VxwtV7oDx3y+Isd8+h9ytDZr70DZrxEdBfY8hummu7Lj0mEu0gNuoK1LuHOlvV3aEVjqXPoCew49shtdGcupgLx9CLApKzTcwRpwhcwKn+EytoDko5z8yekoylQqnrJFkxFQTW24MjHaQyOlF6t86Bp51V099I/cGLxoq7JWW3jadpM7BzxyWCUftjmt6Gh/2JfP+8P1E+O59UXHf/qt9VWH9gcnOqQO5QJX9a+sZPje4j1cHm/1ByXxo1+GNt9rJm3W356j4Vnk8E7Yk74Nz7h69Gif9JieGDCSrwCMQz59q0Mh5I1HxdGr15ydy3O/OppBhVYIwzb4ewAawMr4"
+}

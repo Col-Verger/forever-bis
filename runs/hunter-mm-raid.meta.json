@@ -1,0 +1,30 @@
+{
+ "status": "ok",
+ "budget": "max",
+ "phase": "raid",
+ "metric": "dps",
+ "value": 996.65,
+ "margin": 0.59,
+ "hps": 0,
+ "threat": 881.3,
+ "title": {
+  "ru": "MM (без пета)",
+  "en": "MM (no pet)"
+ },
+ "buildName": {
+  "ru": "Marksmanship",
+  "en": "Marksmanship"
+ },
+ "rotation": {
+  "ru": "Ротация симулятора: turret",
+  "en": "the sim's turret rotation"
+ },
+ "talents": "502-0053552501520051-5",
+ "iterations": 10000,
+ "seed": 20261120,
+ "searchIterations": 2500,
+ "warnings": [],
+ "simmedAt": "2026-12-14T06:03Z",
+ "simCommit": "132f15d",
+ "simLink": "https://www.wowsims.com/forever/hunter/dps/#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"
+}

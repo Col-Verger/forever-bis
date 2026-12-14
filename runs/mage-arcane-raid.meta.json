@@ -1,0 +1,30 @@
+{
+ "status": "ok",
+ "budget": "max",
+ "phase": "raid",
+ "metric": "dps",
+ "value": 860.14,
+ "margin": 0.74,
+ "hps": 0,
+ "threat": 746.6,
+ "title": {
+  "ru": "Аркейн",
+  "en": "Arcane"
+ },
+ "buildName": {
+  "ru": "Аркейн",
+  "en": "Arcane"
+ },
+ "rotation": {
+  "ru": "Аркан (ротация симулятора)",
+  "en": "Arcane (the sim's rotation)"
+ },
+ "talents": "050205223101311531-5500003-003",
+ "iterations": 10000,
+ "seed": 20261120,
+ "searchIterations": 2500,
+ "warnings": [],
+ "simmedAt": "2026-12-14T06:40Z",
+ "simCommit": "5d7df50",
+ "simLink": "https://www.wowsims.com/forever/mage/dps/#eNrEUN1LFG8U3vPOuHPmLPtzHP39eH+vIeOWaRsLs7tNYF7sKEQfWop0LU1+seBHiER0ESZFgWBCEbhXsXpR9kHsnf4F24Ug0selsiQEbeQmoTdpzO7qKkTdBD1XzznveZ73nId8CBpwMOAJgO7lzIDrIDJliBqKm6TgZtbP1ytJwZUdjSdsknEr6ycZJ8YqyIvpIb72DymYy/p5rokU/Jr185UmknHtPpCC33bVG1k/f95CMj5a0kjCHYdkfLzt0qlBUvDLS+DTNin47A7wz65++bsWMLR0vOHTQMdkEuaAJuN349mZ8rWZ8lewvamtwu14ixeBgwkLrMa0zIhpRSLRsBmOhsNWNByyLNM0zWjINKNpJi8xX4ZlJLJIEWUkabmBQDDF6lHSq1OMI+hqgnlJxvGtDqEmlF3qJZlYKEwnCV2O87m23+rmc217uiNF3fhWR4Cn2L8o7RcUp/TDopYqguUo6+yKRyhURlLYrMuAj9TT14a7ndH48JBuiBoSgpMvBUgyLs5zDqQmoWh2yqP/J6oOvLqH4od2PSCMfYORykIEONFVWk4nUeKqKAy8b99rP3zbyqVgEvYvdE6coUO6IH/AR2oqb7+QvkDqslxMIVJfSo2qx4GThA+6hHupt3RpY2Odfl6cpePiWMFqT18ok7Bblj75hddH1rPOem5JnjxO2AnJN+j094ackW5nqDdvRgwhsMRUj4uxPrsiTzxV9v+JaRevY7V9ebyLRZ4yrhix4Dp4/gpG7T/r1/pzv6MvDvRnF63mxjzrnLWbi037Mlyd24Abvk4n3mNcckb6e0fvAUwXk1mNBRGnLvKx5Tdqi2xAA/wYAN/3xkc="
+}

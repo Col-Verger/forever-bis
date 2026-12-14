@@ -1,0 +1,30 @@
+{
+ "status": "ok",
+ "budget": "max",
+ "phase": "raid",
+ "metric": "dps",
+ "value": 983.01,
+ "margin": 0.71,
+ "hps": 43.4,
+ "threat": 778.2,
+ "title": {
+  "ru": "SV melee",
+  "en": "SV melee"
+ },
+ "buildName": {
+  "ru": "Survival (melee)",
+  "en": "Survival (melee)"
+ },
+ "rotation": {
+  "ru": "Ротация симулятора: melee",
+  "en": "the sim's melee rotation"
+ },
+ "talents": "53200005001-005005-5002302300500221",
+ "iterations": 10000,
+ "seed": 20261120,
+ "searchIterations": 2500,
+ "warnings": [],
+ "simmedAt": "2026-12-14T06:30Z",
+ "simCommit": "132f15d",
+ "simLink": "https://www.wowsims.com/forever/hunter/dps/#eNrEVG1sFE8Z7+zu3c49fbntcNBlsTocqa0Xem63nNIa04MEBAnYcFX8Zre9vd6mdzvn7l7P8gkMMUgwCCaEtxgMREhFE1A/2EgQ/eBLYsQ34IMhWGJCCMTKm9KE+M/s9vrK/xvJf3K5feaZmd/z8vvNAMFIQSoaRkVUQYcQuoiQdjGOo4qofQuBjG/+PK7+ew3I+P9vFfWoDBK+faoVovhCUX3xOZDxb34WVx+1gIx/ewKpj7nn5ltFvcQ3fueOAjI+eR2FALefNqsnuP/MHQUk/PY0Aglf/wn/fzYbBxn//c+K+pRD3T+B1CMJkPGxw63qmUiyV3n0QOm6/4O4/npk64WTaPDl8FdfDp9D+HTumvmLr/1j2xSSj9uvv/CvS/GH6Ig9i25djW+PhoVNC5syvYau63pG13u6g0+mO6PrRi//8alh9PxOkO4IwozwnybYCGtnEAFlyDVHx6lftKhvumOWn8QQBanb2OLBWohpMkS6JPyK1d2GB+sANAzRLgn/98qX6n7dg07YMINUWLeXTVjUZ9TzTde3nTHqms6YNb+xp88j67QEKKkWHCVCf4MWBQmEjNffQCZJdqjGKHNpmbn1fDxqOnm6u7NMbYeWrZJl9dMd36iUmGdPWHTINSvU9Gl5khYsy09rGUiRrnl0cQY1aBEQARmQSBEsEfkPUQkERQq9maA6ET9j5POkfSfHWxG7n36FlUrWZFr72CrMzDdRePweI41a0CmK8DQj7doGUJIt0HQDxUDErxgRlMhCI8k0Il/P+a6dt1y6xx4d7/SoV7GsPLU9Wq1spjnLrViOT3NB72yP5lnNCZtAi+aERcumYwb9rZiu1U/dqkNZ1acV0/MDHvOWmacHmWMFhzwOk9Z2wKdJN8RuoChI+Ns/HYTmZCPEDJ4Vxi9saE3FcYQIIw08URB79Y4p1ArxuWgTQK7ImE+9CvPJ9xEp5zivlBWCYAV7rOgHgUa4jgouKwf+IPt+WjNL49R2fBZSt5l6HIsXxpxgX82cpDXbL/IKOKfOGDUduq3qM5orMj+tdcMnUu04skidMhdthsa9HC5U1gyKgXwgDFRnoiuC/7lAS5eEbzHSpIWyRbx8ktQoJOairRD/smfRXLVcZg7dZdbG56V9782+heMi/iVTxZT+YdLmgl7s1mC1VAr9qXviYmK9pG234/mm43tLa7edtKauIEOrG2ScZJfLgTm0WuEZ+EXXWrwitaJdst6pj7TWuZLbjN6xncxHUMTQp5e9hXIx/hMjMU3mMsd/TZAniHwPHVhJZImx8YCtMdN2qDVhuZPUtcxR3+bV2WUrTXM+q8ynVp5c5LTTozXbyVcrXNyjJeYF186tOo7tjG0OtBQA8Rosc7TINePTEavALyYXVNiItLYf+pKfhQzpBXiO65lDh7YJWueiLdB0IIwShICWuWgjxL5Y9fwAbwolYJWSFEQ6iJbzTSfPYxSYuyzxtCYnIyBOSw0pa/XDudCyu40ENMzfNfzD82jBvrLEvrrEnlpi/2iJfe08MtqWpUeCJzST1nVjwyrdhou+W7WMtmVXNgYyRHp60z19RmKpOknw8BoZY+fyTpHPaFuCx04ikV8LAo5ovGKgqY/jaN2z5oagYIFEnsh8FnnOP0b7kvYSDiCScCUAeCycRrNC/rDYEIxEdlZ8IPxPnEPH0Hpog7X43CmkzB1HavOnwh2zA8NS8qIYCyaHCtnW+sH1587y8fuBjYVg3B0w3giqTAdSvxIaPpLhZ98v3p53433yx8v8l/+Y2fa+K+kL/vdfztaRs8OoMvUCHWzcb9p5OhQo/ShCZ1G4/HAghfF396mH/vK32HaiIoq6kI62oizahQZRBX0wABsXGaI="
+}

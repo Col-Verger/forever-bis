@@ -1,0 +1,30 @@
+{
+ "status": "ok",
+ "budget": "max",
+ "phase": "raid",
+ "metric": "dps",
+ "value": 955.17,
+ "margin": 0.92,
+ "hps": 0,
+ "threat": 954.8,
+ "title": {
+  "ru": "Фаер (Fireball)",
+  "en": "Fire (Fireball)"
+ },
+ "buildName": {
+  "ru": "Дип-Фаер",
+  "en": "Deep Fire"
+ },
+ "rotation": {
+  "ru": "Дип-фаер (ротация симулятора)",
+  "en": "Deep Fire (the sim's rotation)"
+ },
+ "talents": "0502052001001-55500001230133031-003",
+ "iterations": 10000,
+ "seed": 20261120,
+ "searchIterations": 2500,
+ "warnings": [],
+ "simmedAt": "2026-12-14T06:26Z",
+ "simCommit": "5d7df50",
+ "simLink": "https://www.wowsims.com/forever/mage/dps/#eNrEUU1oY1UUfue+1/fOO5mQlzu1XK+zyCSOM/M0cJPMAzsjJlMQfzoaGVy5EKNth0hmRoY6iqsqwgjKWLSbZiVtoVr8KXWVQDd1ExeFUqyCm5ZiQTBIkyJVhCrv5aWtULsS5tvcc797zvedcy5FEBwQkIDPALgpWALeAnnHQnRQ3iYLd5tRsX2SLFz/2xHVAhn4RzNKBn4wFicTGzfEFwNkYasZFa1LZGG7GfUZA7c+ArLw9271Tpf/a88hA7/9CsjAT/cc0nH8Opk4b4nfLpFGOrYryYTTKJ/7tfL83SmYA7pbvlNuTse2pmPzsLfrbMB75QETQYCCOkspT2WVl1Uqo1Qm7XmeUkplsjmVyeVULpNWKtdgxgqLbLIPeyhFluwh3WlVkmKB3Yc6t6vMJAP//BikSQaxdIYeJJQh999Z/IxM0Uk3jjpnL2rSbuthwiZEyH7i9s1XS6Plmze4J3N0np+lPrcXgdtL4Ke1asJvgyBH0WSE7DYcUvdPbsugUfyxyN+Ub1CFv0YX5aMkXYE6jy4BkYFffwOcOayj5HXf6ke9PSLdY2ov0IkkEbbBd1wvys7BkzJBp1yJwGNLcOKgSEAoe1Hjz8in6HH+GD0sz1PkJxPJwMWaEBC62fVgssWakOEKJ9YGD888sTYow5P3yV6KLICvsVwTHRf8uchT8jQJtw9NjnPQWYrEKvOj2U6zs8X9ha0Xhe5OweEveFo+Sae47NguBLb1xrNkrxp+WGtdyZ4Nf7zWukIPvAuCdPzkJRl3Y2hy9oomLeohvb//TDCuP2ogtV/fuU5B93pgcozWL2xomw29o2sBLhSqun29dG04PVK+NRxIEUNIrjBb8zE2UogHgdZbuL866eO7/OmRAD/ks58zYSXy7jZo9wSjhf9Xb/BovYe+/Bc/s+xd7g+iqzOFyyFZeBlen9uBtyNXS+WhxAulW9eGR98HmAw3s5F3EcefE2Or39sDRgLOwT8DAB4h2UY="
+}

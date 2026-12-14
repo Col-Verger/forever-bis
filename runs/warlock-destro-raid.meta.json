@@ -1,0 +1,30 @@
+{
+ "status": "ok",
+ "budget": "max",
+ "phase": "raid",
+ "metric": "dps",
+ "value": 993.23,
+ "margin": 0.64,
+ "hps": 0,
+ "threat": 801.5,
+ "title": {
+  "ru": "Дестро",
+  "en": "Destro"
+ },
+ "buildName": {
+  "ru": "Разрушение (билд симулятора)",
+  "en": "Destro (the sim's build)"
+ },
+ "rotation": {
+  "ru": "Ротация симулятора для этого билда",
+  "en": "the build's rotation"
+ },
+ "talents": "2550002013--0050355103101351",
+ "iterations": 10000,
+ "seed": 20261120,
+ "searchIterations": 2500,
+ "warnings": [],
+ "simmedAt": "2026-12-14T07:47Z",
+ "simCommit": "5d7df50",
+ "simLink": "https://www.wowsims.com/forever/warlock/dps/#eNrEVmtsFNcV3jMzu3PnGHtmj10zvgllWcAxY2zP7mYJxKK2gRZwqIWo1apZEpWH7Uww3shrmkL/uOLhCCyH2q4wppUcjNQNSojlUh6p1CpVUwgqEiVVVZFWSd3yp60aQhpagdpU81h7za7BDUidHzvjz/d+95zvfueei8RAAx1C8By8ACMAaQDy8VOPsoCm8N0os7P9Qf1GMcrs/U81fbgeJTbeH0SJHeoOosx+1B/UX1uFMjt0FPSPalFm51xEYtdfBpTZmcz0n32quXjf3zSU2J3/2L8jzu+ZKxrK7Je3CvW/16IPRXazPXwVtItWxYft5q2tG/uOw0Hohm9eC7wij7FThUeKh4pf1s/x8/zjeb/7/EjNKzXHa0ZrTtTsN3/1pXNr91r7rAPWYeu7Vr81YA1a37NOdf2iB97ugQs9cLEHLvfBkQE4OgCn0+qP0+qZtHo2rZ5Lq+fT6oW0+k5avZRW37is/vq0dvW09u5p7Z9/0o4dC/7gWLAf5v6wcH/lgcqeypcqL69/45mxZ25t/euedw/CMPj/0AdvbzwJ6vVR9f1Rtc/646g6tu56ZAz27/gA9lk34HxaXSUx0OFN4dFoPG6aZtSMxKqqTDNuxuLxiBmLmJFYPHJRkK4IBRNCdxk+gTL3o6h91B5eOi4sYSI9Mi7oDEgZFgIosX29wJWTk58MAyhVmdUrcDky7qH/48wiFG+CLyyjH8WqSApL3BDYYCKsoIz+KrM6kiKJC0/6qJwvmoAFOP8rVkdbe0vNl3e1d1mh5i2dbS1dodW7OlMtoQ3JNmsbreVfxCcojppRxAIkToDPpkSIYYlBzE/ypYCEguZ30TgW2Ev9XHKwk6CgC2tAj/HFqBulzE9Co48X3Q4UoLImmdwZ6rK27eAKiuw9iQRNoDiP4UJa4Kzoz1oxgoXhAlQOKnbivX9u5HPcN0maoAOV8bmojkMGFDS/Do12GAqZvNphg2y2CSjDuW72mbzXJJu9rGt4Ve76E6Bj6TShpiaU80XIuY5KVEZ/hcwGE1hwLcBQYv+606SDs6H/GABC7m7u2QGgPfxb+BxvxVpageXGIiZS2e1AKZY07Ezu6ugKJVtDtj6pUHtLa1dGAjVciAXRKbXQlnUaUHo7UIxBqyMU3x3q3NLR1mITxZonoACV1clk+/bkix0pWsDnzzTSscyJBEV4DS42FjL/Xfb75E5Txn72p72b9vfeXqD5fB4WG0Hmz4zd2wuTAw70AsV4BCuoHIOGykQStvq4Y9ZYfLEDud5woGVmygnk1YTjHG7oTCTl+Yy6PCuYDDYp7id3mkjhsjdfF42O+/t8Hn8ES6kE5bAfxWuiDxW7jg4ygUl/AR8t5QaGKeT+yx3DfLkWcQ1nfCjPaJRv892YpJ1unUT9zr6hwStwThiRHQcPsStFzFcpWRPfSmBxOJhjeicqMSuquCPKjT6gJr4BV1PD9MU/C6E7mp7lm7GZNuFivnCKYpI4h6eIz3EFdHV1dbzKfLkLeIW7gTdiA9VlhTiY8M4dWxrslyerjYf1exp6MEHDwI8A9gEdgik2R/Y3A95fd0dYzZdiCac8yZWEKTdsjJKJZGhefKxf9njvEZ2XaiNfh3W0MivVoUQu1dD9Ex1K0CjwEcAjQIMwxZWV6NCDJzqpX96Mh2aT8SXgFwB/CvSTjDPYZDh2NTrOyL/6Gr4qa9OWhR//LMJnswzdg2UWyQjGiDBzM7HP+M309EMq+Zz43kpM1nctX4EmVd+jvvPNdl9kW8Duu9OKLY+mmXLKHZ/fsZ4rjdf82Q3ILu16/gWspCXe4V7w/FQXc3tAJJ6a3tvu7n524tq/v6861XM/tph5PzYJBZ3TU3w91vGVaFAFlhlz7+YKoITC8lkExl6/ueHhpcl+PwIPke3SCFAr345fp6/NninnDjW7tryer8WVVPsA60x2dYu34bO0Ge372Ux00WgqJ2dcQo853hRJeNrnXpmjy0xz5ltH9HNZFUiemd+Tok/mv59ReFyYzyQKjgtFTCDvzoNCPMWn5u7Ic37QV6l5hsu1lHO5noYqeVHmod8Rfc7zeP2wWPTils725LYdVdtbUl2dyTFRGBYQGQaYGBLWhcJXBMUZ291aH3RnldSXDR+1n3fqFrQ6z2/roq8KuhyqM26A7//ydNU/XL6n8vOVvz4NP3E53rDC+dp0or7BA+u/AS+c/Bj2FGzaYm33DvyXAI56ynxQZzB2uEnvvvobZVVhCJZDPayDjXAY4L8DAAmxv3g="
+}
