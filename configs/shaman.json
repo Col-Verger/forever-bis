@@ -1,21 +1,33 @@
 {
   "class": "shaman",
-  "className": {"ru": "Шаман", "en": "Shaman"},
-
+  "className": {
+    "ru": "Шаман",
+    "en": "Shaman"
+  },
   "_comment": "Шаман: элем и энх — полные билд-JSON репозитория (включая item swap энха); весь player берётся из них. Рестор выключен: ротации нет.",
-
   "encounter": {
-    "duration": 180, "durationVariation": 5,
-    "executeProportion20": 0.2, "executeProportion35": 0.35,
+    "duration": 180,
+    "durationVariation": 5,
+    "executeProportion20": 0.2,
+    "executeProportion35": 0.35,
     "target": {
-      "id": 31146, "name": "Raid Target", "level": 63,
+      "id": 31146,
+      "name": "Raid Target",
+      "level": 63,
       "mobType": "MobTypeMechanical",
-      "stats": { "attackPower": 320, "blockValue": 54, "armor": 3731, "health": 1428900 },
-      "minBaseDamage": 2601, "damageSpread": 0.5, "swingSpeed": 2,
-      "parryHaste": true, "canCrush": true
+      "stats": {
+        "attackPower": 320,
+        "blockValue": 54,
+        "armor": 3731,
+        "health": 1428900
+      },
+      "minBaseDamage": 2601,
+      "damageSpread": 0.5,
+      "swingSpeed": 2,
+      "parryHaste": true,
+      "canCrush": true
     }
   },
-
   "builds": [
     {
       "id": "shaman-elemental",
@@ -23,9 +35,18 @@
       "repoFolder": "ui/specs/shaman/elemental",
       "presetBuild": "defaults.siml",
       "baseGear": "defaults.siml",
-      "title": { "ru": "Элем", "en": "Elemental" },
-      "buildName": { "ru": "Elemental (стандартный билд)", "en": "Elemental (the standard build)" },
-      "rotation": { "ru": "Стандартная ротация симулятора", "en": "the sim's default rotation" },
+      "title": {
+        "ru": "Элем",
+        "en": "Elemental"
+      },
+      "buildName": {
+        "ru": "Elemental (стандартный билд)",
+        "en": "Elemental (the standard build)"
+      },
+      "rotation": {
+        "ru": "Стандартная ротация симулятора",
+        "en": "the sim's default rotation"
+      },
       "metric": "dps",
       "pool": "shaman-caster",
       "playerOverrides": {}
@@ -36,9 +57,18 @@
       "repoFolder": "ui/specs/shaman/enhancement",
       "templateFile": "configs/templates/enhancement.siml",
       "baseGear": "defaults.siml",
-      "title": { "ru": "Энх", "en": "Enhancement" },
-      "buildName": { "ru": "Enhancement (стандартный билд)", "en": "Enhancement (the standard build)" },
-      "rotation": { "ru": "Стандартная ротация симулятора", "en": "the sim's default rotation" },
+      "title": {
+        "ru": "Энх",
+        "en": "Enhancement"
+      },
+      "buildName": {
+        "ru": "Enhancement (стандартный билд)",
+        "en": "Enhancement (the standard build)"
+      },
+      "rotation": {
+        "ru": "Стандартная ротация симулятора",
+        "en": "the sim's default rotation"
+      },
       "metric": "dps",
       "pool": "shaman-melee",
       "playerOverrides": {}
@@ -50,61 +80,315 @@
       "disabled": true,
       "disabledReason": "Хил-шамана симулятор пока считать не умеет — сет взят с гайда Wowhead. Когда научится, его заменит симмированный сет автоматически.",
       "disabledReasonEn": "The simulator cannot sim a Restoration Shaman yet — this set comes from a Wowhead guide. When it can, a simmed set replaces it automatically.",
-      "title": { "ru": "Рестор", "en": "Restoration" },
-      "buildName": { "ru": "Рестор", "en": "Restoration" },
-      "rotation": { "ru": "", "en": "" },
+      "title": {
+        "ru": "Рестор",
+        "en": "Restoration"
+      },
+      "buildName": {
+        "ru": "Рестор",
+        "en": "Restoration"
+      },
+      "rotation": {
+        "ru": "",
+        "en": ""
+      },
       "metric": "hps",
       "pool": "shaman-caster",
       "playerOverrides": {}
     }
   ],
-
   "pools": {
     "shaman-caster": {
       "classId": 7,
-      "qualityMin": 2, "ilvlMin": 50, "maxPerSlot": 14,
+      "qualityMin": 2,
+      "ilvlMin": 50,
+      "maxPerSlot": 14,
       "excludeZoneNamePattern": "Molten Core|Onyxia|Blackwing|Zul'Gurub|Ahn'Qiraj|Naxxramas",
-      "excludeIds": [], "includeIds": [],
+      "excludeIds": [],
+      "includeIds": [],
       "slots": {
-        "head":     { "armorType": 3 },
-        "neck":     { },
-        "shoulder": { "armorType": 3 },
-        "back":     { },
-        "chest":    { "armorType": 3 },
-        "wrist":    { "armorType": 3 },
-        "hands":    { "armorType": 3 },
-        "waist":    { "armorType": 3 },
-        "legs":     { "armorType": 3 },
-        "feet":     { "armorType": 3 },
-        "finger1":  { },
-        "trinket1": { },
-        "main_hand": { "anyOf": [ { "weaponTypes": [8], "handTypes": [4] }, { "weaponTypes": [4, 2, 1], "handTypes": [1, 2] } ] },
-        "off_hand":  { "weaponTypes": [7], "handTypes": [3] },
-        "ranged":    { "rangedTypes": [8] }
+        "head": {
+          "armorType": 3
+        },
+        "neck": {},
+        "shoulder": {
+          "armorType": 3
+        },
+        "back": {},
+        "chest": {
+          "armorType": 3
+        },
+        "wrist": {
+          "armorType": 3
+        },
+        "hands": {
+          "armorType": 3
+        },
+        "waist": {
+          "armorType": 3
+        },
+        "legs": {
+          "armorType": 3
+        },
+        "feet": {
+          "armorType": 3
+        },
+        "finger1": {},
+        "trinket1": {},
+        "main_hand": {
+          "anyOf": [
+            {
+              "weaponTypes": [
+                8
+              ],
+              "handTypes": [
+                4
+              ]
+            },
+            {
+              "weaponTypes": [
+                4,
+                2,
+                1
+              ],
+              "handTypes": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "off_hand": {
+          "weaponTypes": [
+            7
+          ],
+          "handTypes": [
+            3
+          ]
+        },
+        "ranged": {
+          "rangedTypes": [
+            8
+          ]
+        }
       }
     },
     "shaman-melee": {
       "classId": 7,
-      "qualityMin": 2, "ilvlMin": 50, "maxPerSlot": 14,
+      "qualityMin": 2,
+      "ilvlMin": 50,
+      "maxPerSlot": 14,
       "excludeZoneNamePattern": "Molten Core|Onyxia|Blackwing|Zul'Gurub|Ahn'Qiraj|Naxxramas",
-      "excludeIds": [], "includeIds": [],
+      "excludeIds": [],
+      "includeIds": [],
       "slots": {
-        "head":     { "armorType": 3 },
-        "neck":     { },
-        "shoulder": { "armorType": 3 },
-        "back":     { },
-        "chest":    { "armorType": 3 },
-        "wrist":    { "armorType": 3 },
-        "hands":    { "armorType": 3 },
-        "waist":    { "armorType": 3 },
-        "legs":     { "armorType": 3 },
-        "feet":     { "armorType": 3 },
-        "finger1":  { },
-        "trinket1": { },
-        "main_hand": { "weaponTypes": [4, 1, 9, 2], "handTypes": [1, 2] },
-        "off_hand":  { "weaponTypes": [4, 1, 9, 2], "handTypes": [1, 2, 3] },
-        "ranged":    { "rangedTypes": [8] }
+        "head": {
+          "armorType": 3
+        },
+        "neck": {},
+        "shoulder": {
+          "armorType": 3
+        },
+        "back": {},
+        "chest": {
+          "armorType": 3
+        },
+        "wrist": {
+          "armorType": 3
+        },
+        "hands": {
+          "armorType": 3
+        },
+        "waist": {
+          "armorType": 3
+        },
+        "legs": {
+          "armorType": 3
+        },
+        "feet": {
+          "armorType": 3
+        },
+        "finger1": {},
+        "trinket1": {},
+        "main_hand": {
+          "weaponTypes": [
+            4,
+            1,
+            9,
+            2
+          ],
+          "handTypes": [
+            1,
+            2
+          ]
+        },
+        "off_hand": {
+          "weaponTypes": [
+            4,
+            1,
+            9,
+            2
+          ],
+          "handTypes": [
+            1,
+            2,
+            3
+          ]
+        },
+        "ranged": {
+          "rangedTypes": [
+            8
+          ]
+        }
       }
+    },
+    "shaman-caster-raid": {
+      "classId": 7,
+      "qualityMin": 2,
+      "ilvlMin": 50,
+      "maxPerSlot": 14,
+      "excludeZoneNamePattern": "Blackwing Lair|Zul'Gurub|Ahn'Qiraj|Naxxramas",
+      "excludeIds": [],
+      "includeIds": [],
+      "slots": {
+        "head": {
+          "armorType": 3
+        },
+        "neck": {},
+        "shoulder": {
+          "armorType": 3
+        },
+        "back": {},
+        "chest": {
+          "armorType": 3
+        },
+        "wrist": {
+          "armorType": 3
+        },
+        "hands": {
+          "armorType": 3
+        },
+        "waist": {
+          "armorType": 3
+        },
+        "legs": {
+          "armorType": 3
+        },
+        "feet": {
+          "armorType": 3
+        },
+        "finger1": {},
+        "trinket1": {},
+        "main_hand": {
+          "anyOf": [
+            {
+              "weaponTypes": [
+                8
+              ],
+              "handTypes": [
+                4
+              ]
+            },
+            {
+              "weaponTypes": [
+                4,
+                2,
+                1
+              ],
+              "handTypes": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "off_hand": {
+          "weaponTypes": [
+            7
+          ],
+          "handTypes": [
+            3
+          ]
+        },
+        "ranged": {
+          "rangedTypes": [
+            8
+          ]
+        }
+      },
+      "includeRaid": true,
+      "phaseMax": 2
+    },
+    "shaman-melee-raid": {
+      "classId": 7,
+      "qualityMin": 2,
+      "ilvlMin": 50,
+      "maxPerSlot": 14,
+      "excludeZoneNamePattern": "Blackwing Lair|Zul'Gurub|Ahn'Qiraj|Naxxramas",
+      "excludeIds": [],
+      "includeIds": [],
+      "slots": {
+        "head": {
+          "armorType": 3
+        },
+        "neck": {},
+        "shoulder": {
+          "armorType": 3
+        },
+        "back": {},
+        "chest": {
+          "armorType": 3
+        },
+        "wrist": {
+          "armorType": 3
+        },
+        "hands": {
+          "armorType": 3
+        },
+        "waist": {
+          "armorType": 3
+        },
+        "legs": {
+          "armorType": 3
+        },
+        "feet": {
+          "armorType": 3
+        },
+        "finger1": {},
+        "trinket1": {},
+        "main_hand": {
+          "weaponTypes": [
+            4,
+            1,
+            9,
+            2
+          ],
+          "handTypes": [
+            1,
+            2
+          ]
+        },
+        "off_hand": {
+          "weaponTypes": [
+            4,
+            1,
+            9,
+            2
+          ],
+          "handTypes": [
+            1,
+            2,
+            3
+          ]
+        },
+        "ranged": {
+          "rangedTypes": [
+            8
+          ]
+        }
+      },
+      "includeRaid": true,
+      "phaseMax": 2
     }
   }
 }

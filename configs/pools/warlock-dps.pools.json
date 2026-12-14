@@ -24,6 +24,60 @@
    "src": "pvp"
   },
   {
+   "id": 278247,
+   "name": "Hood of Twisted Renewal",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278280,
+   "name": "Tempestwing Circlet",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278318,
+   "name": "Headdress of Enduring Faith",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278615,
+   "name": "Crown of the Hollow Queen",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 279484,
+   "name": "Shawl of the Seventh Vision",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 12752,
+   "name": "Cap of the Scarlet Savant",
+   "q": 4,
+   "ilvl": 62,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "quest: Cap of the Scarlet Savant"
+  },
+  {
    "id": 226909,
    "name": "Deathmist Mask",
    "q": 4,
@@ -76,60 +130,6 @@
    "twoHand": false,
    "tier": "max",
    "src": "pvp"
-  },
-  {
-   "id": 18526,
-   "name": "Crown of the Ogre King",
-   "q": 3,
-   "ilvl": 63,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Dire Maul"
-  },
-  {
-   "id": 22267,
-   "name": "Spellweaver's Turban",
-   "q": 3,
-   "ilvl": 63,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Blackrock Spire"
-  },
-  {
-   "id": 22302,
-   "name": "Ironweave Cowl",
-   "q": 3,
-   "ilvl": 63,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Blackrock Spire"
-  },
-  {
-   "id": 14140,
-   "name": "Mooncloth Circlet",
-   "q": 3,
-   "ilvl": 62,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "crafted: 11"
-  },
-  {
-   "id": 16686,
-   "name": "Magister's Crown",
-   "q": 3,
-   "ilvl": 62,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Scholomance"
-  },
-  {
-   "id": 16693,
-   "name": "Devout Crown",
-   "q": 3,
-   "ilvl": 62,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Scholomance"
   }
  ],
  "neck": [
@@ -161,13 +161,85 @@
    "src": "quest: 1200 Tickets - Amulet of the Darkmoon"
   },
   {
-   "id": 20685,
-   "name": "Wavefront Necklace",
+   "id": 278271,
+   "name": "Seed of Unreason",
    "q": 4,
    "ilvl": 65,
    "twoHand": false,
    "tier": "cheap",
-   "src": "drop: Silithus"
+   "src": "?"
+  },
+  {
+   "id": 278298,
+   "name": "Skywarden Pendant",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278323,
+   "name": "Great Bear's Mark",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278453,
+   "name": "Whisperchain Amulet",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278475,
+   "name": "Gorget of Remorse",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278495,
+   "name": "King's Covenant",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278538,
+   "name": "Oath of Elune",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278546,
+   "name": "Shockseed Amulet",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278933,
+   "name": "Riptide Pendant",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
   },
   {
    "id": 14558,
@@ -186,78 +258,6 @@
    "twoHand": false,
    "tier": "cheap",
    "src": "?"
-  },
-  {
-   "id": 1315,
-   "name": "Lei of Lilies",
-   "q": 4,
-   "ilvl": 51,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "?"
-  },
-  {
-   "id": 12103,
-   "name": "Star of Mystaria",
-   "q": 3,
-   "ilvl": 63,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Stratholme"
-  },
-  {
-   "id": 13141,
-   "name": "Tooth of Gnarr",
-   "q": 3,
-   "ilvl": 63,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Blackrock Spire"
-  },
-  {
-   "id": 15411,
-   "name": "Mark of Fordring",
-   "q": 3,
-   "ilvl": 63,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "quest: In Dreams"
-  },
-  {
-   "id": 16309,
-   "name": "Drakefire Amulet",
-   "q": 3,
-   "ilvl": 63,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "quest: Drakefire Amulet | quest: Blood of the Black Dragon Champion"
-  },
-  {
-   "id": 16335,
-   "name": "Senior Sergeant's Insignia",
-   "q": 3,
-   "ilvl": 63,
-   "twoHand": false,
-   "tier": "max",
-   "src": "vendor: Sergeant Ba'sha | pvp"
-  },
-  {
-   "id": 18443,
-   "name": "Master Sergeant's Insignia",
-   "q": 3,
-   "ilvl": 63,
-   "twoHand": false,
-   "tier": "max",
-   "src": "vendor: Master Sergeant Biggins | vendor: Officer Areyn"
-  },
-  {
-   "id": 19534,
-   "name": "Scout's Medallion",
-   "q": 3,
-   "ilvl": 63,
-   "twoHand": false,
-   "tier": "max",
-   "src": "vendor: Kelm Hargunth | pvp"
   }
  ],
  "shoulder": [
@@ -316,13 +316,40 @@
    "src": "pvp"
   },
   {
-   "id": 273942,
-   "name": "Demonheart Spaulders",
+   "id": 278263,
+   "name": "Spritewing Mantle",
    "q": 4,
-   "ilvl": 60,
+   "ilvl": 65,
    "twoHand": false,
-   "tier": "max",
-   "src": "crafted: 11"
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278312,
+   "name": "Frozen Shoulderpads",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278441,
+   "name": "Dreamless Sky Epaulets",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 279487,
+   "name": "Shoulders of the First Priestess",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
   },
   {
    "id": 226912,
@@ -377,48 +404,21 @@
    "twoHand": false,
    "tier": "cheap",
    "src": "drop: Scholomance"
-  },
-  {
-   "id": 18757,
-   "name": "Diabolic Mantle",
-   "q": 3,
-   "ilvl": 62,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Dire Maul"
-  },
-  {
-   "id": 13185,
-   "name": "Sunderseer Mantle",
-   "q": 3,
-   "ilvl": 61,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Blackrock Spire"
-  },
-  {
-   "id": 14139,
-   "name": "Mooncloth Shoulders",
-   "q": 3,
-   "ilvl": 61,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "crafted: 11"
-  },
-  {
-   "id": 14633,
-   "name": "Necropile Mantle",
-   "q": 3,
-   "ilvl": 61,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Scholomance | drop: Scholomance"
   }
  ],
  "back": [
   {
    "id": 3475,
    "name": "Cloak of Flames",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 18204,
+   "name": "Eskhandar's Pelt",
    "q": 4,
    "ilvl": 65,
    "twoHand": false,
@@ -444,103 +444,94 @@
    "src": "rep: 509 lvl 8 | vendor: Samuel Hawke"
   },
   {
-   "id": 279269,
-   "name": "Fel Cape",
+   "id": 278215,
+   "name": "Drape of the Black Thorn",
    "q": 4,
    "ilvl": 65,
    "twoHand": false,
-   "tier": "max",
-   "src": "crafted: 11"
+   "tier": "cheap",
+   "src": "?"
   },
   {
-   "id": 18509,
-   "name": "Chromatic Cloak",
+   "id": 278259,
+   "name": "Phantom Commander Cloak",
    "q": 4,
-   "ilvl": 62,
+   "ilvl": 65,
    "twoHand": false,
-   "tier": "max",
-   "src": "crafted: 8"
+   "tier": "cheap",
+   "src": "?"
   },
   {
-   "id": 18510,
-   "name": "Hide of the Wild",
+   "id": 278270,
+   "name": "Decayer's Drape",
    "q": 4,
-   "ilvl": 62,
+   "ilvl": 65,
    "twoHand": false,
-   "tier": "max",
-   "src": "crafted: 8"
+   "tier": "cheap",
+   "src": "?"
   },
   {
-   "id": 18511,
-   "name": "Shifting Cloak",
+   "id": 278317,
+   "name": "Shroud of Vitality",
    "q": 4,
-   "ilvl": 62,
-   "twoHand": false,
-   "tier": "max",
-   "src": "crafted: 8"
-  },
-  {
-   "id": 272411,
-   "name": "Arcanoweave Cloak",
-   "q": 3,
    "ilvl": 65,
    "twoHand": false,
    "tier": "cheap",
-   "src": "vendor: Pix Xizzix"
+   "src": "?"
   },
   {
-   "id": 272413,
-   "name": "Drape of Recovery",
-   "q": 3,
+   "id": 278412,
+   "name": "Cloak of the Unerring",
+   "q": 4,
    "ilvl": 65,
    "twoHand": false,
    "tier": "cheap",
-   "src": "vendor: Pix Xizzix"
+   "src": "?"
   },
   {
-   "id": 272414,
-   "name": "Howler's Furs",
-   "q": 3,
+   "id": 278446,
+   "name": "Cloak of the Verdant Conclave",
+   "q": 4,
    "ilvl": 65,
    "twoHand": false,
    "tier": "cheap",
-   "src": "vendor: Pix Xizzix"
+   "src": "?"
   },
   {
-   "id": 272415,
-   "name": "Stalwart Cloak",
-   "q": 3,
+   "id": 278514,
+   "name": "Shroud of Bygone Thrones",
+   "q": 4,
    "ilvl": 65,
    "twoHand": false,
    "tier": "cheap",
-   "src": "vendor: Pix Xizzix"
+   "src": "?"
   },
   {
-   "id": 12967,
-   "name": "Bloodmoon Cloak",
-   "q": 3,
-   "ilvl": 63,
+   "id": 278539,
+   "name": "Astral Veil",
+   "q": 4,
+   "ilvl": 65,
    "twoHand": false,
    "tier": "cheap",
-   "src": "drop: Blackrock Spire"
+   "src": "?"
   },
   {
-   "id": 12968,
-   "name": "Frostweaver Cape",
-   "q": 3,
-   "ilvl": 63,
+   "id": 278550,
+   "name": "Regent's Veil",
+   "q": 4,
+   "ilvl": 65,
    "twoHand": false,
    "tier": "cheap",
-   "src": "drop: Blackrock Spire"
+   "src": "?"
   },
   {
-   "id": 13340,
-   "name": "Cape of the Black Baron",
-   "q": 3,
-   "ilvl": 63,
+   "id": 278962,
+   "name": "Omenfur Pelt",
+   "q": 4,
+   "ilvl": 65,
    "twoHand": false,
    "tier": "cheap",
-   "src": "drop: Stratholme"
+   "src": "?"
   }
  ],
  "chest": [
@@ -561,6 +552,51 @@
    "twoHand": false,
    "tier": "max",
    "src": "pvp"
+  },
+  {
+   "id": 278236,
+   "name": "Robe of Withered Boughs",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278299,
+   "name": "Robe of Veiled Stars",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278420,
+   "name": "Robe of Unseen Whispers",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278541,
+   "name": "Vest of Unshackled Beasts",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278662,
+   "name": "Garb of Endless Gleam",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
   },
   {
    "id": 279266,
@@ -624,51 +660,6 @@
    "twoHand": false,
    "tier": "cheap",
    "src": "drop: Stratholme"
-  },
-  {
-   "id": 16688,
-   "name": "Magister's Robes",
-   "q": 3,
-   "ilvl": 63,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Blackrock Spire"
-  },
-  {
-   "id": 16690,
-   "name": "Devout Robe",
-   "q": 3,
-   "ilvl": 63,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Blackrock Spire"
-  },
-  {
-   "id": 16700,
-   "name": "Dreadmist Robe",
-   "q": 3,
-   "ilvl": 63,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Blackrock Spire"
-  },
-  {
-   "id": 17568,
-   "name": "Knight-Captain's Dreadweave Robe",
-   "q": 3,
-   "ilvl": 63,
-   "twoHand": false,
-   "tier": "max",
-   "src": "pvp"
-  },
-  {
-   "id": 17572,
-   "name": "Legionnaire's Dreadweave Robe",
-   "q": 3,
-   "ilvl": 63,
-   "twoHand": false,
-   "tier": "max",
-   "src": "pvp"
   }
  ],
  "wrist": [
@@ -718,6 +709,51 @@
    "src": "pvp"
   },
   {
+   "id": 278210,
+   "name": "Moonwake Bands",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278434,
+   "name": "Specterskin Bracers",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278928,
+   "name": "Manaflow Bracers",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 279511,
+   "name": "Rootsilk Cuffs",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 280208,
+   "name": "Bracers of the Unmade King",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
    "id": 19596,
    "name": "Dryad's Wrist Bindings",
    "q": 4,
@@ -752,51 +788,6 @@
    "twoHand": false,
    "tier": "max",
    "src": "vendor: Master Sergeant Biggins | vendor: Officer Areyn"
-  },
-  {
-   "id": 278570,
-   "name": "Mardenholde Armbands",
-   "q": 3,
-   "ilvl": 63,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "?"
-  },
-  {
-   "id": 13107,
-   "name": "Magiskull Cuffs",
-   "q": 3,
-   "ilvl": 62,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "?"
-  },
-  {
-   "id": 14629,
-   "name": "Necropile Cuffs",
-   "q": 3,
-   "ilvl": 61,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Scholomance | drop: Scholomance"
-  },
-  {
-   "id": 22313,
-   "name": "Ironweave Bracers",
-   "q": 3,
-   "ilvl": 61,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Blackrock Spire"
-  },
-  {
-   "id": 13958,
-   "name": "Wyrmthalak's Shackles",
-   "q": 3,
-   "ilvl": 60,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "quest: Warlord's Command | quest: Maxwell's Mission"
   }
  ],
  "hands": [
@@ -837,6 +828,33 @@
    "src": "pvp"
   },
   {
+   "id": 278407,
+   "name": "Gloves of Flourishing Grace",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278413,
+   "name": "Mirewoven Mitts",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278508,
+   "name": "Last Seer's Handwraps",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
    "id": 14146,
    "name": "Gloves of Spell Mastery",
    "q": 4,
@@ -844,15 +862,6 @@
    "twoHand": false,
    "tier": "max",
    "src": "crafted: 11 | drop: Darkshore"
-  },
-  {
-   "id": 273941,
-   "name": "Demonheart Gloves",
-   "q": 4,
-   "ilvl": 60,
-   "twoHand": false,
-   "tier": "max",
-   "src": "crafted: 11"
   },
   {
    "id": 226911,
@@ -900,6 +909,15 @@
    "src": "pvp"
   },
   {
+   "id": 20716,
+   "name": "Sandworm Skin Gloves",
+   "q": 3,
+   "ilvl": 63,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "quest: Armaments of War"
+  },
+  {
    "id": 13525,
    "name": "Darkbind Fingers",
    "q": 3,
@@ -925,42 +943,6 @@
    "twoHand": false,
    "tier": "cheap",
    "src": "crafted: 11"
-  },
-  {
-   "id": 18409,
-   "name": "Mooncloth Gloves",
-   "q": 3,
-   "ilvl": 62,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "crafted: 11"
-  },
-  {
-   "id": 18693,
-   "name": "Shivery Handwraps",
-   "q": 3,
-   "ilvl": 62,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Scholomance"
-  },
-  {
-   "id": 22304,
-   "name": "Ironweave Gloves",
-   "q": 3,
-   "ilvl": 61,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Dire Maul"
-  },
-  {
-   "id": 13253,
-   "name": "Hands of Power",
-   "q": 3,
-   "ilvl": 60,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Blackrock Spire"
   }
  ],
  "waist": [
@@ -1001,6 +983,42 @@
    "src": "pvp"
   },
   {
+   "id": 278272,
+   "name": "Belt of Restorative Gales",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278428,
+   "name": "Cincture of Possession",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278548,
+   "name": "Sash of the Broodmother",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278659,
+   "name": "Webwoven Sash",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
    "id": 279267,
    "name": "Mana-infused Cord",
    "q": 4,
@@ -1010,6 +1028,15 @@
    "src": "crafted: 11"
   },
   {
+   "id": 279491,
+   "name": "Stagspeaker Sash",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
    "id": 18405,
    "name": "Belt of the Archmage",
    "q": 4,
@@ -1017,6 +1044,15 @@
    "twoHand": false,
    "tier": "max",
    "src": "crafted: 11"
+  },
+  {
+   "id": 272393,
+   "name": "Magician's Cord",
+   "q": 4,
+   "ilvl": 60,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "vendor: Pix Xizzix"
   },
   {
    "id": 226905,
@@ -1037,15 +1073,6 @@
    "src": "rep: 509 lvl 6 | vendor: Samuel Hawke"
   },
   {
-   "id": 20163,
-   "name": "Defiler's Cloth Girdle",
-   "q": 3,
-   "ilvl": 63,
-   "twoHand": false,
-   "tier": "max",
-   "src": "rep: 510 lvl 6 | vendor: Rutherford Twing"
-  },
-  {
    "id": 20539,
    "name": "Runed Stygian Belt",
    "q": 3,
@@ -1053,60 +1080,6 @@
    "twoHand": false,
    "tier": "cheap",
    "src": "crafted: 11"
-  },
-  {
-   "id": 280011,
-   "name": "Deeproar Cord",
-   "q": 3,
-   "ilvl": 63,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "?"
-  },
-  {
-   "id": 12589,
-   "name": "Dustfeather Sash",
-   "q": 3,
-   "ilvl": 61,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Blackrock Spire"
-  },
-  {
-   "id": 13956,
-   "name": "Clutch of Andros",
-   "q": 3,
-   "ilvl": 61,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Scholomance"
-  },
-  {
-   "id": 18740,
-   "name": "Thuzadin Sash",
-   "q": 3,
-   "ilvl": 61,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Stratholme"
-  },
-  {
-   "id": 22306,
-   "name": "Ironweave Belt",
-   "q": 3,
-   "ilvl": 61,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Blackrock Spire"
-  },
-  {
-   "id": 13403,
-   "name": "Grimgore Noose",
-   "q": 3,
-   "ilvl": 60,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Stratholme"
   }
  ],
  "legs": [
@@ -1147,13 +1120,49 @@
    "src": "pvp"
   },
   {
-   "id": 273940,
-   "name": "Demonheart Leggings",
+   "id": 278203,
+   "name": "Moonwoven Leggings",
    "q": 4,
-   "ilvl": 60,
+   "ilvl": 65,
    "twoHand": false,
-   "tier": "max",
-   "src": "crafted: 11"
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278389,
+   "name": "Wildweave Pants",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278448,
+   "name": "Lucid Slumber Leggings",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278520,
+   "name": "Moonscribe Trousers",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278934,
+   "name": "Dreadspun Legwraps",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
   },
   {
    "id": 226910,
@@ -1199,51 +1208,6 @@
    "twoHand": false,
    "tier": "cheap",
    "src": "crafted: 11"
-  },
-  {
-   "id": 20706,
-   "name": "Cenarion Reservist's Pants",
-   "q": 3,
-   "ilvl": 63,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "?"
-  },
-  {
-   "id": 22342,
-   "name": "Leggings of Torment",
-   "q": 3,
-   "ilvl": 63,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Blackrock Spire"
-  },
-  {
-   "id": 280025,
-   "name": "Leggings of Curation",
-   "q": 3,
-   "ilvl": 63,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "?"
-  },
-  {
-   "id": 22303,
-   "name": "Ironweave Pants",
-   "q": 3,
-   "ilvl": 62,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Scholomance"
-  },
-  {
-   "id": 13206,
-   "name": "Wolfshear Leggings",
-   "q": 3,
-   "ilvl": 61,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Blackrock Spire"
   }
  ],
  "feet": [
@@ -1266,6 +1230,42 @@
    "src": "pvp"
   },
   {
+   "id": 278254,
+   "name": "Footwraps of the Fallen Watch",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278306,
+   "name": "Moonstep Slippers",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278455,
+   "name": "Footwraps of Serenity",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278463,
+   "name": "Shriekstep Slippers",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
    "id": 279268,
    "name": "Rime-encrusted Boots",
    "q": 4,
@@ -1282,15 +1282,6 @@
    "twoHand": false,
    "tier": "cheap",
    "src": "vendor: Mokvar | vendor: Deliana"
-  },
-  {
-   "id": 273943,
-   "name": "Demonheart Boots",
-   "q": 4,
-   "ilvl": 60,
-   "twoHand": false,
-   "tier": "max",
-   "src": "crafted: 11"
   },
   {
    "id": 13369,
@@ -1354,42 +1345,6 @@
    "twoHand": false,
    "tier": "cheap",
    "src": "crafted: 11"
-  },
-  {
-   "id": 22247,
-   "name": "Faith Healer's Boots",
-   "q": 3,
-   "ilvl": 63,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Blackrock Spire"
-  },
-  {
-   "id": 18507,
-   "name": "Boots of the Full Moon",
-   "q": 3,
-   "ilvl": 62,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Dire Maul"
-  },
-  {
-   "id": 18735,
-   "name": "Maleki's Footwraps",
-   "q": 3,
-   "ilvl": 62,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Stratholme"
-  },
-  {
-   "id": 13391,
-   "name": "The Postmaster's Treads",
-   "q": 3,
-   "ilvl": 61,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Stratholme"
   }
  ],
  "finger1": [
@@ -1410,15 +1365,6 @@
    "twoHand": false,
    "tier": "cheap",
    "src": "quest: For All To See | quest: Celebrating Good Times"
-  },
-  {
-   "id": 20682,
-   "name": "Elemental Focus Band",
-   "q": 4,
-   "ilvl": 65,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Silithus"
   },
   {
    "id": 275981,
@@ -1457,82 +1403,73 @@
    "src": "rep: 2819 lvl 8"
   },
   {
-   "id": 13143,
-   "name": "Mark of the Dragon Lord",
+   "id": 278269,
+   "name": "Basaltus' Seal",
    "q": 4,
-   "ilvl": 61,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Blackrock Spire"
-  },
-  {
-   "id": 19325,
-   "name": "Don Julio's Band",
-   "q": 4,
-   "ilvl": 60,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "vendor: Gaelden Hammersmith | vendor: Thanthaldis Snowgleam"
-  },
-  {
-   "id": 21563,
-   "name": "Don Rodrigo's Band",
-   "q": 4,
-   "ilvl": 60,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "vendor: Gaelden Hammersmith | vendor: Thanthaldis Snowgleam"
-  },
-  {
-   "id": 275976,
-   "name": "Watcher's Signet of Ferocity",
-   "q": 4,
-   "ilvl": 60,
-   "twoHand": false,
-   "tier": "max",
-   "src": "rep: 2819 lvl 7"
-  },
-  {
-   "id": 275977,
-   "name": "Watcher's Signet of Brilliance",
-   "q": 4,
-   "ilvl": 60,
-   "twoHand": false,
-   "tier": "max",
-   "src": "rep: 2819 lvl 7"
-  },
-  {
-   "id": 275979,
-   "name": "Watcher's Signet of Resolve",
-   "q": 4,
-   "ilvl": 60,
-   "twoHand": false,
-   "tier": "max",
-   "src": "rep: 2819 lvl 7"
-  },
-  {
-   "id": 275980,
-   "name": "Watcher's Signet of Vigilance",
-   "q": 4,
-   "ilvl": 60,
-   "twoHand": false,
-   "tier": "max",
-   "src": "rep: 2819 lvl 7"
-  },
-  {
-   "id": 2246,
-   "name": "Myrmidon's Signet",
-   "q": 4,
-   "ilvl": 58,
+   "ilvl": 65,
    "twoHand": false,
    "tier": "cheap",
    "src": "?"
   },
   {
-   "id": 942,
-   "name": "Freezing Band",
+   "id": 278311,
+   "name": "Ring of Last Light",
    "q": 4,
-   "ilvl": 52,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278395,
+   "name": "Band of the Bound Wyrm",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278426,
+   "name": "Gloomrunner's Ring",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278433,
+   "name": "Loop of Lingering Echoes",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278519,
+   "name": "Votive Ring",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278547,
+   "name": "Nighthunt Signet",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278921,
+   "name": "Ring of Violet Diamonds",
+   "q": 4,
+   "ilvl": 65,
    "twoHand": false,
    "tier": "cheap",
    "src": "?"
@@ -1558,15 +1495,6 @@
    "src": "quest: For All To See | quest: Celebrating Good Times"
   },
   {
-   "id": 20682,
-   "name": "Elemental Focus Band",
-   "q": 4,
-   "ilvl": 65,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Silithus"
-  },
-  {
    "id": 275981,
    "name": "Warden's Signet of Ferocity",
    "q": 4,
@@ -1603,82 +1531,73 @@
    "src": "rep: 2819 lvl 8"
   },
   {
-   "id": 13143,
-   "name": "Mark of the Dragon Lord",
+   "id": 278269,
+   "name": "Basaltus' Seal",
    "q": 4,
-   "ilvl": 61,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Blackrock Spire"
-  },
-  {
-   "id": 19325,
-   "name": "Don Julio's Band",
-   "q": 4,
-   "ilvl": 60,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "vendor: Gaelden Hammersmith | vendor: Thanthaldis Snowgleam"
-  },
-  {
-   "id": 21563,
-   "name": "Don Rodrigo's Band",
-   "q": 4,
-   "ilvl": 60,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "vendor: Gaelden Hammersmith | vendor: Thanthaldis Snowgleam"
-  },
-  {
-   "id": 275976,
-   "name": "Watcher's Signet of Ferocity",
-   "q": 4,
-   "ilvl": 60,
-   "twoHand": false,
-   "tier": "max",
-   "src": "rep: 2819 lvl 7"
-  },
-  {
-   "id": 275977,
-   "name": "Watcher's Signet of Brilliance",
-   "q": 4,
-   "ilvl": 60,
-   "twoHand": false,
-   "tier": "max",
-   "src": "rep: 2819 lvl 7"
-  },
-  {
-   "id": 275979,
-   "name": "Watcher's Signet of Resolve",
-   "q": 4,
-   "ilvl": 60,
-   "twoHand": false,
-   "tier": "max",
-   "src": "rep: 2819 lvl 7"
-  },
-  {
-   "id": 275980,
-   "name": "Watcher's Signet of Vigilance",
-   "q": 4,
-   "ilvl": 60,
-   "twoHand": false,
-   "tier": "max",
-   "src": "rep: 2819 lvl 7"
-  },
-  {
-   "id": 2246,
-   "name": "Myrmidon's Signet",
-   "q": 4,
-   "ilvl": 58,
+   "ilvl": 65,
    "twoHand": false,
    "tier": "cheap",
    "src": "?"
   },
   {
-   "id": 942,
-   "name": "Freezing Band",
+   "id": 278311,
+   "name": "Ring of Last Light",
    "q": 4,
-   "ilvl": 52,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278395,
+   "name": "Band of the Bound Wyrm",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278426,
+   "name": "Gloomrunner's Ring",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278433,
+   "name": "Loop of Lingering Echoes",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278519,
+   "name": "Votive Ring",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278547,
+   "name": "Nighthunt Signet",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278921,
+   "name": "Ring of Violet Diamonds",
+   "q": 4,
+   "ilvl": 65,
    "twoHand": false,
    "tier": "cheap",
    "src": "?"
@@ -1731,6 +1650,69 @@
    "src": "quest: Darkmoon Portals Deck"
   },
   {
+   "id": 278208,
+   "name": "Seed of Eternity",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278304,
+   "name": "Prism of Duality",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278419,
+   "name": "Old Gloomlurker Eye",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278476,
+   "name": "Bark of the Scale",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278487,
+   "name": "Wild God's Favor",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278939,
+   "name": "The Hanging Thread",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 291869,
+   "name": "Wild God's Blessing",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
    "id": 14557,
    "name": "The Lion Horn of Stormwind",
    "q": 4,
@@ -1747,69 +1729,6 @@
    "twoHand": false,
    "tier": "max",
    "src": "rep: 576 lvl 8 | quest: The Root of All Evil"
-  },
-  {
-   "id": 268873,
-   "name": "Defender of the Barkskin",
-   "q": 4,
-   "ilvl": 62,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "?"
-  },
-  {
-   "id": 17904,
-   "name": "Stormpike Insignia Rank 6",
-   "q": 4,
-   "ilvl": 60,
-   "twoHand": false,
-   "tier": "max",
-   "src": "quest: The Eye of Command | pvp"
-  },
-  {
-   "id": 17909,
-   "name": "Frostwolf Insignia Rank 6",
-   "q": 4,
-   "ilvl": 60,
-   "twoHand": false,
-   "tier": "max",
-   "src": "quest: The Eye of Command | pvp"
-  },
-  {
-   "id": 191312,
-   "name": "Failsafe Phylactery",
-   "q": 4,
-   "ilvl": 60,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "?"
-  },
-  {
-   "id": 833,
-   "name": "Lifestone",
-   "q": 4,
-   "ilvl": 56,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "?"
-  },
-  {
-   "id": 19979,
-   "name": "Hook of the Master Angler",
-   "q": 3,
-   "ilvl": 65,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "quest: Master Angler"
-  },
-  {
-   "id": 272437,
-   "name": "Adaptive Combat Assistant",
-   "q": 3,
-   "ilvl": 65,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "vendor: Pix Xizzix"
   }
  ],
  "trinket2": [
@@ -1859,6 +1778,69 @@
    "src": "quest: Darkmoon Portals Deck"
   },
   {
+   "id": 278208,
+   "name": "Seed of Eternity",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278304,
+   "name": "Prism of Duality",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278419,
+   "name": "Old Gloomlurker Eye",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278476,
+   "name": "Bark of the Scale",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278487,
+   "name": "Wild God's Favor",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278939,
+   "name": "The Hanging Thread",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 291869,
+   "name": "Wild God's Blessing",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
    "id": 14557,
    "name": "The Lion Horn of Stormwind",
    "q": 4,
@@ -1875,69 +1857,6 @@
    "twoHand": false,
    "tier": "max",
    "src": "rep: 576 lvl 8 | quest: The Root of All Evil"
-  },
-  {
-   "id": 268873,
-   "name": "Defender of the Barkskin",
-   "q": 4,
-   "ilvl": 62,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "?"
-  },
-  {
-   "id": 17904,
-   "name": "Stormpike Insignia Rank 6",
-   "q": 4,
-   "ilvl": 60,
-   "twoHand": false,
-   "tier": "max",
-   "src": "quest: The Eye of Command | pvp"
-  },
-  {
-   "id": 17909,
-   "name": "Frostwolf Insignia Rank 6",
-   "q": 4,
-   "ilvl": 60,
-   "twoHand": false,
-   "tier": "max",
-   "src": "quest: The Eye of Command | pvp"
-  },
-  {
-   "id": 191312,
-   "name": "Failsafe Phylactery",
-   "q": 4,
-   "ilvl": 60,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "?"
-  },
-  {
-   "id": 833,
-   "name": "Lifestone",
-   "q": 4,
-   "ilvl": 56,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "?"
-  },
-  {
-   "id": 19979,
-   "name": "Hook of the Master Angler",
-   "q": 3,
-   "ilvl": 65,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "quest: Master Angler"
-  },
-  {
-   "id": 272437,
-   "name": "Adaptive Combat Assistant",
-   "q": 3,
-   "ilvl": 65,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "vendor: Pix Xizzix"
   }
  ],
  "main_hand": [
@@ -1947,6 +1866,24 @@
    "q": 4,
    "ilvl": 65,
    "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 228162,
+   "name": "Deceit",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 228166,
+   "name": "Key to the Kingdom",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": true,
    "tier": "cheap",
    "src": "?"
   },
@@ -2041,83 +1978,47 @@
    "src": "pvp"
   },
   {
-   "id": 279259,
-   "name": "Ironwood Blade",
+   "id": 278218,
+   "name": "Rumination",
    "q": 4,
    "ilvl": 65,
    "twoHand": false,
-   "tier": "max",
-   "src": "crafted: 2"
-  },
-  {
-   "id": 22383,
-   "name": "Sageblade",
-   "q": 4,
-   "ilvl": 64,
-   "twoHand": false,
-   "tier": "max",
-   "src": "crafted: 2"
-  },
-  {
-   "id": 12590,
-   "name": "Felstriker",
-   "q": 4,
-   "ilvl": 63,
-   "twoHand": false,
    "tier": "cheap",
-   "src": "drop: Blackrock Spire"
+   "src": "?"
   },
   {
-   "id": 14555,
-   "name": "Alcor's Sunrazor",
+   "id": 278221,
+   "name": "Eventide Blade",
    "q": 4,
-   "ilvl": 63,
+   "ilvl": 65,
    "twoHand": false,
    "tier": "cheap",
    "src": "?"
   },
   {
-   "id": 13937,
-   "name": "Headmaster's Charge",
+   "id": 278223,
+   "name": "Fang of the Forlorn",
    "q": 4,
-   "ilvl": 62,
-   "twoHand": true,
-   "tier": "cheap",
-   "src": "drop: Scholomance"
-  },
-  {
-   "id": 944,
-   "name": "Elemental Mage Staff",
-   "q": 4,
-   "ilvl": 61,
-   "twoHand": true,
+   "ilvl": 65,
+   "twoHand": false,
    "tier": "cheap",
    "src": "?"
   },
   {
-   "id": 19324,
-   "name": "The Lobotomizer",
+   "id": 278224,
+   "name": "Yjn'raathma, Sword of the Still Wind",
    "q": 4,
-   "ilvl": 60,
+   "ilvl": 65,
    "twoHand": false,
    "tier": "cheap",
-   "src": "vendor: Gaelden Hammersmith | vendor: Thanthaldis Snowgleam"
+   "src": "?"
   },
   {
-   "id": 10847,
-   "name": "Dragon's Call",
+   "id": 278229,
+   "name": "Soulrip Staff",
    "q": 4,
-   "ilvl": 57,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: The Temple of Atal'Hakkar"
-  },
-  {
-   "id": 2244,
-   "name": "Krol Blade",
-   "q": 4,
-   "ilvl": 56,
-   "twoHand": false,
+   "ilvl": 65,
+   "twoHand": true,
    "tier": "cheap",
    "src": "?"
   }
@@ -2158,6 +2059,15 @@
    "twoHand": false,
    "tier": "max",
    "src": "pvp"
+  },
+  {
+   "id": 278405,
+   "name": "Despair's End",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
   },
   {
    "id": 13353,
@@ -2239,18 +2149,36 @@
    "twoHand": false,
    "tier": "cheap",
    "src": "drop: Blackrock Spire"
-  },
-  {
-   "id": 22329,
-   "name": "Scepter of Interminable Focus",
-   "q": 3,
-   "ilvl": 63,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Stratholme"
   }
  ],
  "ranged": [
+  {
+   "id": 278226,
+   "name": "Wand of Forgotten Wails",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278305,
+   "name": "Wand of Pale Light",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
+  {
+   "id": 278667,
+   "name": "Sorrow's Reflection",
+   "q": 4,
+   "ilvl": 65,
+   "twoHand": false,
+   "tier": "cheap",
+   "src": "?"
+  },
   {
    "id": 279246,
    "name": "Torch of Light",
@@ -2285,7 +2213,7 @@
    "ilvl": 63,
    "twoHand": false,
    "tier": "cheap",
-   "src": "?"
+   "src": "drop: The Shaper's Terrace | drop: The Shaper's Terrace"
   },
   {
    "id": 13938,
@@ -2349,33 +2277,6 @@
    "twoHand": false,
    "tier": "cheap",
    "src": "drop: Stratholme"
-  },
-  {
-   "id": 249385,
-   "name": "Brilliant Wand",
-   "q": 3,
-   "ilvl": 60,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "crafted: 3"
-  },
-  {
-   "id": 18338,
-   "name": "Wand of Arcane Potency",
-   "q": 3,
-   "ilvl": 59,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Dire Maul"
-  },
-  {
-   "id": 287036,
-   "name": "Satyr's Touch",
-   "q": 3,
-   "ilvl": 59,
-   "twoHand": false,
-   "tier": "cheap",
-   "src": "drop: Azshara | drop: Azshara"
   }
  ]
 }

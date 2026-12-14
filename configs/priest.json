@@ -1,30 +1,44 @@
 {
   "class": "priest",
-  "className": {"ru": "Прист", "en": "Priest"},
-
+  "className": {
+    "ru": "Прист",
+    "en": "Priest"
+  },
   "_comment": "Прист: тень — из defaults.siml репозитория (таланты/сет/ротация внутри) + пресетные буфы/расходники. Смайт — из сохранённой копии smite_testing.build.json (upstream убрал пресет). Хил-прист выключен: ротации в репозитории нет.",
-
   "playerTemplate": {
     "classEnum": "ClassPriest",
     "race": "RaceUndead",
-    "professions": ["Enchanting", "Tailoring"],
+    "professions": [
+      "Enchanting",
+      "Tailoring"
+    ],
     "reactionTimeMs": 100,
     "channelClipDelayMs": 100,
     "distanceFromTarget": 20
   },
-
   "encounter": {
-    "duration": 180, "durationVariation": 5,
-    "executeProportion20": 0.2, "executeProportion35": 0.35,
+    "duration": 180,
+    "durationVariation": 5,
+    "executeProportion20": 0.2,
+    "executeProportion35": 0.35,
     "target": {
-      "id": 31146, "name": "Raid Target", "level": 63,
+      "id": 31146,
+      "name": "Raid Target",
+      "level": 63,
       "mobType": "MobTypeMechanical",
-      "stats": { "attackPower": 320, "blockValue": 54, "armor": 3731, "health": 1428900 },
-      "minBaseDamage": 2601, "damageSpread": 0.5, "swingSpeed": 2,
-      "parryHaste": true, "canCrush": true
+      "stats": {
+        "attackPower": 320,
+        "blockValue": 54,
+        "armor": 3731,
+        "health": 1428900
+      },
+      "minBaseDamage": 2601,
+      "damageSpread": 0.5,
+      "swingSpeed": 2,
+      "parryHaste": true,
+      "canCrush": true
     }
   },
-
   "builds": [
     {
       "id": "priest-shadow",
@@ -32,21 +46,65 @@
       "repoFolder": "ui/specs/priest/dps",
       "presetBuild": "defaults.siml",
       "baseGear": "defaults.siml",
-      "title": { "ru": "Шэдоу", "en": "Shadow" },
-      "buildName": { "ru": "Shadow (стандартный билд)", "en": "Shadow (the standard build)" },
-      "rotation": { "ru": "Стандартная ротация симулятора", "en": "the sim's default rotation" },
+      "title": {
+        "ru": "Шэдоу",
+        "en": "Shadow"
+      },
+      "buildName": {
+        "ru": "Shadow (стандартный билд)",
+        "en": "Shadow (the standard build)"
+      },
+      "rotation": {
+        "ru": "Стандартная ротация симулятора",
+        "en": "the sim's default rotation"
+      },
       "metric": "dps",
       "pool": "priest-dps",
-      "specOptions": { "dpsPriest": { "options": { "classOptions": { "armor": "InnerFire", "preShadowform": true } } } },
-      "consumables": {
-        "flask": "Flask of Supreme Power", "food": "Nightfin Soup", "conjured": "Demonic Rune",
-        "mhImbue": "Wizard Oil", "offensivePot": "Major Spellblasting Potion", "resourcePot": "Major Mana Potion",
-        "elixirs": ["Elixir of Shadow Power", "Greater Arcane Elixir", "Elixir of Cunning", "Elixir of the Owl", "Elixir of Sages", "Greater Mageblood Elixir"]
+      "specOptions": {
+        "dpsPriest": {
+          "options": {
+            "classOptions": {
+              "armor": "InnerFire",
+              "preShadowform": true
+            }
+          }
+        }
       },
-      "raidBuffs": { "arcaneIntellect": true, "markOfTheWild": true, "powerWordFortitude": true, "prayerOfSpirit": true, "moonkinAura": true },
-      "partyBuffs": { "manaSpringTotem": "TristateEffectRegular" },
-      "individualBuffs": { "greaterBlessingOfKings": true, "greaterBlessingOfWisdom": 1 },
-      "debuffs": { "judgementOfTheCrusader": "TristateEffectRegular", "judgementOfWisdom": true, "curseOfElements": true },
+      "consumables": {
+        "flask": "Flask of Supreme Power",
+        "food": "Nightfin Soup",
+        "conjured": "Demonic Rune",
+        "mhImbue": "Wizard Oil",
+        "offensivePot": "Major Spellblasting Potion",
+        "resourcePot": "Major Mana Potion",
+        "elixirs": [
+          "Elixir of Shadow Power",
+          "Greater Arcane Elixir",
+          "Elixir of Cunning",
+          "Elixir of the Owl",
+          "Elixir of Sages",
+          "Greater Mageblood Elixir"
+        ]
+      },
+      "raidBuffs": {
+        "arcaneIntellect": true,
+        "markOfTheWild": true,
+        "powerWordFortitude": true,
+        "prayerOfSpirit": true,
+        "moonkinAura": true
+      },
+      "partyBuffs": {
+        "manaSpringTotem": "TristateEffectRegular"
+      },
+      "individualBuffs": {
+        "greaterBlessingOfKings": true,
+        "greaterBlessingOfWisdom": 1
+      },
+      "debuffs": {
+        "judgementOfTheCrusader": "TristateEffectRegular",
+        "judgementOfWisdom": true,
+        "curseOfElements": true
+      },
       "playerOverrides": {}
     },
     {
@@ -55,9 +113,18 @@
       "repoFolder": "ui/specs/priest/dps",
       "buildJson": "builds/smite_testing.build.json",
       "buildJsonFile": "configs/templates/smite_testing.build.json",
-      "title": { "ru": "Смайт", "en": "Smite" },
-      "buildName": { "ru": "Smite (сохранённый билд)", "en": "Smite (frozen upstream build)" },
-      "rotation": { "ru": "Ротация из сохранённого билда симулятора", "en": "the saved sim build's Smite rotation" },
+      "title": {
+        "ru": "Смайт",
+        "en": "Smite"
+      },
+      "buildName": {
+        "ru": "Smite (сохранённый билд)",
+        "en": "Smite (frozen upstream build)"
+      },
+      "rotation": {
+        "ru": "Ротация из сохранённого билда симулятора",
+        "en": "the saved sim build's Smite rotation"
+      },
       "metric": "dps",
       "pool": "priest-dps",
       "playerOverrides": {}
@@ -69,38 +136,173 @@
       "disabled": true,
       "disabledReason": "Хил-приста симулятор пока считать не умеет — сет взят с гайда Wowhead. Когда научится, его заменит симмированный сет автоматически.",
       "disabledReasonEn": "The simulator cannot sim a Holy Priest yet — this set comes from a Wowhead guide. When it can, a simmed set replaces it automatically.",
-      "title": { "ru": "Хил (Диск/Холи)", "en": "Healer (Disc/Holy)" },
-      "buildName": { "ru": "Хил", "en": "Healer" },
-      "rotation": { "ru": "", "en": "" },
+      "title": {
+        "ru": "Хил (Диск/Холи)",
+        "en": "Healer (Disc/Holy)"
+      },
+      "buildName": {
+        "ru": "Хил",
+        "en": "Healer"
+      },
+      "rotation": {
+        "ru": "",
+        "en": ""
+      },
       "metric": "hps",
       "pool": "priest-dps",
       "playerOverrides": {}
     }
   ],
-
   "pools": {
     "priest-dps": {
       "classId": 5,
-      "qualityMin": 2, "ilvlMin": 50, "maxPerSlot": 14,
+      "qualityMin": 2,
+      "ilvlMin": 50,
+      "maxPerSlot": 14,
       "excludeZoneNamePattern": "Molten Core|Onyxia|Blackwing|Zul'Gurub|Ahn'Qiraj|Naxxramas",
-      "excludeIds": [], "includeIds": [],
+      "excludeIds": [],
+      "includeIds": [],
       "slots": {
-        "head":     { "armorType": 1 },
-        "neck":     { },
-        "shoulder": { "armorType": 1 },
-        "back":     { },
-        "chest":    { "armorType": 1 },
-        "wrist":    { "armorType": 1 },
-        "hands":    { "armorType": 1 },
-        "waist":    { "armorType": 1 },
-        "legs":     { "armorType": 1 },
-        "feet":     { "armorType": 1 },
-        "finger1":  { },
-        "trinket1": { },
-        "main_hand": { "anyOf": [ { "weaponTypes": [8], "handTypes": [4] }, { "weaponTypes": [4, 2], "handTypes": [1, 2] } ] },
-        "off_hand":  { "weaponTypes": [5], "handTypes": [3] },
-        "ranged":    { "rangedTypes": [5] }
+        "head": {
+          "armorType": 1
+        },
+        "neck": {},
+        "shoulder": {
+          "armorType": 1
+        },
+        "back": {},
+        "chest": {
+          "armorType": 1
+        },
+        "wrist": {
+          "armorType": 1
+        },
+        "hands": {
+          "armorType": 1
+        },
+        "waist": {
+          "armorType": 1
+        },
+        "legs": {
+          "armorType": 1
+        },
+        "feet": {
+          "armorType": 1
+        },
+        "finger1": {},
+        "trinket1": {},
+        "main_hand": {
+          "anyOf": [
+            {
+              "weaponTypes": [
+                8
+              ],
+              "handTypes": [
+                4
+              ]
+            },
+            {
+              "weaponTypes": [
+                4,
+                2
+              ],
+              "handTypes": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "off_hand": {
+          "weaponTypes": [
+            5
+          ],
+          "handTypes": [
+            3
+          ]
+        },
+        "ranged": {
+          "rangedTypes": [
+            5
+          ]
+        }
       }
+    },
+    "priest-dps-raid": {
+      "classId": 5,
+      "qualityMin": 2,
+      "ilvlMin": 50,
+      "maxPerSlot": 14,
+      "excludeZoneNamePattern": "Blackwing Lair|Zul'Gurub|Ahn'Qiraj|Naxxramas",
+      "excludeIds": [],
+      "includeIds": [],
+      "slots": {
+        "head": {
+          "armorType": 1
+        },
+        "neck": {},
+        "shoulder": {
+          "armorType": 1
+        },
+        "back": {},
+        "chest": {
+          "armorType": 1
+        },
+        "wrist": {
+          "armorType": 1
+        },
+        "hands": {
+          "armorType": 1
+        },
+        "waist": {
+          "armorType": 1
+        },
+        "legs": {
+          "armorType": 1
+        },
+        "feet": {
+          "armorType": 1
+        },
+        "finger1": {},
+        "trinket1": {},
+        "main_hand": {
+          "anyOf": [
+            {
+              "weaponTypes": [
+                8
+              ],
+              "handTypes": [
+                4
+              ]
+            },
+            {
+              "weaponTypes": [
+                4,
+                2
+              ],
+              "handTypes": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "off_hand": {
+          "weaponTypes": [
+            5
+          ],
+          "handTypes": [
+            3
+          ]
+        },
+        "ranged": {
+          "rangedTypes": [
+            5
+          ]
+        }
+      },
+      "includeRaid": true,
+      "phaseMax": 2
     }
   }
 }

@@ -1,0 +1,1063 @@
+{
+ "_source": {
+  "en": "Phase 1 raid line: drops and quest rewards from Hyjal Summit, The Barrow Deeps, Onyxia's Lair, plus the tier sets 2098-2115 (Glory, Conviction, Spiritcaller, Grovekeeper and the rest) in the game files",
+  "ru": "Граница фазы 1: дроп и награды квестов из Hyjal Summit, The Barrow Deeps и Onyxia's Lair, плюс сеты 2098-2115 (Glory, Conviction, Spiritcaller, Grovekeeper и остальные) из файлов игры"
+ },
+ "zones": {
+  "616": "Mount Hyjal",
+  "16597": "Hyjal Summit",
+  "16871": "The Barrow Deeps",
+  "2159": "Onyxia's Lair"
+ },
+ "sets": [
+  2098,
+  2099,
+  2100,
+  2101,
+  2102,
+  2103,
+  2104,
+  2105,
+  2106,
+  2107,
+  2108,
+  2109,
+  2110,
+  2111,
+  2112,
+  2113,
+  2114,
+  2115,
+  2133
+ ],
+ "items": {
+  "17064": {
+   "kind": "zone",
+   "zone": "Onyxia's Lair"
+  },
+  "17067": {
+   "kind": "zone",
+   "zone": "Onyxia's Lair"
+  },
+  "17068": {
+   "kind": "zone",
+   "zone": "Onyxia's Lair"
+  },
+  "17075": {
+   "kind": "zone",
+   "zone": "Onyxia's Lair"
+  },
+  "17078": {
+   "kind": "zone",
+   "zone": "Onyxia's Lair"
+  },
+  "18205": {
+   "kind": "zone",
+   "zone": "Onyxia's Lair"
+  },
+  "18348": {
+   "kind": "zone",
+   "zone": "Onyxia's Lair"
+  },
+  "18813": {
+   "kind": "zone",
+   "zone": "Onyxia's Lair"
+  },
+  "271207": {
+   "kind": "set",
+   "set": "Rotmender's Raiment"
+  },
+  "271214": {
+   "kind": "set",
+   "set": "Rotmender's Raiment"
+  },
+  "273800": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "273884": {
+   "kind": "set",
+   "set": "Grovekeeper Eclipse"
+  },
+  "273885": {
+   "kind": "set",
+   "set": "Grovekeeper Eclipse"
+  },
+  "273886": {
+   "kind": "set",
+   "set": "Grovekeeper Eclipse"
+  },
+  "273887": {
+   "kind": "set",
+   "set": "Grovekeeper Eclipse"
+  },
+  "273888": {
+   "kind": "set",
+   "set": "Grovekeeper Ferocity"
+  },
+  "273889": {
+   "kind": "set",
+   "set": "Grovekeeper Ferocity"
+  },
+  "273890": {
+   "kind": "set",
+   "set": "Grovekeeper Ferocity"
+  },
+  "273891": {
+   "kind": "set",
+   "set": "Grovekeeper Ferocity"
+  },
+  "273892": {
+   "kind": "set",
+   "set": "Grovekeeper Raiment"
+  },
+  "273893": {
+   "kind": "set",
+   "set": "Grovekeeper Raiment"
+  },
+  "273894": {
+   "kind": "set",
+   "set": "Grovekeeper Raiment"
+  },
+  "273895": {
+   "kind": "set",
+   "set": "Grovekeeper Raiment"
+  },
+  "273896": {
+   "kind": "set",
+   "set": "Grovekeeper Rage"
+  },
+  "273897": {
+   "kind": "set",
+   "set": "Grovekeeper Rage"
+  },
+  "273898": {
+   "kind": "set",
+   "set": "Grovekeeper Rage"
+  },
+  "273899": {
+   "kind": "set",
+   "set": "Grovekeeper Rage"
+  },
+  "273900": {
+   "kind": "set",
+   "set": "Wildstalker Armor"
+  },
+  "273901": {
+   "kind": "set",
+   "set": "Wildstalker Armor"
+  },
+  "273902": {
+   "kind": "set",
+   "set": "Wildstalker Armor"
+  },
+  "273903": {
+   "kind": "set",
+   "set": "Wildstalker Armor"
+  },
+  "273904": {
+   "kind": "set",
+   "set": "Manaflare Regalia"
+  },
+  "273905": {
+   "kind": "set",
+   "set": "Manaflare Regalia"
+  },
+  "273906": {
+   "kind": "set",
+   "set": "Manaflare Regalia"
+  },
+  "273907": {
+   "kind": "set",
+   "set": "Manaflare Regalia"
+  },
+  "273908": {
+   "kind": "set",
+   "set": "Justice Battlegear"
+  },
+  "273909": {
+   "kind": "set",
+   "set": "Justice Battlegear"
+  },
+  "273910": {
+   "kind": "set",
+   "set": "Justice Battlegear"
+  },
+  "273911": {
+   "kind": "set",
+   "set": "Justice Battlegear"
+  },
+  "273912": {
+   "kind": "set",
+   "set": "Justice Armor"
+  },
+  "273913": {
+   "kind": "set",
+   "set": "Justice Armor"
+  },
+  "273914": {
+   "kind": "set",
+   "set": "Justice Armor"
+  },
+  "273915": {
+   "kind": "set",
+   "set": "Justice Armor"
+  },
+  "273916": {
+   "kind": "set",
+   "set": "Justice Battleplate"
+  },
+  "273917": {
+   "kind": "set",
+   "set": "Justice Battleplate"
+  },
+  "273918": {
+   "kind": "set",
+   "set": "Justice Battleplate"
+  },
+  "273919": {
+   "kind": "set",
+   "set": "Justice Battleplate"
+  },
+  "273920": {
+   "kind": "set",
+   "set": "Raiments of Conviction"
+  },
+  "273921": {
+   "kind": "set",
+   "set": "Raiments of Conviction"
+  },
+  "273922": {
+   "kind": "set",
+   "set": "Raiments of Conviction"
+  },
+  "273923": {
+   "kind": "set",
+   "set": "Raiments of Conviction"
+  },
+  "273924": {
+   "kind": "set",
+   "set": "Vestments of Conviction"
+  },
+  "273925": {
+   "kind": "set",
+   "set": "Vestments of Conviction"
+  },
+  "273926": {
+   "kind": "set",
+   "set": "Vestments of Conviction"
+  },
+  "273927": {
+   "kind": "set",
+   "set": "Vestments of Conviction"
+  },
+  "273928": {
+   "kind": "set",
+   "set": "Grimstitch Armor"
+  },
+  "273929": {
+   "kind": "set",
+   "set": "Grimstitch Armor"
+  },
+  "273930": {
+   "kind": "set",
+   "set": "Grimstitch Armor"
+  },
+  "273931": {
+   "kind": "set",
+   "set": "Grimstitch Armor"
+  },
+  "273932": {
+   "kind": "set",
+   "set": "The Spiritcaller's Rage"
+  },
+  "273933": {
+   "kind": "set",
+   "set": "The Spiritcaller's Rage"
+  },
+  "273934": {
+   "kind": "set",
+   "set": "The Spiritcaller's Rage"
+  },
+  "273935": {
+   "kind": "set",
+   "set": "The Spiritcaller's Rage"
+  },
+  "273936": {
+   "kind": "set",
+   "set": "The Spiritcaller"
+  },
+  "273937": {
+   "kind": "set",
+   "set": "The Spiritcaller"
+  },
+  "273938": {
+   "kind": "set",
+   "set": "The Spiritcaller"
+  },
+  "273939": {
+   "kind": "set",
+   "set": "The Spiritcaller"
+  },
+  "273940": {
+   "kind": "set",
+   "set": "Demonheart Raiment"
+  },
+  "273941": {
+   "kind": "set",
+   "set": "Demonheart Raiment"
+  },
+  "273942": {
+   "kind": "set",
+   "set": "Demonheart Raiment"
+  },
+  "273943": {
+   "kind": "set",
+   "set": "Demonheart Raiment"
+  },
+  "273944": {
+   "kind": "set",
+   "set": "Battlegear of Glory"
+  },
+  "273945": {
+   "kind": "set",
+   "set": "Battlegear of Glory"
+  },
+  "273946": {
+   "kind": "set",
+   "set": "Battlegear of Glory"
+  },
+  "273947": {
+   "kind": "set",
+   "set": "Battlegear of Glory"
+  },
+  "273948": {
+   "kind": "set",
+   "set": "Battleplate of Glory"
+  },
+  "273949": {
+   "kind": "set",
+   "set": "Battleplate of Glory"
+  },
+  "273950": {
+   "kind": "set",
+   "set": "Battleplate of Glory"
+  },
+  "273951": {
+   "kind": "set",
+   "set": "Battleplate of Glory"
+  },
+  "274035": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "274265": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "274270": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "274271": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "274517": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "274718": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "274719": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "274720": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "274721": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275347": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275390": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275434": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275438": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275439": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275441": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275630": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275645": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275647": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275648": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275649": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275669": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275671": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275685": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275698": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275700": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275701": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275708": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275711": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275715": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275721": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275729": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275736": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275737": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275738": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275739": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275740": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275741": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275742": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275831": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275832": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275833": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275837": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "275838": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "276332": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "276333": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "276334": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "276335": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "276336": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "276337": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "276338": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "276341": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "276538": {
+   "kind": "set",
+   "set": "The Spiritcaller's Storm"
+  },
+  "276539": {
+   "kind": "set",
+   "set": "The Spiritcaller's Storm"
+  },
+  "276540": {
+   "kind": "set",
+   "set": "The Spiritcaller's Storm"
+  },
+  "276541": {
+   "kind": "set",
+   "set": "The Spiritcaller's Storm"
+  },
+  "276754": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "277215": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "277222": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "280450": {
+   "kind": "set",
+   "set": "Manaflare Regalia"
+  },
+  "280451": {
+   "kind": "set",
+   "set": "Manaflare Regalia"
+  },
+  "280452": {
+   "kind": "set",
+   "set": "Manaflare Regalia"
+  },
+  "280453": {
+   "kind": "set",
+   "set": "Manaflare Regalia"
+  },
+  "280454": {
+   "kind": "set",
+   "set": "Manaflare Regalia"
+  },
+  "280455": {
+   "kind": "set",
+   "set": "Manaflare Regalia"
+  },
+  "280872": {
+   "kind": "set",
+   "set": "Grimstitch Armor"
+  },
+  "280875": {
+   "kind": "set",
+   "set": "Grimstitch Armor"
+  },
+  "280876": {
+   "kind": "set",
+   "set": "Grimstitch Armor"
+  },
+  "280877": {
+   "kind": "set",
+   "set": "Grimstitch Armor"
+  },
+  "280878": {
+   "kind": "set",
+   "set": "Grimstitch Armor"
+  },
+  "280879": {
+   "kind": "set",
+   "set": "Grimstitch Armor"
+  },
+  "280882": {
+   "kind": "set",
+   "set": "Demonheart Raiment"
+  },
+  "280883": {
+   "kind": "set",
+   "set": "Demonheart Raiment"
+  },
+  "280886": {
+   "kind": "set",
+   "set": "Demonheart Raiment"
+  },
+  "280887": {
+   "kind": "set",
+   "set": "Demonheart Raiment"
+  },
+  "280888": {
+   "kind": "set",
+   "set": "Demonheart Raiment"
+  },
+  "280889": {
+   "kind": "set",
+   "set": "Demonheart Raiment"
+  },
+  "280893": {
+   "kind": "set",
+   "set": "Wildstalker Armor"
+  },
+  "280894": {
+   "kind": "set",
+   "set": "Wildstalker Armor"
+  },
+  "280895": {
+   "kind": "set",
+   "set": "Wildstalker Armor"
+  },
+  "280896": {
+   "kind": "set",
+   "set": "Wildstalker Armor"
+  },
+  "280897": {
+   "kind": "set",
+   "set": "Wildstalker Armor"
+  },
+  "280898": {
+   "kind": "set",
+   "set": "Wildstalker Armor"
+  },
+  "280899": {
+   "kind": "set",
+   "set": "Battlegear of Glory"
+  },
+  "280900": {
+   "kind": "set",
+   "set": "Battlegear of Glory"
+  },
+  "280901": {
+   "kind": "set",
+   "set": "Battlegear of Glory"
+  },
+  "280902": {
+   "kind": "set",
+   "set": "Battlegear of Glory"
+  },
+  "280903": {
+   "kind": "set",
+   "set": "Battlegear of Glory"
+  },
+  "280904": {
+   "kind": "set",
+   "set": "Battlegear of Glory"
+  },
+  "280905": {
+   "kind": "set",
+   "set": "Battleplate of Glory"
+  },
+  "280906": {
+   "kind": "set",
+   "set": "Battleplate of Glory"
+  },
+  "280907": {
+   "kind": "set",
+   "set": "Battleplate of Glory"
+  },
+  "280908": {
+   "kind": "set",
+   "set": "Battleplate of Glory"
+  },
+  "280909": {
+   "kind": "set",
+   "set": "Battleplate of Glory"
+  },
+  "280910": {
+   "kind": "set",
+   "set": "Battleplate of Glory"
+  },
+  "280912": {
+   "kind": "set",
+   "set": "Vestments of Conviction"
+  },
+  "280913": {
+   "kind": "set",
+   "set": "Vestments of Conviction"
+  },
+  "280914": {
+   "kind": "set",
+   "set": "Vestments of Conviction"
+  },
+  "280915": {
+   "kind": "set",
+   "set": "Vestments of Conviction"
+  },
+  "280917": {
+   "kind": "set",
+   "set": "Vestments of Conviction"
+  },
+  "280918": {
+   "kind": "set",
+   "set": "Vestments of Conviction"
+  },
+  "280919": {
+   "kind": "set",
+   "set": "Raiments of Conviction"
+  },
+  "280920": {
+   "kind": "set",
+   "set": "Raiments of Conviction"
+  },
+  "280921": {
+   "kind": "set",
+   "set": "Raiments of Conviction"
+  },
+  "280922": {
+   "kind": "set",
+   "set": "Raiments of Conviction"
+  },
+  "280923": {
+   "kind": "set",
+   "set": "Raiments of Conviction"
+  },
+  "280924": {
+   "kind": "set",
+   "set": "Raiments of Conviction"
+  },
+  "280925": {
+   "kind": "set",
+   "set": "Justice Battlegear"
+  },
+  "280926": {
+   "kind": "set",
+   "set": "Justice Battlegear"
+  },
+  "280927": {
+   "kind": "set",
+   "set": "Justice Battlegear"
+  },
+  "280928": {
+   "kind": "set",
+   "set": "Justice Battlegear"
+  },
+  "280929": {
+   "kind": "set",
+   "set": "Justice Battlegear"
+  },
+  "280930": {
+   "kind": "set",
+   "set": "Justice Battlegear"
+  },
+  "280931": {
+   "kind": "set",
+   "set": "Justice Armor"
+  },
+  "280932": {
+   "kind": "set",
+   "set": "Justice Armor"
+  },
+  "280933": {
+   "kind": "set",
+   "set": "Justice Armor"
+  },
+  "280934": {
+   "kind": "set",
+   "set": "Justice Armor"
+  },
+  "280935": {
+   "kind": "set",
+   "set": "Justice Armor"
+  },
+  "280936": {
+   "kind": "set",
+   "set": "Justice Armor"
+  },
+  "280937": {
+   "kind": "set",
+   "set": "Justice Battleplate"
+  },
+  "280938": {
+   "kind": "set",
+   "set": "Justice Battleplate"
+  },
+  "280939": {
+   "kind": "set",
+   "set": "Justice Battleplate"
+  },
+  "280940": {
+   "kind": "set",
+   "set": "Justice Battleplate"
+  },
+  "280941": {
+   "kind": "set",
+   "set": "Justice Battleplate"
+  },
+  "280942": {
+   "kind": "set",
+   "set": "Justice Battleplate"
+  },
+  "280944": {
+   "kind": "set",
+   "set": "The Spiritcaller"
+  },
+  "280945": {
+   "kind": "set",
+   "set": "The Spiritcaller"
+  },
+  "280947": {
+   "kind": "set",
+   "set": "The Spiritcaller"
+  },
+  "280949": {
+   "kind": "set",
+   "set": "The Spiritcaller"
+  },
+  "280950": {
+   "kind": "set",
+   "set": "The Spiritcaller"
+  },
+  "280951": {
+   "kind": "set",
+   "set": "The Spiritcaller"
+  },
+  "280952": {
+   "kind": "set",
+   "set": "The Spiritcaller's Rage"
+  },
+  "280953": {
+   "kind": "set",
+   "set": "The Spiritcaller's Rage"
+  },
+  "280954": {
+   "kind": "set",
+   "set": "The Spiritcaller's Rage"
+  },
+  "280955": {
+   "kind": "set",
+   "set": "The Spiritcaller's Rage"
+  },
+  "280956": {
+   "kind": "set",
+   "set": "The Spiritcaller's Rage"
+  },
+  "280957": {
+   "kind": "set",
+   "set": "The Spiritcaller's Rage"
+  },
+  "280958": {
+   "kind": "set",
+   "set": "The Spiritcaller's Storm"
+  },
+  "280959": {
+   "kind": "set",
+   "set": "The Spiritcaller's Storm"
+  },
+  "280960": {
+   "kind": "set",
+   "set": "The Spiritcaller's Storm"
+  },
+  "280961": {
+   "kind": "set",
+   "set": "The Spiritcaller's Storm"
+  },
+  "280962": {
+   "kind": "set",
+   "set": "The Spiritcaller's Storm"
+  },
+  "280963": {
+   "kind": "set",
+   "set": "The Spiritcaller's Storm"
+  },
+  "280965": {
+   "kind": "set",
+   "set": "Grovekeeper Raiment"
+  },
+  "280967": {
+   "kind": "set",
+   "set": "Grovekeeper Raiment"
+  },
+  "280971": {
+   "kind": "set",
+   "set": "Grovekeeper Raiment"
+  },
+  "280974": {
+   "kind": "set",
+   "set": "Grovekeeper Raiment"
+  },
+  "280976": {
+   "kind": "set",
+   "set": "Grovekeeper Raiment"
+  },
+  "280977": {
+   "kind": "set",
+   "set": "Grovekeeper Raiment"
+  },
+  "280986": {
+   "kind": "set",
+   "set": "Grovekeeper Rage"
+  },
+  "280987": {
+   "kind": "set",
+   "set": "Grovekeeper Rage"
+  },
+  "280988": {
+   "kind": "set",
+   "set": "Grovekeeper Rage"
+  },
+  "280989": {
+   "kind": "set",
+   "set": "Grovekeeper Rage"
+  },
+  "280990": {
+   "kind": "set",
+   "set": "Grovekeeper Rage"
+  },
+  "280991": {
+   "kind": "set",
+   "set": "Grovekeeper Rage"
+  },
+  "280992": {
+   "kind": "set",
+   "set": "Grovekeeper Ferocity"
+  },
+  "280993": {
+   "kind": "set",
+   "set": "Grovekeeper Ferocity"
+  },
+  "280994": {
+   "kind": "set",
+   "set": "Grovekeeper Ferocity"
+  },
+  "280995": {
+   "kind": "set",
+   "set": "Grovekeeper Ferocity"
+  },
+  "280996": {
+   "kind": "set",
+   "set": "Grovekeeper Ferocity"
+  },
+  "280997": {
+   "kind": "set",
+   "set": "Grovekeeper Ferocity"
+  },
+  "280998": {
+   "kind": "set",
+   "set": "Grovekeeper Eclipse"
+  },
+  "280999": {
+   "kind": "set",
+   "set": "Grovekeeper Eclipse"
+  },
+  "281000": {
+   "kind": "set",
+   "set": "Grovekeeper Eclipse"
+  },
+  "281001": {
+   "kind": "set",
+   "set": "Grovekeeper Eclipse"
+  },
+  "281002": {
+   "kind": "set",
+   "set": "Grovekeeper Eclipse"
+  },
+  "281003": {
+   "kind": "set",
+   "set": "Grovekeeper Eclipse"
+  },
+  "281279": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "281280": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "281281": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "281586": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "281587": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "281588": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "281598": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "281600": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  },
+  "286978": {
+   "kind": "set",
+   "set": "Rotmender's Raiment"
+  },
+  "286979": {
+   "kind": "set",
+   "set": "Rotmender's Raiment"
+  },
+  "286980": {
+   "kind": "set",
+   "set": "Rotmender's Raiment"
+  },
+  "287077": {
+   "kind": "zone",
+   "zone": "Mount Hyjal"
+  }
+ }
+}

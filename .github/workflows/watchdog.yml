@@ -62,8 +62,14 @@ jobs:
                            'Cache-Control': 'no-cache'})
               raw = urllib.request.urlopen(req, timeout=30).read().decode('utf-8')
               data = json.loads(raw[raw.find('{'):raw.rfind('}') + 1])
+              loads = (data.get('loadouts') or {}).values()
+              raid = [v for v in loads if v.get('simmedAt') and v.get('phase') == 'raid']
+              # The daily refresh is the raid BiS (current content). Pre-raid is weekly,
+              # so its older dates must not make the watchdog fire every hour. Before the
+              # first raid run exists, fall back to every set.
+              pick = raid or [v for v in loads if v.get('simmedAt')]
               dates = [datetime.datetime.fromisoformat(v['simmedAt'].replace('Z', '+00:00'))
-                       for v in (data.get('loadouts') or {}).values() if v.get('simmedAt')]
+                       for v in pick if v.get('simmedAt')]
               oldest = min(dates) if dates else None
               age = (now - oldest).total_seconds() / 3600 if oldest else 1e9
           except Exception as exc:
@@ -87,7 +93,7 @@ jobs:
               print('a recent attempt failed; retry in a few hours')
               sys.exit(0)
 
-          print('dispatching resim.yml')
+          print('dispatching resim.yml (raid)')
           subprocess.check_call(['gh', 'workflow', 'run', 'resim.yml',
-                                 '--ref', 'master', '--repo', repo])
+                                 '--ref', 'master', '--repo', repo, '-f', 'phase=raid'])
           EOF

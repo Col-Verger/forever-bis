@@ -175,7 +175,10 @@ const STR = {
   budget: { ru: 'Бюджет', en: 'Budget' },
   budget_max: { ru: 'Максимум', en: 'Max' },
   budget_cheap: { ru: 'Дёшево', en: 'Cheap' },
-  budget_pending: { ru: 'ещё считается — появится после ближайшего обновления', en: 'still simming — lands with the next refresh' },
+  budget_pending: { ru: 'ещё считается — появится после ближайшего обновления', en: 'still simming - lands with the next refresh' },
+  phase_raid: { ru: 'Рейд', en: 'Raid' },
+  phase_preraid: { ru: 'Пререйд', en: 'Pre-raid' },
+  phase_pending: { ru: 'рейд-сет ещё не посчитан', en: 'the raid set is not simmed yet' },
   vs_other: { ru: 'Другой бюджет', en: 'Other budget' },
   howto_open_set: { ru: 'Открыть сет →', en: 'Open the set →' },
   howto_talents: { ru: 'Таланты на Wowhead ↗', en: 'Talents on Wowhead ↗' },
@@ -266,7 +269,7 @@ const SOURCE_KINDS = ['dungeon', 'quest', 'craft', 'vendor', 'rep', 'bg', 'world
 const state = {
   lang: localStorage.getItem('bislang') || 'ru',
   cls: G.classes[0].id, spec: G.classes[0].specs[0].id,
-  budget: 'max', topn: 4, q: '', srcs: new Set(SOURCE_KINDS), tab: 'gear',
+  budget: 'max', phase: 'raid', topn: 4, q: '', srcs: new Set(SOURCE_KINDS), tab: 'gear',
   pick: {}, pickLid: '', matrixView: innerWidth <= 600 ? 'slider' : 'table',
   planKinds: new Set(['dungeon', 'quest', 'rep', 'craft', 'vendor', 'pvp', 'world', 'other', 'ench']),
   planHideDone: false, planQ: '', planView: 'check'
@@ -279,15 +282,17 @@ const fromHash = () => {
   if (C && C.specs.some(s => s.id === p.get('spec'))) state.spec = p.get('spec');
   else if (C) state.spec = C.specs[0].id;
   if (['max', 'cheap'].includes(p.get('budget'))) state.budget = p.get('budget');
+  if (['raid', 'preraid'].includes(p.get('phase'))) state.phase = p.get('phase');
   if (['gear', 'all', 'howto', 'method', 'refresh', 'plan'].includes(p.get('tab'))) state.tab = p.get('tab');
   if (['3', '4', '6'].includes(p.get('topn'))) state.topn = +p.get('topn');
 };
-const toHash = () => history.replaceState(null, '', `#tab=${state.tab}&lang=${state.lang}&cls=${state.cls}&spec=${state.spec}${budgetOf(curSpec()) ? `&budget=${state.budget}` : ''}&topn=${state.topn}`);
+const toHash = () => history.replaceState(null, '', `#tab=${state.tab}&lang=${state.lang}&cls=${state.cls}&spec=${state.spec}${budgetOf(curSpec()) ? `&budget=${state.budget}` : ''}&phase=${state.phase}&topn=${state.topn}`);
 
 const curClass = () => G.classes.find(c => c.id === state.cls);
 const curSpec = () => (curClass() || G.classes[0]).specs.find(s => s.id === state.spec) || (curClass() || G.classes[0]).specs[0];
 const loadoutKey = sp => {
   const P = sp.prefix, L = G.loadouts;
+  if (state.phase === 'raid' && L[`${P}-raid`]) return `${P}-raid`;
   if (L[`${P}-${state.budget}`]) return `${P}-${state.budget}`;
   if (L[`${P}-max`]) return `${P}-max`;
   if (L[`${P}-wowhead`]) return `${P}-wowhead`;
@@ -1685,23 +1690,26 @@ function renderControls() {
   $('spec').innerHTML = C.specs.map(s => `<button data-spec="${s.id}" title="${esc(L2(s.name))}">${esc(L2(s.name))}</button>`).join('');
   const spNow = curSpec();
   const hasMax = hasMaxOf(spNow), hasCheap = hasCheapOf(spNow);
-  $('budgetgroup').hidden = !(hasMax || hasCheap);
-  if (hasMax || hasCheap) {
-    $('budget').innerHTML =
+  const hasRaid = !!G.loadouts[`${spNow.prefix}-raid`];
+  const raidMode = state.phase === 'raid' && hasRaid;
+  $('budgetgroup').hidden = false;
+  $('budget').innerHTML =
+    `<button data-phase="raid" ${hasRaid ? '' : `disabled title="${esc(T('phase_pending'))}"`}>${esc(T('phase_raid'))}</button>` +
+    `<button data-phase="preraid">${esc(T('phase_preraid'))}</button>` +
+    (raidMode ? '' :
       `<button data-budget="max" ${hasMax ? '' : `disabled title="${esc(T('budget_pending'))}"`}>${esc(T('budget_max'))}</button>` +
-      `<button data-budget="cheap" ${hasCheap ? '' : `disabled title="${esc(T('budget_pending'))}"`}>${esc(T('budget_cheap'))}</button>`;
-  } else {
-    $('budget').innerHTML = '';
-  }
+      `<button data-budget="cheap" ${hasCheap ? '' : `disabled title="${esc(T('budget_pending'))}"`}>${esc(T('budget_cheap'))}</button>`);
   $('topn').innerHTML = [3, 4, 6].map(n => `<button data-topn="${n}">${n}</button>`).join('');
   pressed('[data-cls]', 'cls', state.cls);
   pressed('[data-spec]', 'spec', state.spec);
   pressed('[data-budget]', 'budget', state.budget);
+  pressed('[data-phase]', 'phase', state.phase);
   pressed('[data-topn]', 'topn', state.topn);
   const sum = $('bcsumtext');
   if (sum) {
     const parts = [L2(C.name), L2(spNow.name)];
-    if (hasMax || hasCheap) parts.push(T(state.budget === 'cheap' ? 'budget_cheap' : 'budget_max'));
+    parts.push(T(raidMode ? 'phase_raid' : 'phase_preraid'));
+    if (!raidMode && (hasMax || hasCheap)) parts.push(T(state.budget === 'cheap' ? 'budget_cheap' : 'budget_max'));
     sum.textContent = parts.join(' · ');
   }
   syncFilterBadge();
@@ -1933,6 +1941,7 @@ document.addEventListener('click', e => {
   if (b.dataset.cls) { state.cls = b.dataset.cls; state.spec = curClass().specs[0].id; }
   else if (b.dataset.spec) state.spec = b.dataset.spec;
   else if (b.dataset.budget) state.budget = b.dataset.budget;
+  else if (b.dataset.phase) state.phase = b.dataset.phase === 'raid' ? 'raid' : 'preraid';
   else if (b.dataset.topn) state.topn = +b.dataset.topn;
   else if (b.dataset.tab) { state.tab = b.dataset.tab; closeSheet(); }
   else return;

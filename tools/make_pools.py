@@ -14,6 +14,7 @@ import argparse, json, os, re, sys
 
 ITEM_TYPE = {'head': 1, 'neck': 2, 'shoulder': 3, 'back': 4, 'chest': 5, 'wrist': 6, 'hands': 7,
              'waist': 8, 'legs': 9, 'feet': 10, 'finger': 11, 'trinket': 12, 'weapon': 13, 'ranged': 14}
+RAID_IDS = set()
 
 
 def slot_type(slot):
@@ -93,6 +94,11 @@ def main():
     items = db['items']
     zones = {z['id']: z['name'] for z in db['zones']}
 
+    raid_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'raid_items.json')
+    global RAID_IDS
+    RAID_IDS = set((json.load(open(raid_path, encoding='utf-8')).get('items') or {}).keys()) \
+        if os.path.exists(raid_path) else set()
+
     cfg_files = [f for f in os.listdir(a.configs) if f.endswith('.json') and not f.startswith('_')]
     out_dir = os.path.join(a.configs, 'pools')
     os.makedirs(out_dir, exist_ok=True)
@@ -120,8 +126,17 @@ def main():
                         continue
                     # Phase 1 only: classic raid items are phase 2 in the sim's database,
                     # so the phase filter is the pre-raid line itself.
-                    if it.get('phase', 1) > pool.get('phaseMax', 1):
-                        continue
+                    is_raid = str(it['id']) in RAID_IDS
+                    if pool.get('includeRaid'):
+                        # Raid profile: pre-raid items plus the phase 1 raid list, and
+                        # nothing from the later raids that also sit at phase 2.
+                        if not is_raid and it.get('phase', 1) > 1:
+                            continue
+                    else:
+                        if is_raid:
+                            continue
+                        if it.get('phase', 1) > pool.get('phaseMax', 1):
+                            continue
                     # Class-restricted items must allow this class.
                     if pool.get('classId') and (it.get('classAllowlist') or []) and pool['classId'] not in it['classAllowlist']:
                         continue

@@ -534,6 +534,211 @@
           ]
         }
       }
+    },
+    "warrior-dps-raid": {
+      "classId": 1,
+      "qualityMin": 2,
+      "ilvlMin": 50,
+      "maxPerSlot": 14,
+      "excludeZoneNamePattern": "Blackwing Lair|Zul'Gurub|Ahn'Qiraj|Naxxramas",
+      "excludeIds": [],
+      "includeIds": [],
+      "slots": {
+        "head": {
+          "armorType": 4
+        },
+        "neck": {},
+        "shoulder": {
+          "armorType": 4
+        },
+        "back": {},
+        "chest": {
+          "armorType": 4
+        },
+        "wrist": {
+          "armorType": 4
+        },
+        "hands": {
+          "armorType": 4
+        },
+        "waist": {
+          "armorType": 4
+        },
+        "legs": {
+          "armorType": 4
+        },
+        "feet": {
+          "armorType": 4
+        },
+        "finger1": {},
+        "trinket1": {},
+        "main_hand": {
+          "weaponTypes": [
+            1,
+            4,
+            9,
+            3,
+            2
+          ],
+          "handTypes": [
+            1,
+            2
+          ]
+        },
+        "off_hand": {
+          "weaponTypes": [
+            1,
+            4,
+            9,
+            3,
+            2
+          ],
+          "handTypes": [
+            1,
+            2,
+            3
+          ]
+        },
+        "ranged": {
+          "rangedTypes": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      },
+      "includeRaid": true,
+      "phaseMax": 2
+    },
+    "warrior-2h-raid": {
+      "classId": 1,
+      "qualityMin": 2,
+      "ilvlMin": 50,
+      "maxPerSlot": 14,
+      "excludeZoneNamePattern": "Blackwing Lair|Zul'Gurub|Ahn'Qiraj|Naxxramas",
+      "excludeIds": [],
+      "includeIds": [],
+      "slots": {
+        "head": {
+          "armorType": 4
+        },
+        "neck": {},
+        "shoulder": {
+          "armorType": 4
+        },
+        "back": {},
+        "chest": {
+          "armorType": 4
+        },
+        "wrist": {
+          "armorType": 4
+        },
+        "hands": {
+          "armorType": 4
+        },
+        "waist": {
+          "armorType": 4
+        },
+        "legs": {
+          "armorType": 4
+        },
+        "feet": {
+          "armorType": 4
+        },
+        "finger1": {},
+        "trinket1": {},
+        "main_hand": {
+          "weaponTypes": [
+            1,
+            4,
+            9,
+            6
+          ],
+          "handTypes": [
+            4
+          ]
+        },
+        "ranged": {
+          "rangedTypes": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      },
+      "includeRaid": true,
+      "phaseMax": 2
+    },
+    "warrior-tank-raid": {
+      "classId": 1,
+      "qualityMin": 2,
+      "ilvlMin": 50,
+      "maxPerSlot": 14,
+      "excludeZoneNamePattern": "Blackwing Lair|Zul'Gurub|Ahn'Qiraj|Naxxramas",
+      "excludeIds": [],
+      "includeIds": [],
+      "slots": {
+        "head": {
+          "armorType": 4
+        },
+        "neck": {},
+        "shoulder": {
+          "armorType": 4
+        },
+        "back": {},
+        "chest": {
+          "armorType": 4
+        },
+        "wrist": {
+          "armorType": 4
+        },
+        "hands": {
+          "armorType": 4
+        },
+        "waist": {
+          "armorType": 4
+        },
+        "legs": {
+          "armorType": 4
+        },
+        "feet": {
+          "armorType": 4
+        },
+        "finger1": {},
+        "trinket1": {},
+        "main_hand": {
+          "weaponTypes": [
+            1,
+            4,
+            9,
+            2
+          ],
+          "handTypes": [
+            1,
+            2
+          ]
+        },
+        "off_hand": {
+          "weaponTypes": [
+            7
+          ],
+          "handTypes": [
+            3
+          ]
+        },
+        "ranged": {
+          "rangedTypes": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      },
+      "includeRaid": true,
+      "phaseMax": 2
     }
   }
 }

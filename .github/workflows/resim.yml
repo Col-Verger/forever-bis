@@ -9,8 +9,17 @@ name: Re-sim and deploy
 # One-time setup: repo Settings → Pages → Source: GitHub Actions.
 
 on:
+  # Weekly pre-raid refresh: raid gear is the current content and runs daily through
+  # the watchdog; the pre-raid sets change rarely, so Monday is enough.
+  schedule:
+    - cron: '17 4 * * 1'
   workflow_dispatch:
     inputs:
+      phase:
+        description: 'Which BiS to compute'
+        type: choice
+        options: ['raid', 'preraid']
+        default: 'raid'
       search_iterations:
         description: 'Iterations per search sim'
         default: '2500'
@@ -170,6 +179,7 @@ jobs:
         run: >
           python tools/run_sims.py --forever forever --wowsimcli wowsimcli
           --configs configs --out runs --verbose --jobs 4
+          --phase ${{ github.event_name == 'schedule' && 'preraid' || (inputs.phase || 'raid') }}
           --class ${{ matrix.class }}
           --linkhash ./linkhash
           --statdump ./statdump

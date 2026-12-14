@@ -541,10 +541,10 @@ def main():
             cls_specs.append(spec)
             if status != 'ok':
                 continue
-            for budget in ('max', 'cheap'):
-                lid = f'{bid}-{budget}'
+            for variant in ('max', 'cheap', 'raid'):
+                lid = f'{bid}-{variant}' if variant != 'raid' else f'{bid}-raid'
                 mp = os.path.join(a.runs, f'{lid}.meta.json')
-                legacy = budget == 'max' and not os.path.exists(mp)
+                legacy = variant == 'max' and not os.path.exists(mp)
                 if legacy:
                     mp = os.path.join(a.runs, f'{bid}.meta.json')
                 if not os.path.exists(mp):
@@ -572,7 +572,9 @@ def main():
                     'title': bc.get('title') or meta.get('title'),
                     'build': bc.get('buildName') or meta.get('buildName'),
                     'rotation': bc.get('rotation') or meta.get('rotation'),
-                    'metric': meta.get('metric', 'dps'), 'budget': budget,
+                    'metric': meta.get('metric', 'dps'),
+                    'budget': variant if variant != 'raid' else None,
+                    'phase': 'raid' if variant == 'raid' else 'preraid',
                     'value': meta.get('value'), 'margin': meta.get('margin'),
                     'simmedAt': meta.get('simmedAt') or '',
                     'talents': loadout_talents(meta, bc, a.forever),
@@ -581,7 +583,7 @@ def main():
                              if os.path.exists(os.path.join(a.runs, f'{lid}.stats.json')) else None,
                     'gear': full, 'groups': groups,
                 }
-                values[(bid, budget)] = meta.get('value')
+                values[(bid, variant)] = meta.get('value')
                 for s, sp in full.items():
                     used_items.add(sp[0])
                     if sp[2]:
@@ -604,6 +606,8 @@ def main():
 
     # The "vs other budget" fact: honest both ways.
     for (bid, budget), val in list(values.items()):
+        if budget not in ('max', 'cheap'):
+            continue
         other = 'cheap' if budget == 'max' else 'max'
         oval = values.get((bid, other))
         if oval is None:

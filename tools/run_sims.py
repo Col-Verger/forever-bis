@@ -687,7 +687,11 @@ def run_build(bc, tpl, db, a, budgets, pool):
     """Every sim for one build; returns the summary rows it produced."""
     out = []
     b = Build(bc, tpl, a.forever, db, a)
-    pools_path = os.path.join(a.configs, 'pools', f"{bc['pool']}.pools.json")
+    phase = getattr(a, 'phase', 'preraid')
+    if phase == 'raid':
+        budgets = ['max']  # one set per build: the current-content BiS
+    pool_name = bc['pool'] + ('-raid' if phase == 'raid' else '')
+    pools_path = os.path.join(a.configs, 'pools', f"{pool_name}.pools.json")
     if not os.path.exists(pools_path):
         raise SystemExit(f'{b.id}: pool file {pools_path} not found — run tools/make_pools.py first')
     full_pool = {k: v for k, v in json.load(open(pools_path, encoding='utf-8')).items() if not k.startswith('_')}
@@ -735,15 +739,15 @@ def run_build(bc, tpl, db, a, budgets, pool):
                 if spec and spec[0] and db.is_max_item(db.item(spec[0])):
                     start_gear[slot] = [0, 0, 0]
         b.start_gear = start_gear
-        print(f'{b.id}-{budget}: searching ({b.mode}, pool ' +
+        lid = f'{b.id}-raid' if phase == 'raid' else f'{b.id}-{budget}'
+        print(f'{lid}: searching ({b.mode}, pool ' +
               str(sum(len(v) for v in b.pool.values())) + ' candidates)', flush=True)
         gear, rows_out = search(b, tmp, pool)
         base, guide = finalize(b, gear, rows_out, tmp, pool)
-        lid = f'{b.id}-{budget}'
         json.dump(gear, open(os.path.join(a.out, f'{lid}.gear.json'), 'w', encoding='utf-8'), indent=1)
         json.dump(guide, open(os.path.join(a.out, f'{lid}.guide.json'), 'w', encoding='utf-8'), indent=1)
         meta = {
-            'status': 'ok', 'budget': budget, 'metric': b.metric, 'value': round(base.avg, 2),
+            'status': 'ok', 'budget': budget, 'phase': phase, 'metric': b.metric, 'value': round(base.avg, 2),
             'margin': round(1.96 * base.sem(), 2), 'hps': round(base.hps, 1), 'threat': round(base.threat, 1),
             'title': bc.get('title'), 'buildName': bc.get('buildName'), 'rotation': bc.get('rotation'),
             'talents': b.talents, 'iterations': a.final_iterations, 'seed': a.seed,
@@ -784,6 +788,8 @@ def main():
     ap.add_argument('--only', action='append', default=[])
     ap.add_argument('--class', action='append', dest='cls_filter', default=[], help='only builds from these configs (e.g. --class mage)')
     ap.add_argument('--budgets', default='max,cheap', help='which budget sets to sim: max,cheap')
+    ap.add_argument('--phase', default='preraid', choices=['preraid', 'raid'],
+                    help='raid: the current raid BiS (one set per build, pools with -raid)')
     ap.add_argument('--search-iterations', type=int, default=3000)
     ap.add_argument('--final-iterations', type=int, default=12500)
     ap.add_argument('--passes', type=int, default=3)

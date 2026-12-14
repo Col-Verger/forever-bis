@@ -1,9 +1,10 @@
 {
   "class": "paladin",
-  "className": {"ru": "Паладин", "en": "Paladin"},
-
+  "className": {
+    "ru": "Паладин",
+    "en": "Paladin"
+  },
   "_comment": "Билды паладина для tools/run_sims.py. Режим siml: драйвер генерирует полный '.siml'-setup (use репозиторного APL + транскрибированные настройки билда + секция gear). Готовые пресеты симулятора подключаются через presetBuild (defaults.siml + файл билда склеиваются при прогоне); строку template оставляем только там, где своего пресета в репозитории нет.",
-
   "builds": [
     {
       "id": "paladin-retribution",
@@ -12,9 +13,18 @@
       "specLine": "retribution_paladin",
       "baseGear": "gear_sets/default.gear.siml",
       "apls": "apls/default.apl.siml",
-      "title": { "ru": "Ретри", "en": "Retribution" },
-      "buildName": { "ru": "Unsealed Wrath", "en": "Unsealed Wrath" },
-      "rotation": { "ru": "Стандартная ротация симулятора", "en": "the sim's default rotation" },
+      "title": {
+        "ru": "Ретри",
+        "en": "Retribution"
+      },
+      "buildName": {
+        "ru": "Unsealed Wrath",
+        "en": "Unsealed Wrath"
+      },
+      "rotation": {
+        "ru": "Стандартная ротация симулятора",
+        "en": "the sim's default rotation"
+      },
       "pool": "paladin-melee",
       "twoHandExpected": true,
       "playerOverrides": {},
@@ -28,9 +38,18 @@
       "presetBuild": "builds/holy_shock.siml",
       "baseGear": "gear_sets/holy_shock.gear.siml",
       "apls": "apls/holy_shock.apl.siml",
-      "title": { "ru": "Ретри (Holy Shock)", "en": "Retribution (Holy Shock)" },
-      "buildName": { "ru": "Holy Shock", "en": "Holy Shock" },
-      "rotation": { "ru": "Ротация симулятора: Holy Shock", "en": "the sim's Holy Shock rotation" },
+      "title": {
+        "ru": "Ретри (Holy Shock)",
+        "en": "Retribution (Holy Shock)"
+      },
+      "buildName": {
+        "ru": "Holy Shock",
+        "en": "Holy Shock"
+      },
+      "rotation": {
+        "ru": "Ротация симулятора: Holy Shock",
+        "en": "the sim's Holy Shock rotation"
+      },
       "pool": "paladin-melee",
       "twoHandExpected": true,
       "playerOverrides": {}
@@ -42,9 +61,18 @@
       "specLine": "protection_paladin",
       "baseGear": "gear_sets/default.gear.siml",
       "apls": "apls/default.apl.siml",
-      "title": { "ru": "Прот (танк)", "en": "Protection (tank)" },
-      "buildName": { "ru": "Прот (стандартный билд)", "en": "Protection (standard build)" },
-      "rotation": { "ru": "Стандартная ротация симулятора", "en": "the sim's default rotation" },
+      "title": {
+        "ru": "Прот (танк)",
+        "en": "Protection (tank)"
+      },
+      "buildName": {
+        "ru": "Прот (стандартный билд)",
+        "en": "Protection (standard build)"
+      },
+      "rotation": {
+        "ru": "Стандартная ротация симулятора",
+        "en": "the sim's default rotation"
+      },
       "pool": "paladin-melee",
       "twoHandExpected": false,
       "playerOverrides": {},
@@ -59,14 +87,22 @@
       "repoFolder": "ui/specs/paladin/holy",
       "specLine": "holy_paladin",
       "use": "",
-      "title": { "ru": "Холи", "en": "Holy" },
-      "buildName": { "ru": "Холи", "en": "Holy" },
-      "rotation": { "ru": "", "en": "" },
+      "title": {
+        "ru": "Холи",
+        "en": "Holy"
+      },
+      "buildName": {
+        "ru": "Холи",
+        "en": "Holy"
+      },
+      "rotation": {
+        "ru": "",
+        "en": ""
+      },
       "pool": "paladin-holy",
       "playerOverrides": {}
     }
   ],
-
   "pools": {
     "paladin-melee": {
       "classId": 2,
@@ -77,21 +113,60 @@
       "excludeIds": [],
       "includeIds": [],
       "slots": {
-        "head":     { "armorType": 4 },
-        "neck":     { },
-        "shoulder": { "armorType": 4 },
-        "back":     { },
-        "chest":    { "armorType": 4 },
-        "wrist":    { "armorType": 4 },
-        "hands":    { "armorType": 4 },
-        "waist":    { "armorType": 4 },
-        "legs":     { "armorType": 4 },
-        "feet":     { "armorType": 4 },
-        "finger1":  { },
-        "trinket1": { },
-        "main_hand": { "weaponTypes": [1, 4, 9, 6], "handTypes": [1, 2, 4] },
-        "off_hand":  { "weaponTypes": [7], "handTypes": [3] },
-        "ranged":    { "rangedTypes": [7] }
+        "head": {
+          "armorType": 4
+        },
+        "neck": {},
+        "shoulder": {
+          "armorType": 4
+        },
+        "back": {},
+        "chest": {
+          "armorType": 4
+        },
+        "wrist": {
+          "armorType": 4
+        },
+        "hands": {
+          "armorType": 4
+        },
+        "waist": {
+          "armorType": 4
+        },
+        "legs": {
+          "armorType": 4
+        },
+        "feet": {
+          "armorType": 4
+        },
+        "finger1": {},
+        "trinket1": {},
+        "main_hand": {
+          "weaponTypes": [
+            1,
+            4,
+            9,
+            6
+          ],
+          "handTypes": [
+            1,
+            2,
+            4
+          ]
+        },
+        "off_hand": {
+          "weaponTypes": [
+            7
+          ],
+          "handTypes": [
+            3
+          ]
+        },
+        "ranged": {
+          "rangedTypes": [
+            7
+          ]
+        }
       }
     },
     "paladin-holy": {
@@ -103,22 +178,189 @@
       "excludeIds": [],
       "includeIds": [],
       "slots": {
-        "head":     { "armorType": 4 },
-        "neck":     { },
-        "shoulder": { "armorType": 4 },
-        "back":     { },
-        "chest":    { "armorType": 4 },
-        "wrist":    { "armorType": 4 },
-        "hands":    { "armorType": 4 },
-        "waist":    { "armorType": 4 },
-        "legs":     { "armorType": 4 },
-        "feet":     { "armorType": 4 },
-        "finger1":  { },
-        "trinket1": { },
-        "main_hand": { "weaponTypes": [4, 9], "handTypes": [1, 2] },
-        "off_hand":  { "weaponTypes": [7], "handTypes": [3] },
-        "ranged":    { "rangedTypes": [7] }
+        "head": {
+          "armorType": 4
+        },
+        "neck": {},
+        "shoulder": {
+          "armorType": 4
+        },
+        "back": {},
+        "chest": {
+          "armorType": 4
+        },
+        "wrist": {
+          "armorType": 4
+        },
+        "hands": {
+          "armorType": 4
+        },
+        "waist": {
+          "armorType": 4
+        },
+        "legs": {
+          "armorType": 4
+        },
+        "feet": {
+          "armorType": 4
+        },
+        "finger1": {},
+        "trinket1": {},
+        "main_hand": {
+          "weaponTypes": [
+            4,
+            9
+          ],
+          "handTypes": [
+            1,
+            2
+          ]
+        },
+        "off_hand": {
+          "weaponTypes": [
+            7
+          ],
+          "handTypes": [
+            3
+          ]
+        },
+        "ranged": {
+          "rangedTypes": [
+            7
+          ]
+        }
       }
+    },
+    "paladin-melee-raid": {
+      "classId": 2,
+      "qualityMin": 2,
+      "ilvlMin": 50,
+      "maxPerSlot": 14,
+      "excludeZoneNamePattern": "Blackwing Lair|Zul'Gurub|Ahn'Qiraj|Naxxramas",
+      "excludeIds": [],
+      "includeIds": [],
+      "slots": {
+        "head": {
+          "armorType": 4
+        },
+        "neck": {},
+        "shoulder": {
+          "armorType": 4
+        },
+        "back": {},
+        "chest": {
+          "armorType": 4
+        },
+        "wrist": {
+          "armorType": 4
+        },
+        "hands": {
+          "armorType": 4
+        },
+        "waist": {
+          "armorType": 4
+        },
+        "legs": {
+          "armorType": 4
+        },
+        "feet": {
+          "armorType": 4
+        },
+        "finger1": {},
+        "trinket1": {},
+        "main_hand": {
+          "weaponTypes": [
+            1,
+            4,
+            9,
+            6
+          ],
+          "handTypes": [
+            1,
+            2,
+            4
+          ]
+        },
+        "off_hand": {
+          "weaponTypes": [
+            7
+          ],
+          "handTypes": [
+            3
+          ]
+        },
+        "ranged": {
+          "rangedTypes": [
+            7
+          ]
+        }
+      },
+      "includeRaid": true,
+      "phaseMax": 2
+    },
+    "paladin-holy-raid": {
+      "classId": 2,
+      "qualityMin": 2,
+      "ilvlMin": 50,
+      "maxPerSlot": 14,
+      "excludeZoneNamePattern": "Blackwing Lair|Zul'Gurub|Ahn'Qiraj|Naxxramas",
+      "excludeIds": [],
+      "includeIds": [],
+      "slots": {
+        "head": {
+          "armorType": 4
+        },
+        "neck": {},
+        "shoulder": {
+          "armorType": 4
+        },
+        "back": {},
+        "chest": {
+          "armorType": 4
+        },
+        "wrist": {
+          "armorType": 4
+        },
+        "hands": {
+          "armorType": 4
+        },
+        "waist": {
+          "armorType": 4
+        },
+        "legs": {
+          "armorType": 4
+        },
+        "feet": {
+          "armorType": 4
+        },
+        "finger1": {},
+        "trinket1": {},
+        "main_hand": {
+          "weaponTypes": [
+            4,
+            9
+          ],
+          "handTypes": [
+            1,
+            2
+          ]
+        },
+        "off_hand": {
+          "weaponTypes": [
+            7
+          ],
+          "handTypes": [
+            3
+          ]
+        },
+        "ranged": {
+          "rangedTypes": [
+            7
+          ]
+        }
+      },
+      "includeRaid": true,
+      "phaseMax": 2
     }
   }
 }

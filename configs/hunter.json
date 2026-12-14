@@ -1,9 +1,10 @@
 {
   "class": "hunter",
-  "className": {"ru": "Охотник", "en": "Hunter"},
-
+  "className": {
+    "ru": "Охотник",
+    "en": "Hunter"
+  },
   "_comment": "Охотник: пять готовых билдов из репозитория симулятора (ui/specs/hunter/dps/builds/*.siml) — BM, MM, SV, SV weave и SV melee. Каждый билд = свой .siml-пресет симулятора (таланты, питомец, расходники), свои настройки дистанции и своя база снаряжения; пул предметов задаётся отдельно. Текст пресета не перепечатывается: tools/run_sims.py собирает его из defaults.siml + файла билда при каждом прогоне.",
-
   "builds": [
     {
       "id": "hunter-bm",
@@ -12,9 +13,18 @@
       "presetBuild": "builds/bm.siml",
       "baseGear": "gear_sets/prebis_turret.gear.siml",
       "apls": "apls/turret_hawk.apl.siml",
-      "title": { "ru": "BM (пет)", "en": "BM (pet)" },
-      "buildName": { "ru": "Beast Mastery", "en": "Beast Mastery" },
-      "rotation": { "ru": "Ротация симулятора: turret с ястребом", "en": "the sim's turret rotation with the hawk" },
+      "title": {
+        "ru": "BM (пет)",
+        "en": "BM (pet)"
+      },
+      "buildName": {
+        "ru": "Beast Mastery",
+        "en": "Beast Mastery"
+      },
+      "rotation": {
+        "ru": "Ротация симулятора: turret с ястребом",
+        "en": "the sim's turret rotation with the hawk"
+      },
       "pool": "hunter-dps",
       "twoHandExpected": true,
       "playerOverrides": {}
@@ -26,9 +36,18 @@
       "presetBuild": "builds/mm.siml",
       "baseGear": "gear_sets/prebis_turret.gear.siml",
       "apls": "apls/turret.apl.siml",
-      "title": { "ru": "MM (без пета)", "en": "MM (no pet)" },
-      "buildName": { "ru": "Marksmanship", "en": "Marksmanship" },
-      "rotation": { "ru": "Ротация симулятора: turret", "en": "the sim's turret rotation" },
+      "title": {
+        "ru": "MM (без пета)",
+        "en": "MM (no pet)"
+      },
+      "buildName": {
+        "ru": "Marksmanship",
+        "en": "Marksmanship"
+      },
+      "rotation": {
+        "ru": "Ротация симулятора: turret",
+        "en": "the sim's turret rotation"
+      },
       "pool": "hunter-dps",
       "twoHandExpected": true,
       "playerOverrides": {}
@@ -40,9 +59,18 @@
       "presetBuild": "builds/sv.siml",
       "baseGear": "gear_sets/prebis_turret.gear.siml",
       "apls": "apls/turret.apl.siml",
-      "title": { "ru": "SV (turret)", "en": "SV (turret)" },
-      "buildName": { "ru": "Survival", "en": "Survival" },
-      "rotation": { "ru": "Ротация симулятора: turret", "en": "the sim's turret rotation" },
+      "title": {
+        "ru": "SV (turret)",
+        "en": "SV (turret)"
+      },
+      "buildName": {
+        "ru": "Survival",
+        "en": "Survival"
+      },
+      "rotation": {
+        "ru": "Ротация симулятора: turret",
+        "en": "the sim's turret rotation"
+      },
       "pool": "hunter-dps",
       "twoHandExpected": true,
       "playerOverrides": {}
@@ -54,9 +82,18 @@
       "presetBuild": "builds/sv_weave.siml",
       "baseGear": "gear_sets/prebis_weave.gear.siml",
       "apls": "apls/default.apl.siml",
-      "title": { "ru": "SV weave", "en": "SV weave" },
-      "buildName": { "ru": "Survival (weave)", "en": "Survival (weave)" },
-      "rotation": { "ru": "Ротация симулятора: weave", "en": "the sim's weave rotation" },
+      "title": {
+        "ru": "SV weave",
+        "en": "SV weave"
+      },
+      "buildName": {
+        "ru": "Survival (weave)",
+        "en": "Survival (weave)"
+      },
+      "rotation": {
+        "ru": "Ротация симулятора: weave",
+        "en": "the sim's weave rotation"
+      },
       "pool": "hunter-dps",
       "twoHandExpected": true,
       "playerOverrides": {}
@@ -68,15 +105,23 @@
       "presetBuild": "builds/sv_melee.siml",
       "baseGear": "gear_sets/prebis_melee.gear.siml",
       "apls": "apls/melee.apl.siml",
-      "title": { "ru": "SV melee", "en": "SV melee" },
-      "buildName": { "ru": "Survival (melee)", "en": "Survival (melee)" },
-      "rotation": { "ru": "Ротация симулятора: melee", "en": "the sim's melee rotation" },
+      "title": {
+        "ru": "SV melee",
+        "en": "SV melee"
+      },
+      "buildName": {
+        "ru": "Survival (melee)",
+        "en": "Survival (melee)"
+      },
+      "rotation": {
+        "ru": "Ротация симулятора: melee",
+        "en": "the sim's melee rotation"
+      },
       "pool": "hunter-melee",
       "twoHandExpected": false,
       "playerOverrides": {}
     }
   ],
-
   "pools": {
     "hunter-dps": {
       "classId": 3,
@@ -87,20 +132,52 @@
       "excludeIds": [],
       "includeIds": [],
       "slots": {
-        "head":     { "armorType": 3 },
-        "neck":     { },
-        "shoulder": { "armorType": 3 },
-        "back":     { },
-        "chest":    { "armorType": 3 },
-        "wrist":    { "armorType": 3 },
-        "hands":    { "armorType": 3 },
-        "waist":    { "armorType": 3 },
-        "legs":     { "armorType": 3 },
-        "feet":     { "armorType": 3 },
-        "finger1":  { },
-        "trinket1": { },
-        "main_hand": { "weaponTypes": [1, 6, 8, 9], "handTypes": [4] },
-        "ranged":    { "rangedTypes": [1, 2, 3] }
+        "head": {
+          "armorType": 3
+        },
+        "neck": {},
+        "shoulder": {
+          "armorType": 3
+        },
+        "back": {},
+        "chest": {
+          "armorType": 3
+        },
+        "wrist": {
+          "armorType": 3
+        },
+        "hands": {
+          "armorType": 3
+        },
+        "waist": {
+          "armorType": 3
+        },
+        "legs": {
+          "armorType": 3
+        },
+        "feet": {
+          "armorType": 3
+        },
+        "finger1": {},
+        "trinket1": {},
+        "main_hand": {
+          "weaponTypes": [
+            1,
+            6,
+            8,
+            9
+          ],
+          "handTypes": [
+            4
+          ]
+        },
+        "ranged": {
+          "rangedTypes": [
+            1,
+            2,
+            3
+          ]
+        }
       }
     },
     "hunter-melee": {
@@ -112,22 +189,203 @@
       "excludeIds": [],
       "includeIds": [],
       "slots": {
-        "head":     { "armorType": 3 },
-        "neck":     { },
-        "shoulder": { "armorType": 3 },
-        "back":     { },
-        "chest":    { "armorType": 3 },
-        "wrist":    { "armorType": 3 },
-        "hands":    { "armorType": 3 },
-        "waist":    { "armorType": 3 },
-        "legs":     { "armorType": 3 },
-        "feet":     { "armorType": 3 },
-        "finger1":  { },
-        "trinket1": { },
-        "main_hand": { "weaponTypes": [1, 2, 3, 4, 9], "handTypes": [1, 2] },
-        "off_hand":  { "weaponTypes": [1, 2, 3, 4, 9], "handTypes": [1, 2, 3] },
-        "ranged":    { "rangedTypes": [1, 2, 3] }
+        "head": {
+          "armorType": 3
+        },
+        "neck": {},
+        "shoulder": {
+          "armorType": 3
+        },
+        "back": {},
+        "chest": {
+          "armorType": 3
+        },
+        "wrist": {
+          "armorType": 3
+        },
+        "hands": {
+          "armorType": 3
+        },
+        "waist": {
+          "armorType": 3
+        },
+        "legs": {
+          "armorType": 3
+        },
+        "feet": {
+          "armorType": 3
+        },
+        "finger1": {},
+        "trinket1": {},
+        "main_hand": {
+          "weaponTypes": [
+            1,
+            2,
+            3,
+            4,
+            9
+          ],
+          "handTypes": [
+            1,
+            2
+          ]
+        },
+        "off_hand": {
+          "weaponTypes": [
+            1,
+            2,
+            3,
+            4,
+            9
+          ],
+          "handTypes": [
+            1,
+            2,
+            3
+          ]
+        },
+        "ranged": {
+          "rangedTypes": [
+            1,
+            2,
+            3
+          ]
+        }
       }
+    },
+    "hunter-dps-raid": {
+      "classId": 3,
+      "qualityMin": 2,
+      "ilvlMin": 50,
+      "maxPerSlot": 14,
+      "excludeZoneNamePattern": "Blackwing Lair|Zul'Gurub|Ahn'Qiraj|Naxxramas",
+      "excludeIds": [],
+      "includeIds": [],
+      "slots": {
+        "head": {
+          "armorType": 3
+        },
+        "neck": {},
+        "shoulder": {
+          "armorType": 3
+        },
+        "back": {},
+        "chest": {
+          "armorType": 3
+        },
+        "wrist": {
+          "armorType": 3
+        },
+        "hands": {
+          "armorType": 3
+        },
+        "waist": {
+          "armorType": 3
+        },
+        "legs": {
+          "armorType": 3
+        },
+        "feet": {
+          "armorType": 3
+        },
+        "finger1": {},
+        "trinket1": {},
+        "main_hand": {
+          "weaponTypes": [
+            1,
+            6,
+            8,
+            9
+          ],
+          "handTypes": [
+            4
+          ]
+        },
+        "ranged": {
+          "rangedTypes": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "includeRaid": true,
+      "phaseMax": 2
+    },
+    "hunter-melee-raid": {
+      "classId": 3,
+      "qualityMin": 2,
+      "ilvlMin": 50,
+      "maxPerSlot": 14,
+      "excludeZoneNamePattern": "Blackwing Lair|Zul'Gurub|Ahn'Qiraj|Naxxramas",
+      "excludeIds": [],
+      "includeIds": [],
+      "slots": {
+        "head": {
+          "armorType": 3
+        },
+        "neck": {},
+        "shoulder": {
+          "armorType": 3
+        },
+        "back": {},
+        "chest": {
+          "armorType": 3
+        },
+        "wrist": {
+          "armorType": 3
+        },
+        "hands": {
+          "armorType": 3
+        },
+        "waist": {
+          "armorType": 3
+        },
+        "legs": {
+          "armorType": 3
+        },
+        "feet": {
+          "armorType": 3
+        },
+        "finger1": {},
+        "trinket1": {},
+        "main_hand": {
+          "weaponTypes": [
+            1,
+            2,
+            3,
+            4,
+            9
+          ],
+          "handTypes": [
+            1,
+            2
+          ]
+        },
+        "off_hand": {
+          "weaponTypes": [
+            1,
+            2,
+            3,
+            4,
+            9
+          ],
+          "handTypes": [
+            1,
+            2,
+            3
+          ]
+        },
+        "ranged": {
+          "rangedTypes": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "includeRaid": true,
+      "phaseMax": 2
     }
   }
 }

@@ -272,6 +272,84 @@
           ]
         }
       }
+    },
+    "mage-dps-raid": {
+      "classId": 8,
+      "qualityMin": 2,
+      "ilvlMin": 50,
+      "maxPerSlot": 14,
+      "excludeZoneNamePattern": "Blackwing Lair|Zul'Gurub|Ahn'Qiraj|Naxxramas",
+      "excludeIds": [],
+      "includeIds": [],
+      "slots": {
+        "head": {
+          "armorType": 1
+        },
+        "neck": {},
+        "shoulder": {
+          "armorType": 1
+        },
+        "back": {
+          "armorType": 1
+        },
+        "chest": {
+          "armorType": 1
+        },
+        "wrist": {
+          "armorType": 1
+        },
+        "hands": {
+          "armorType": 1
+        },
+        "waist": {
+          "armorType": 1
+        },
+        "legs": {
+          "armorType": 1
+        },
+        "feet": {
+          "armorType": 1
+        },
+        "finger1": {},
+        "trinket1": {},
+        "main_hand": {
+          "anyOf": [
+            {
+              "weaponTypes": [
+                2,
+                9
+              ],
+              "handTypes": [
+                1,
+                2
+              ]
+            },
+            {
+              "weaponTypes": [
+                8
+              ],
+              "handTypes": [
+                4
+              ]
+            }
+          ]
+        },
+        "off_hand": {
+          "weaponTypes": [
+            5
+          ],
+          "handTypes": [
+            3
+          ]
+        },
+        "ranged": {
+          "rangedTypes": [
+            5
+          ]
+        }
+      },
+      "includeRaid": true,
+      "phaseMax": 2
     }
   }
 }
