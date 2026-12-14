@@ -32,12 +32,13 @@
     },
     {
       "id": "shaman-enhancement",
-      "mode": "protojson",
+      "mode": "siml",
       "repoFolder": "ui/specs/shaman/enhancement",
-      "buildJson": "builds/default.build.json",
+      "templateFile": "configs/templates/enhancement.siml",
+      "baseGear": "defaults.siml",
       "title": { "ru": "Энх", "en": "Enhancement" },
-      "buildName": { "ru": "Enhancement (тестовый билд)", "en": "Enhancement (the sim testing build)" },
-      "rotation": { "ru": "Стандартная ротация билда (с подменой оружия)", "en": "the build's rotation (with weapon swap)" },
+      "buildName": { "ru": "Enhancement (стандартный билд)", "en": "Enhancement (the standard build)" },
+      "rotation": { "ru": "Стандартная ротация симулятора", "en": "the sim's default rotation" },
       "metric": "dps",
       "pool": "shaman-melee",
       "playerOverrides": {}

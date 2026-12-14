@@ -40,7 +40,7 @@
       "specOptions": { "balanceDruid": { "options": { "classOptions": { "innervateTarget": { } } } } },
       "consumables": {
         "flask": "Flask of Supreme Power", "food": "Lobster Stew", "conjured": "Demonic Rune",
-        "mhImbue": "Brilliant Wizard Oil", "resourcePot": "Major Mana Potion",
+        "mhImbue": "Wizard Oil", "resourcePot": "Major Mana Potion",
         "elixirs": ["Greater Arcane Elixir", "Elixir of Nature Power", "Elixir of the Owl", "Greater Mageblood Elixir"]
       },
       "raidBuffs": { "arcaneIntellect": true, "markOfTheWild": true, "powerWordFortitude": true, "prayerOfSpirit": true },

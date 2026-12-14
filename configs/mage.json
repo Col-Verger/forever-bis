@@ -30,10 +30,10 @@
         "Greater Arcane Elixir",
         "Elixir of the Sages",
         "Elixir of the Whale",
-        "Mageblood Elixir"
+        "Greater Mageblood Elixir"
       ],
       "food": "Nightfin Soup",
-      "mhImbue": "Brilliant Wizard Oil",
+      "mhImbue": "Wizard Oil",
       "mhWeaponImbue": "Scroll of Imbue Precision",
       "resourcePot": "Major Mana Potion"
     },

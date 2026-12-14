@@ -40,7 +40,7 @@
       "specOptions": { "dpsPriest": { "options": { "classOptions": { "armor": "InnerFire", "preShadowform": true } } } },
       "consumables": {
         "flask": "Flask of Supreme Power", "food": "Nightfin Soup", "conjured": "Demonic Rune",
-        "mhImbue": "Brilliant Wizard Oil", "offensivePot": "Major Spellblasting Potion", "resourcePot": "Major Mana Potion",
+        "mhImbue": "Wizard Oil", "offensivePot": "Major Spellblasting Potion", "resourcePot": "Major Mana Potion",
         "elixirs": ["Elixir of Shadow Power", "Greater Arcane Elixir", "Elixir of Cunning", "Elixir of the Owl", "Elixir of Sages", "Greater Mageblood Elixir"]
       },
       "raidBuffs": { "arcaneIntellect": true, "markOfTheWild": true, "powerWordFortitude": true, "prayerOfSpirit": true, "moonkinAura": true },
