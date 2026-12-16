@@ -3,10 +3,10 @@
  "budget": "max",
  "phase": "raid",
  "metric": "dps",
- "value": 579.3,
- "margin": 0.52,
- "hps": 18.3,
- "threat": 1757.2,
+ "value": 617.3,
+ "margin": 0.51,
+ "hps": 20.3,
+ "threat": 1849.6,
  "title": {
   "ru": "Прот (танк)",
   "en": "Protection (tank)"
@@ -24,7 +24,7 @@
  "seed": 20261120,
  "searchIterations": 2500,
  "warnings": [],
- "simmedAt": "2026-12-14T06:07Z",
- "simCommit": "132f15d",
- "simLink": "https://www.wowsims.com/forever/paladin/protection/#eNrElNFLFHsUx/f8Znb2zPHKrsNe797fw73r3ntl73LXOzPLgPoyky8FggzWH6Bh1kIPkj7Zy1oIUqllImixmWsQi2VIPWQFUUgqBBISGIS6FPkQ9SBEPUTxm2mLwkehw3D4zvf8Pl/mzMBQFCECMYhDEo5AF+QAJgE0FgM+EEQ5wngnyfjqSphkfDEMJOPmSBXJeDon+oanzw+Kvv4xQjKOrnj9pHDufBJ65obQQ6+FXhsTCRe86Uy/0IseVbgFiYbIYjb59qj+7mD9xXPgDk7BBChj+2faH7pFiBWvwlB2sxAuFcLrhfDLQrg/+6YQPpPdguFsE/o7ODDP/tQtXVy6mdatjG4aumkamYxuWBkjbenmIpNXmFRiJUZRQq6QjDeXIIGkkJw29W76jVQeomAyiPfcBBGSkjbq6ywxII6kJBVczUNCpRAF00ad1a3JnDUGNOJ+2mweNJPrVJv6G2VNLcIXk/86xzRkmjoVKjvSvBzwmJETrpbhBv2j/UXVqShKmjrvcY8uAQ8+YAwlUp8pZUc8RUgozULYCVvI/4gt5H0MhdJ+4f4qQbxbAK2O/0dx/gdVJipILaE4frvPpco5IO9zt2gsEvTOyzi7/I2WcWS1Wavg/vtCfO5+vVFw2Y1JW6zjPYM+KeBV1Dkl/a96Ur/sVE2Mi1qzY0pNxqtt+9/j0et7N3tHbcMnVuw5kIlRIDEp+WCu06kqp/3uJyzZNZ1ePbXNDywWitup+yzwU6rH2d285p3zaq99508/tvbs9iYNXm+ddsrJTht0Fbeht6K1PdsRP9B+7PChngGAcfDHG3YK8WxLLPdkVW1kEWiqLv9TdKgHB/aBC23QBZ8HAAp+sEQ="
+ "simmedAt": "2026-12-16T02:16Z",
+ "simCommit": "c34903c",
+ "simLink": "https://www.wowsims.com/forever/paladin/protection/#eNrEVN9LFG0U3vPOu7Nnjp/sOuznt99cfN+6lWxLazOzDKg3M3lTIMhg/QEaZi10IemV3WghSGQ/TCQlNnMNYjENqYusKApJjUBCAoMolyKv6kKIushi3mmLwkuhh+HwzHPO8/Ce9+KlKEIEYhCHJByBDugBGANQWQy0/iDyCNPaieO7q2Hi+ORrhDhuiDol6htRLwxUEMe+DY9fFMrQSU+5I/jkDY8PiZmVYSCO90V3ss/j81+8mfwtSNRF5rPJD0f1jwdrL50Hd2AcRkEe3j/Z+sgtQKxwDc5kV/PhYj78Kh9+mw/3Zd/nw6eza3A224D+Dg7Msv91S/c+3UzrVkY3Dd00jUxGN6yMkbZ0c57xJSYVWZFRlFCTiePNBUggycTTpt5J/5CihSiYDOI9N0GEJKeN2hrLa5CGJCdlXM5BQqEQBdNGjdWpco3VB1TS/LTpHKimplN1ajtyVSnAd1H7e4apyFRlPFRSpFkeEJ7BE66a0QzaoW6jylQUJVWZFb7Hl0ELPmQMJVJeyCXFO0XIY6qFsJltLve7bS7n29Bj6l+av0oQ7+ZBrdF2UVz7j8oTZaQU0Ru/3etS+QwQcVwdbFJZJCjmOU4v/nRzHFxuVMs0/74QX7o/fmRcdGPSGmv7xKBXCghEnVPSbkVQ/YpTMTriYcWOyVUZgXV75/Ho1N7V7iHb8B1L9gxwYhRIjEm+safdqSil/esnLNhV7QLPbfMzi4XiduoBC/wRdDlbm9e4eV719V/0iafWnq3epE7U5gmnlOy0QEdhHbrLmluzbfEDrccOH+rqBxgBv/3aTiGea4r1PFtW6lkEGipLb4oOteDAPnChBTrg2wAJH7Hq"
 }

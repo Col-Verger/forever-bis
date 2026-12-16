@@ -3,10 +3,10 @@
  "budget": "max",
  "phase": "raid",
  "metric": "dps",
- "value": 860.14,
- "margin": 0.74,
+ "value": 889.59,
+ "margin": 0.81,
  "hps": 0,
- "threat": 746.6,
+ "threat": 764.6,
  "title": {
   "ru": "Аркейн",
   "en": "Arcane"
@@ -24,7 +24,7 @@
  "seed": 20261120,
  "searchIterations": 2500,
  "warnings": [],
- "simmedAt": "2026-12-14T06:40Z",
- "simCommit": "5d7df50",
- "simLink": "https://www.wowsims.com/forever/mage/dps/#eNrEUN1LFG8U3vPOuHPmLPtzHP39eH+vIeOWaRsLs7tNYF7sKEQfWop0LU1+seBHiER0ESZFgWBCEbhXsXpR9kHsnf4F24Ug0selsiQEbeQmoTdpzO7qKkTdBD1XzznveZ73nId8CBpwMOAJgO7lzIDrIDJliBqKm6TgZtbP1ytJwZUdjSdsknEr6ycZJ8YqyIvpIb72DymYy/p5rokU/Jr185UmknHtPpCC33bVG1k/f95CMj5a0kjCHYdkfLzt0qlBUvDLS+DTNin47A7wz65++bsWMLR0vOHTQMdkEuaAJuN349mZ8rWZ8lewvamtwu14ixeBgwkLrMa0zIhpRSLRsBmOhsNWNByyLNM0zWjINKNpJi8xX4ZlJLJIEWUkabmBQDDF6lHSq1OMI+hqgnlJxvGtDqEmlF3qJZlYKEwnCV2O87m23+rmc217uiNF3fhWR4Cn2L8o7RcUp/TDopYqguUo6+yKRyhURlLYrMuAj9TT14a7ndH48JBuiBoSgpMvBUgyLs5zDqQmoWh2yqP/J6oOvLqH4od2PSCMfYORykIEONFVWk4nUeKqKAy8b99rP3zbyqVgEvYvdE6coUO6IH/AR2oqb7+QvkDqslxMIVJfSo2qx4GThA+6hHupt3RpY2Odfl6cpePiWMFqT18ok7Bblj75hddH1rPOem5JnjxO2AnJN+j094ackW5nqDdvRgwhsMRUj4uxPrsiTzxV9v+JaRevY7V9ebyLRZ4yrhix4Dp4/gpG7T/r1/pzv6MvDvRnF63mxjzrnLWbi037Mlyd24Abvk4n3mNcckb6e0fvAUwXk1mNBRGnLvKx5Tdqi2xAA/wYAN/3xkc="
+ "simmedAt": "2026-12-16T02:06Z",
+ "simCommit": "c34903c",
+ "simLink": "https://www.wowsims.com/forever/mage/dps/#eNrEUE1IVG0UnvPe69xzzzCfd65+H+/3+iHX+TJtYuDemW5gLuYqRD9airSWbv4x4E+IRLTJrCgITaiNs4rRRdkPMTvdB7YQRPpZKpYQNJGThG7SmB8dhahN0LN6znnP87znPORD0ICDAQ8BdC9nBlwG8a4EUUNxlRTcSPv5WhkpuLSt8YRDMm6m/STj6GiAFBwdDvDVv0jBTNrPM/Wk4Je0ny/Vk4yrd4EU/LojX0/7+ZNGkvHF9QBJuO2SjA+2NJJwvI8U/PwM+IRDCj6+CfxTVr/4TQsa2ly89mNv61gSpoHG4rfi6cnS1cnS57C1oS3DjXijF4GDCbOs0rTNiGlHIlHLtKKWZUetsG2bpmlGw6YZnWPyAvOtsBWJbFJECUlapjcYSrEalPSKFOMIuppgXpJxZLNVqAllh3pJJha26ChhluNMpvmXuplM867uQEE3stka5Cn2N0p7BYUp/X9RRYFQKco6u+ARCpWQZJnVK+Aj9filgQ53KD7QrxuikoTg5EsBkozzM5wDqUkomB3z6P+I8n2v2UPxfYseFMaewUhZPgK8015cTidR5KrID7xt2W3ff93EpVAS9i50Spyg/3RB/qCP1FTOfnbuDKmLciGFSE0xNaoYAU4S3msX2Uu9xUvr6qr10+IkHRaH8la7+nyZhJ2y+MlPvD6wzjXWeU3y5HDESUi+PrenK+wOdrj9XTkzYgjBBaZ6shjudgI54il3/k1MZPEyVtWdw5tY5BHjihELrYHnj2DI+b1+TT/2O/h0X39q3m6oy7G2Kaeh0HTOw8Xpdbjia3PjncY5d7Cna+g2wEQhmeVYCHH8LB9efKU2ygbUwvcBAGR3xiQ="
 }

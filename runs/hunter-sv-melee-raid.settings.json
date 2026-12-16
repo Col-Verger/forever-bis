@@ -34,14 +34,14 @@
      "enchant": 2543
     },
     {
-     "id": 278271,
+     "id": 279498,
      "enchant": 904
     },
     {
      "id": 280897
     },
     {
-     "id": 13340,
+     "id": 278446,
      "enchant": 7667
     },
     {
@@ -49,7 +49,7 @@
      "enchant": 1891
     },
     {
-     "id": 18375,
+     "id": 278499,
      "enchant": 7656
     },
     {
@@ -60,18 +60,18 @@
      "id": 272397
     },
     {
-     "id": 22673,
+     "id": 278436,
      "enchant": 2543
     },
     {
-     "id": 226881,
+     "id": 280894,
      "enchant": 911
     },
     {
-     "id": 272408
+     "id": 280212
     },
     {
-     "id": 19325
+     "id": 278945
     },
     {
      "id": 22321
@@ -80,8 +80,7 @@
      "id": 260205
     },
     {
-     "id": 272597,
-     "enchant": 1900
+     "id": 17068
     },
     {
      "id": 18392,
@@ -126,7 +125,8 @@
      "ammo": "ThoriumHeadedArrow",
      "petType": "Raptor",
      "petUptime": 1,
-     "petAttackSpeed": "FasterAttackII"
+     "petAttackSpeed": "FasterAttackII",
+     "missedWeaves": 0.1
     }
    }
   },
