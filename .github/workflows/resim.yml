@@ -13,7 +13,7 @@ on:
   # the watchdog; the pre-raid sets change rarely, so Monday is enough.
   schedule:
     - cron: '17 4 * * 1'
-    - cron: '17 5 * * 2-7'
+    - cron: '17 5 * * *'
   workflow_dispatch:
     inputs:
       phase:
