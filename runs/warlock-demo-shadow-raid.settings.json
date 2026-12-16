@@ -28,7 +28,7 @@
     },
     {
      "id": 278236,
-     "enchant": 8492,
+     "enchant": 0,
      "randomSuffix": 0
     },
     {
@@ -38,11 +38,11 @@
     },
     {
      "id": 278971,
-     "enchant": 8492,
+     "enchant": 0,
      "randomSuffix": 0
     },
     {
-     "id": 18405,
+     "id": 278659,
      "enchant": 0,
      "randomSuffix": 0
     },
@@ -77,12 +77,12 @@
      "randomSuffix": 0
     },
     {
-     "id": 22383,
-     "enchant": 8217,
+     "id": 278221,
+     "enchant": 0,
      "randomSuffix": 0
     },
     {
-     "id": 17067,
+     "id": 13353,
      "enchant": 0,
      "randomSuffix": 0
     },

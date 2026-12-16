@@ -1,12 +1,12 @@
 {
  "status": "ok",
- "budget": "max",
- "phase": "raid",
+ "budget": "raid",
+ "phase": "preraid",
  "metric": "dps",
- "value": 950.23,
- "margin": 1.07,
+ "value": 944.95,
+ "margin": 1.06,
  "hps": 0,
- "threat": 876.0,
+ "threat": 871.0,
  "title": {
   "ru": "Фрост",
   "en": "Frost"
@@ -24,7 +24,7 @@
  "seed": 20261120,
  "searchIterations": 2500,
  "warnings": [],
- "simmedAt": "2026-12-16T01:56Z",
- "simCommit": "c34903c",
- "simLink": "https://www.wowsims.com/forever/mage/dps/#eNrEUU1oHGUYnveb2Zl333W7s1/S9Nsv/kzGpIaBLTO7jGFbYTfBnqpuKT2LW7IpC7GRJofiqVpBT1EQwS54sJuDrgp1D6K5CJFARApBRKEXy0LB4qLZBIkXo8zPGiIhFwXfyzw8PO8z7/N8lEIwQYAFHwBwXTALroH8ykA0UV4jA3d7abE1RAb++KcpmhXS8PdemjTc+8MkHTeuiI9nyMB+Ly36Z8jA7V5atAzS8P6bQAb+Ntje6aUDpYbLPZM0XL+RJQ0/2wzwlzeypONtQ/xyhhTScOUdsC1zozH58/z55VvQBlpuvN7otTL3W5nbsLdr3oPXGjM6ggAXVtlowS0WXD/v512/6Luu63lewSsWvYLvbTBtk6W67E6CniZDJkg1+/N2qcOeRJU7HfYEAs912AgCxyZLkIrrVYntv1HTCNCDutRJI5b3Bi74oP5vXM7GLutV+3SHTSHwyQ6bQPUol3hXJsmghHvK9RfJjm3ez9gnOmwYVY53jYgYyPnjcoxM5xhqnF1SItaf6MJDRM/WrtSsiwsL84s8KzOU6gCShu+tCgGnFf6wlOGeztUuKMFvCIpdSJA6XT3LLfkoHXeGUOfYDjj8tBpJpoIPfl7jJ+U4jTo5BH5sDVKkYusSZ2ZCQKTzZbTFXXmKxrlNI84wAk+ugR4dEck8wm3YLwB//eEcH5OPhWqNJ1dD9Ud75+P74qfhSTnoV6jO1IGoJDF0+qL/DH9Ejr4KglR8+3mZdTKohx0ZlCC1VJpw3oUobFChcEZQ56m1/Y7iAwc5xqV9hGhwe6DK8ROHd+cPujsuh4ju6kYYRsA/U31T/YnNbrHZV1QlnKcqTZVerF2u5+euLiwu3YLwlRHsTZZUgrk+V8mGQBmu5Jo3g/m6PDYXzvflwodMGFbZ2QLlf5mlyn/rd+5wv5OfHOBX7vjTpRBdWKlMx2TlBXipvQMvpy7UGrPWxdrVy/WlNwBuxs3cKzuIbz0nrn/7XXJGs2AS/hoAlZDZxQ=="
+ "simmedAt": "2026-12-16T16:07Z",
+ "simCommit": "30719d8",
+ "simLink": "https://www.wowsims.com/forever/mage/dps/#eNrEUV1oW2UYPu93Ts5588YsJ1+77stXf06P7SwHMs5JOJZsQtLirqZmjF2LGU1HoFpZC4pXnRX0ximI4AJeuPRCo4LmQrReCIHCRAZFRGE3joDgMGjj0HljK+cnlkrpjYLvRfLy8DzPeZ/noxSCCQIseBeA64JZ8DzIroFoonyODLzbT4vtETLw+11TNCuk4R/9NGm486dJGr66miUDB/20GJwiAz9fy4qWQRr+3k+Tgb8NtXf6afHBHGm4uZYlDXu7gfaTreD3i7XA4bXLWfHzKVJIw/U3wbbM643pnxbPXrkGbaArjZcb/Vbmh1bmI9i5a96ClxpzOoIAFzbYeMEtFlw/7+ddv+i7rut5XsErFr2C711n2hZL9diNBD1KhkyQag4W7VKHPYwqdzrsIQSe67AxBI5NliAVN6sS239vTSPYbtelThqxvDd0wdv1f+NyOnbZrNonO2wGgU932BSqh7nEWpkkgxLuCddfJju2eSdjH+uwUVQ53jQiYEjnD8oJMp0jqHF2QYlQf6oH9xA9XnumZp1fWlpc5lmZoVQHkDR8e0MIOKnwe6UMdTpXe6AEnyEo9iBB6mz1NLfk/XTUGUGdYzvA8ONqRJkJ/vDTGj8uJ2ncySHwI11IkYqtC5yZCQERz5eRirvyBE1ym8acUQSe7IIeHRHRPMJfYa8A/OW7M3xCPhCyNZ7cCNnv75yN74ufhiflsF+hOjP7opLE0OmzwWP8Pjn+IghS8Y0nZdbJoB52ZFCC1FJpynkLorBBhcIZQ52nunsdxQcOc0xK+xDS8PaAlePHDu7OH3Z3VI4Q3dSNMIyAf6b6qvojm99m85dVJZxHKk2Vnq5drOcXLi0tr1yD8JUR7C2WVIJZXahkw0UZreSaV4P5sjyxEM635cJ7TBhW2dkG5X+Zlcp/63fmYL/jH+7D12/4s6VwO7demY3BylPwbPsOvJA6V2vMW+drly7WV14BuBo3c6vsIL7+hFj9+pvknGbBNPw1ACur2VM="
 }

@@ -1,9 +1,9 @@
 {
  "builds": [
   {
-   "id": "shaman-enhancement-raid",
+   "id": "priest-smite-raid",
    "status": "ok",
-   "value": 1054.44,
+   "value": 468.06,
    "metric": "dps"
   }
  ]
