@@ -13,6 +13,7 @@ on:
   # the watchdog; the pre-raid sets change rarely, so Monday is enough.
   schedule:
     - cron: '17 4 * * 1'
+    - cron: '17 5 * * 2-7'
   workflow_dispatch:
     inputs:
       phase:
@@ -62,6 +63,7 @@ jobs:
           ONLY_CLASS: ${{ inputs.only_class }}
           ONLY_BUILD: ${{ inputs.only_build }}
           BUDGET: ${{ inputs.budget }}
+          PHASE: ${{ github.event_name == 'schedule' && (github.event.schedule == '17 4 * * 1' && 'preraid' || 'raid') || inputs.phase || 'raid' }}
         run: |
           python - <<'EOF' >> "$GITHUB_OUTPUT"
           import glob, json, os
@@ -70,7 +72,10 @@ jobs:
           # known-heavy builds first so they do not start in the last wave.
           order = ['warlock', 'hunter', 'paladin', 'rogue', 'warrior',
                    'druid', 'mage', 'priest', 'shaman']
-          budgets = ['max', 'cheap']
+          phase = os.environ.get('PHASE', 'raid').strip() or 'raid'
+          # The raid set is one per build; running it once per budget was two jobs
+          # writing the same files and corrupted them.
+          budgets = ['raid'] if phase == 'raid' else ['max', 'cheap']
           only_class = os.environ.get('ONLY_CLASS', '').strip()
           only_build = os.environ.get('ONLY_BUILD', '').strip()
           budget = os.environ.get('BUDGET', '').strip()
