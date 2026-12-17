@@ -1,12 +1,12 @@
 {
  "status": "ok",
- "budget": "raid",
- "phase": "preraid",
+ "budget": "max",
+ "phase": "raid",
  "metric": "dps",
- "value": 468.06,
- "margin": 0.26,
- "hps": 13.5,
- "threat": 384.9,
+ "value": 467.3,
+ "margin": 0.25,
+ "hps": 13.9,
+ "threat": 384.4,
  "title": {
   "ru": "Смайт",
   "en": "Smite"
@@ -24,7 +24,7 @@
  "seed": 20261120,
  "searchIterations": 2500,
  "warnings": [],
- "simmedAt": "2026-12-17T11:52Z",
- "simCommit": "90ac634",
- "simLink": "https://www.wowsims.com/forever/priest/dps/#eNrsUk1oE18Qn3m7SV4m//5381DcPqWmwWoMhL7dmINekvYkCLUUc7elrQQUShsQPKXWQ7H041RIRLC2h7YgVEWpevOLCgpBRKoXS0AQVCgI6qnKbrSiVgQp6CG/B/OG+eI3w49CHE20MIKziIJZKO8bPGj6ZBfpfHjNJJ2/+OTaOc+OFMKk81HPjhSRdH5ryPULXuVHr2b8bR3p/J4Xr3iRC152edKtHx8ME5DOp9bM6F5zKRd7fVy972ofvYjzaC4cHMstTxuVaePltDE/iyt4JreKN2aN+ISPFhnU8EcQ5drpNhkWO3DNR/C7J2q6ren239Jtq87RwpssknJSTjKlkrZKKqVspexEUqXslK2UUk4iucS0Mgs9Z1BhpzUSFJA+0vjDtmiAfKQl7AERkQ0UjhtcF6wLpBe2VZMMksbP7RHMZMKWzbRLRKkuGqKgEyBfzMenTv7Y5Kgm+TW3QQvn56st/p9b3JxolglqFDspdAU56XzxapuFZMb/536hVRBc3oRJyckf8/PiMxRSWmRE6yjkuFzHsi5Xb7uxrNjOUW6jUAmr5eVJlOvel2SwhH7S+d0PhyVVf2/ZrRxlmHgJ3Ul3srL6ifpv43Q+dLldrnuiQe749S3eBERQVo9+PWtpr1j3Kuse1AAAAPZlzmpQ0v7r68/1DOQTAydy+Z4Fjd1GLl1qaGG0zIIAAFDozYQBAAC2ZOpLRRcP0o29Hp6mnTlmBSLp+Cr+HUHmM5s779DG83Zf+i4+8yjVsh8AADpmMi0AAACQOYp98+/wVKijM9cdOdLZf6wnP4xYRAAAgJV0nPOJNqvw+Emw1W9iBGP4eQCv/aEM"
+ "simmedAt": "2026-12-17T20:00Z",
+ "simCommit": "35cf59a",
+ "simLink": "https://www.wowsims.com/forever/priest/dps/#eNrsUk9oE18Qnnm7SV4mv/5281DcPqWmwWoMhL7dmINekvYkCLUUc7elrQQUShsQPKXWQ7G0Fg+FRARre2gLQlWUqjf/UUEhiEjrxRIQBD0UBPVUZTdaUSuCFPSQ78G8Yb6ZYWb4KMTRRAsjOIMomIXyocGDpk92kc6H10zS+ctPrp317EghTDof9exIEUnnd4Zcv+BlfvRyls+7kYrnP/DYSx67NOHmnxsME5DOJ9fM6F5zMRd7c1y972ofvYxzaM4fHMstTRmVKePVlDE3gyt4JreKt2aM+LiPFhjU8EcQ5drpNhkWO3DDR/C7J2q6ren239Jtq87RwtssknJSTjKlkrZKKqVspexEUqXslK2UUk4iuci0Mgu9YFBhpzUSFJA+0vjjtmiAfKQl7AERkQ0UjhtcF6wLpBe2VZMMksYv7BHMZMKWzbRLRKkuGqKgEyBfzMcnT/5Y5Kgm+ZXboITzi9US/88lLieaZYIaxU4KXUNOOl+43mYhmfH/uV9oFQR3bsKk5OSP+XlxGYWUFhnROgo57qxjWXdWb7uxrNjOUW6jUAmr6eUJlOveFzJYQj/p/P6Hw5Kqv7fsVo4yTLyEbqd7WVn9RP23djofutou1z3RIHf8+hZvAyIoq0e/mbW016x7lXUPagAAAPsyZzUoaf/19ed6BvKJgRO5fM+8xu4il+5oaGG0zIIAAFDozYQBAAC2ZOpLRReP0o29Hp6nnVlmBSLp+Cr+HUHmM5vb79DG/XZf+S4+/STVsh8AADqmMy0AAACQOYp9c+/wVKijM9cdOdLZf6wnP4xYRAAAgJV0nPPxNqvw9Fmw1W9iBGP4eQA/5KD/"
 }

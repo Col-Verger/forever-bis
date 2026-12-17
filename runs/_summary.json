@@ -1,9 +1,9 @@
 {
  "builds": [
   {
-   "id": "druid-balance-raid",
+   "id": "warlock-affwrack-raid",
    "status": "ok",
-   "value": 1003.42,
+   "value": 1126.98,
    "metric": "dps"
   }
  ]
