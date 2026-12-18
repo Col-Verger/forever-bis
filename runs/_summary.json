@@ -1,9 +1,9 @@
 {
  "builds": [
   {
-   "id": "paladin-retribution-raid",
+   "id": "priest-smite-raid",
    "status": "ok",
-   "value": 1026.78,
+   "value": 461.09,
    "metric": "dps"
   }
  ]
