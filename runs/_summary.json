@@ -1,9 +1,9 @@
 {
  "builds": [
   {
-   "id": "warrior-arms-raid",
+   "id": "druid-balance-raid",
    "status": "ok",
-   "value": 1060.4,
+   "value": 993.84,
    "metric": "dps"
   }
  ]
