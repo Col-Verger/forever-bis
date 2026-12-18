@@ -6,8 +6,8 @@
   "equipment": {
    "items": [
     {
-     "id": 12640,
-     "enchant": 2543,
+     "id": 278258,
+     "enchant": 0,
      "randomSuffix": 0
     },
     {
@@ -21,13 +21,13 @@
      "randomSuffix": 0
     },
     {
-     "id": 278412,
+     "id": 18204,
      "enchant": 7667,
      "randomSuffix": 0
     },
     {
      "id": 278452,
-     "enchant": 1891,
+     "enchant": 0,
      "randomSuffix": 0
     },
     {
@@ -36,7 +36,7 @@
      "randomSuffix": 0
     },
     {
-     "id": 278537,
+     "id": 15063,
      "enchant": 8207,
      "randomSuffix": 0
     },
@@ -46,7 +46,7 @@
      "randomSuffix": 0
     },
     {
-     "id": 278486,
+     "id": 15062,
      "enchant": 2543,
      "randomSuffix": 0
     },
@@ -76,12 +76,12 @@
      "randomSuffix": 0
     },
     {
-     "id": 17068,
-     "enchant": 1900,
+     "id": 278218,
+     "enchant": 0,
      "randomSuffix": 0
     },
     {
-     "id": 278220,
+     "id": 276786,
      "enchant": 1900,
      "randomSuffix": 0
     },
@@ -511,6 +511,16 @@
     },
     {
      "action": {
+      "castSpell": {
+       "spellId": {
+        "spellId": 1680,
+        "tag": 14
+       }
+      }
+     }
+    },
+    {
+     "action": {
       "condition": {
        "isExecutePhase": {
         "threshold": "E20"
@@ -519,16 +529,6 @@
       "castSpell": {
        "spellId": {
         "spellId": 20662
-       }
-      }
-     }
-    },
-    {
-     "action": {
-      "castSpell": {
-       "spellId": {
-        "spellId": 1680,
-        "tag": 14
        }
       }
      }

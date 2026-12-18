@@ -1,9 +1,9 @@
 {
  "builds": [
   {
-   "id": "druid-balance-raid",
+   "id": "paladin-retribution-raid",
    "status": "ok",
-   "value": 993.84,
+   "value": 1026.78,
    "metric": "dps"
   }
  ]
