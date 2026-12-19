@@ -1,9 +1,9 @@
 {
  "builds": [
   {
-   "id": "hunter-sv-weave-raid",
+   "id": "hunter-sv-raid",
    "status": "ok",
-   "value": 1082.4,
+   "value": 882.62,
    "metric": "dps"
   }
  ]
