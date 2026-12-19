@@ -1,9 +1,9 @@
 {
  "builds": [
   {
-   "id": "mage-frost-raid",
+   "id": "hunter-sv-weave-raid",
    "status": "ok",
-   "value": 945.42,
+   "value": 1082.4,
    "metric": "dps"
   }
  ]

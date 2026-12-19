@@ -1,12 +1,12 @@
 {
  "status": "ok",
- "budget": "max",
- "phase": "raid",
+ "budget": "raid",
+ "phase": "preraid",
  "metric": "dps",
- "value": 1021.18,
+ "value": 1019.56,
  "margin": 0.55,
  "hps": 117.5,
- "threat": 752.6,
+ "threat": 751.0,
  "title": {
   "ru": "Шэдоу",
   "en": "Shadow"
@@ -24,7 +24,7 @@
  "seed": 20261120,
  "searchIterations": 2500,
  "warnings": [],
- "simmedAt": "2026-12-19T01:23Z",
- "simCommit": "23a4e1e",
- "simLink": "https://www.wowsims.com/forever/priest/dps/#eNrEVFtoHGUU3jPXM2dymf1NNpM/sd0uUsJKyuxsVmsiZBu1Vk1rSVtK9cXY7HY3brK6k5Li02oFRWlcfIg0L0rShxCUig8BraJ4wSoIIVR9s7VQvDzoJoLVFanMzF4SrD4FPA+7/3/O+b7zn/MdhnQEA0wIwyIAE0zg72soGTI/RSp+Uwya5VtIxcs3DHMuSRLOnw6ShC8Vg6TimWLQfGOIVCydCZprA6TihdOeR8JrLwOp+NnzVfgHNwzf/6kHv7AIJOHyikEiliZIxa/+MsyfByhAIl7KRG43LmZ7fslZvz1+cGYe5kD4fs8SNL+1byZ7baH1u4XWywutV+C5bBneWWwdkhBMeFfYblmJuGVbVsyK98Z7E5bVZ9tWzE7E4jHbSsQuCuKKoF8V3lOJkcplEo21XEQlmcTeuEM7KERUUVSSDxfyuRxHUnoULM9CIyVEGldJ7tHw4yMRjVSSe2O7Eg7r4O3UFCHCt0EmEddOcf+PdfFOaq4oRHjvaOGJ8KHR4x6tjKU/9zPOTWqpKDppB7InMlPh+3JprpCEr64PsxBvqz7m/sn8RMrzn18fZgZvuQo6affk87mx/PSkwyQu9AfYrbyLjIrSTPqhowfDI6l0IeVkvLcizhxh3ZxTS6SJyPa7WpkFXj8xnTfaYk2cvJCEn1x/mOkI3BsVLk+zB/k+upv107ZoN8pM/0lx81T8cRZ49aLg9VeAzGgIFUZLUCN1n09Cn8PrANaFwDvsdl8HfM0h2hDsvFnI43Yn+iyEalfexImwosgk7t8bN8VoZONoiKNb2VheMZjmt2GUJuxtDTUYixooMeGRgFuCJNuyLHuAgg9MTqYK4b354yed8MjJXMphO9lt/gTn612RC1aY0F8F9+1KOHb3JgVYc0Qnza7pYLdVl4vpq1J9v+zpDRvAxlmGtFWpugj0KDtG4osQqA5VG69xcW8rY5ZDu/kd1BntcEc+3pC3HvZD+hI0Yp4cux37qep6sQxL14qeXx+mY+yoX7Qj2r65aBVJd/JETebxf/D+V8ntnlLMxQLTvxDryrrqEMT9BPtfE+wfhFkoC2PPiAHP+pJl8Vvhd7ECH4GntvstiLwuagHXiulk0DsE2pKdc2dd+3xwR9qzrwftPwRTDQ9GPxQC/4tNJbeW76Gb8+18c5P/3JeJPVvdyV3e78i5ZI05+Rg8ufQrPK2PjGbHwodHCydSUy8AnAU/fGUwilg6YBZXL2lDigFh6IG/BwD0rhQg"
+ "simmedAt": "2026-12-19T11:02Z",
+ "simCommit": "679fba4",
+ "simLink": "https://www.wowsims.com/forever/priest/dps/#eNrEVFtoXFUXnnWu66yTy5n9J5OTnfztdJASRlLO7MloTYRMo9aqaS1pS6m+GJuZZuIko3NSIz7FCyhCw+BDpEFQkj6EoFR8CGgExQtWQQjBy5utBfHyoJMIVkdi5Jy5JVh9KrgeZvbe31rfunyLQyaCBTaEYRGASTbwFQMVS+WPk45fTQft4v9Ix8tblj2XJAXnnwmSgn9uWqTjuemg/doA6Vg4F7TX+0jBFR99ectDP36uEvvuluW5KfiRj64sAim4vGqRjIVx0vGLTcv+qY8CpODaphW52bqU6fo56/z68NGZeZgD6bsDS9D4xqGZzLcLzd8sNF9eaL4Cz2aK8NZi84CCYMPb0m7HScQd4TgxJ94d7044To8QTkwkYvGYcBKxS5K8KplXpXd0YqRzlWRrPRvRSSW5O+7SHgoRlTSd1OP5XDbLkbQuDYuzUHcJkcF1UrsM/OBExCCd1O7YvoTL2ngrNUSI8E1QScb1J3j5j3XwdmosaUR453D+kfCx4dM+rYqFPw4zzm1qKmkmGUcyZ0Ynw3dl01wjBV/aGGQh3lIp5u6J3HjKf7+4Mcgs3nQVTDLuyOWyI7mpCZcpXOoNsP/zDrJKWiOZx04eDQ+l0vmUO+rXijhzgnVyTk2RBiJR7mp1FnjtxExeb4s1cPIhBT+8dj8zEbg/KlyeYvfyQ3Q766Vd0U5Umfmj5vnp+MMs8MpFw2svAtnREGqMlqBK6pVPUo/LawGsA4G3idayDviKS7QNbL8e5HN7E30aQtUrb+BEWNJUkg8fjNtyNLJ9NMTRy2wtr1rMKLdhFcbFrroajEUtVJj0QMBLQYpwHEf0UfCeiYlUPnwwd/qsGx46m025bC+7qTzB+VpX5AVrTOqtBPfsS7iic4cCrDFikiGqOoiWynIxc02p7ZeY2rYBbIyNkrGmVBaBHmSnSH4BApWhGmNVLu5vZcxxaT+/hdqjbd7Ix+ry1uAyZC5BHfPl2O+KxyrrxUZZupr04sYgnWIny0nboq07k1Yi6VaeqMo89jfef0u521eKebHAzE/lmrKeOgTxsoP4RwfxvTQLRWnkKTngW0+yKH8t/SaX4H3w1fa+BZFXZSPg2XQ6GfQPgZZk+9x5zz7p35P27ct+8btk6+H+6HtS4D+xyeSN5bvv+nx7X9/xfuGzxIEb3clt/u/QhWSVOfkQPLr0CzxpDg1nRsLHh/NnUpPPA5yHMnylP4pYOGJPr31uDGgWhKEL/hoAYDIU3A=="
 }
