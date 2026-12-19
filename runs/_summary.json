@@ -1,9 +1,9 @@
 {
  "builds": [
   {
-   "id": "priest-smite-raid",
+   "id": "mage-frost-raid",
    "status": "ok",
-   "value": 461.09,
+   "value": 945.42,
    "metric": "dps"
   }
  ]
