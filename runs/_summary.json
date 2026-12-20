@@ -1,9 +1,9 @@
 {
  "builds": [
   {
-   "id": "warlock-demo-fire-raid",
+   "id": "hunter-sv-weave-raid",
    "status": "ok",
-   "value": 1081.05,
+   "value": 1129.07,
    "metric": "dps"
   }
  ]
