@@ -3,10 +3,10 @@
  "budget": "max",
  "phase": "raid",
  "metric": "dps",
- "value": 1043.8,
+ "value": 1043.13,
  "margin": 0.9,
  "hps": 0,
- "threat": 1037.3,
+ "threat": 1036.5,
  "title": {
   "ru": "Фаер (Fireball)",
   "en": "Fire (Fireball)"
@@ -24,7 +24,7 @@
  "seed": 20261120,
  "searchIterations": 2500,
  "warnings": [],
- "simmedAt": "2026-12-20T02:11Z",
- "simCommit": "784897e",
+ "simmedAt": "2026-12-20T08:18Z",
+ "simCommit": "f0ed6aa",
  "simLink": "https://www.wowsims.com/forever/mage/dps/#eNrEUU1oY1UUfue+17zzTqbkvTu1XK+zyCSOM/M0cJPMAzsjJlMQfzoaGVy5EKNth0jHkaH+rqotVFRq0SI0y7RQLYpSQUikm4JQF4VSrIIILcWCYJGmLopIW3k//RFqV8KczT33u+f7vnPOpTiCDQKS8CkAjwmWhDdAvmci2ijfJBO3N1rF5mkycWXPFtUiGVgbdMjA9wccMvGXHVt83kkmDg85onmFTPx20PERA9c/BDLxk0EnpK/v2SH+XUD/e9cmA79ZtEnH0Ztk4vKOLf64QhoZuLRjp5L2fOXC731Pj9RgGmikMlzZmEisTyS+gt1texWGKp0xBAEKGiytPJVTXk6prFLZjOd5SimVzeVVNp9X+WxGqfw8MxZZfI190EJpMmUL6XazLyVm2F2oc6vKYmTgXx+BjJFBLJOlewllhP13FT8n03TadVDn7FlNWlt6VLAGcbIeee3Wi+X+yq2XuSfzdJGfp3a3DYFbc+CXNevCb4MgT62pOFlbcETdP7klg0bxpxJ/Xb5KffwluiwfJOkK1HnrHBAZ+OXXwJnNQiVv/61x3NsD0j2Be4lOpYhwC3zHlZIMD56SSTrjSgSemINThyQBkexljT8hH6OH+UN0v7xI8Z9jSAbO1oWAyM1qBJPN1oWMVji23HV05rHlLhmdvF22UXwGfI2Fughd8NcST8uzJNx2jHGchnApEqvMz6bCZqdKBwtbKQndrcHRL3hcPkpnuAxtZwLbxvyTZC0ZflpvXsudj3683rxG97wDgnT8+DnpuAmMcfaCJk1qIb2j41wwrj9qIHXAD6812L8empyg9Rvr3mTdb+taEJeKVd26Wb7Rk+mt3O4JpIghpBaZpfkx0Ft0gkRrK95dHffj+8LZ3iB+LOQ+Y8JMFtxN0O5I9Bf/X72u4/Xu++Jf+OSCd7UjyK5PFq9GYPF5eGX6T3grfr1c6U4+U759o6f/XYDxaDOrBRdx9CkxsPSD1Wkk4QL8MwDyetic"
 }

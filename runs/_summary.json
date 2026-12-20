@@ -1,13 +1,10 @@
 {
  "builds": [
   {
-   "id": "warrior-fury-2h-raid",
+   "id": "druid-balance-raid",
    "status": "ok",
-   "value": 1027.93,
+   "value": 1030.08,
    "metric": "dps"
-  }
- ]
-}"dps"
   }
  ]
 }
