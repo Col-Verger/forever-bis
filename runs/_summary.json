@@ -1,10 +1,13 @@
 {
  "builds": [
   {
-   "id": "hunter-sv-raid",
+   "id": "warrior-fury-2h-raid",
    "status": "ok",
-   "value": 882.62,
+   "value": 1027.93,
    "metric": "dps"
+  }
+ ]
+}"dps"
   }
  ]
 }
