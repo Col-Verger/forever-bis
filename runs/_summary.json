@@ -1,9 +1,9 @@
 {
  "builds": [
   {
-   "id": "druid-balance-raid",
+   "id": "warlock-demo-fire-raid",
    "status": "ok",
-   "value": 1030.08,
+   "value": 1081.05,
    "metric": "dps"
   }
  ]
