@@ -1,13 +1,10 @@
 {
  "builds": [
   {
-   "id": "warrior-arms-max",
+   "id": "hunter-bm-raid",
    "status": "ok",
-   "value": 1056.65,
+   "value": 1023.12,
    "metric": "dps"
-  }
- ]
-}": "dps"
   }
  ]
 }
