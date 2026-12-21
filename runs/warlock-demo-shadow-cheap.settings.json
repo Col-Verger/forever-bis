@@ -7,7 +7,7 @@
   "equipment": {
    "items": [
     {
-     "id": 22267,
+     "id": 278615,
      "enchant": 2544,
      "randomSuffix": 0
     },
@@ -17,7 +17,7 @@
      "randomSuffix": 0
     },
     {
-     "id": 278441,
+     "id": 278946,
      "enchant": 0,
      "randomSuffix": 0
     },
@@ -32,12 +32,12 @@
      "randomSuffix": 0
     },
     {
-     "id": 19595,
+     "id": 278210,
      "enchant": 7665,
      "randomSuffix": 0
     },
     {
-     "id": 18407,
+     "id": 278971,
      "enchant": 0,
      "randomSuffix": 0
     },
@@ -47,7 +47,7 @@
      "randomSuffix": 0
     },
     {
-     "id": 278389,
+     "id": 279495,
      "enchant": 2544,
      "randomSuffix": 0
     },
@@ -57,12 +57,12 @@
      "randomSuffix": 0
     },
     {
-     "id": 278395,
+     "id": 278981,
      "enchant": 0,
      "randomSuffix": 0
     },
     {
-     "id": 22339,
+     "id": 278395,
      "enchant": 0,
      "randomSuffix": 0
     },
@@ -72,7 +72,7 @@
      "randomSuffix": 0
     },
     {
-     "id": 13968,
+     "id": 278304,
      "enchant": 0,
      "randomSuffix": 0
     },
@@ -87,7 +87,7 @@
      "randomSuffix": 0
     },
     {
-     "id": 13938,
+     "id": 278226,
      "enchant": 0,
      "randomSuffix": 0
     }

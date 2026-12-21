@@ -3,10 +3,10 @@
  "budget": "cheap",
  "phase": "preraid",
  "metric": "dps",
- "value": 806.31,
- "margin": 0.7,
+ "value": 842.33,
+ "margin": 0.8,
  "hps": 0,
- "threat": 700.6,
+ "threat": 659.3,
  "title": {
   "ru": "Аркейн",
   "en": "Arcane"
@@ -24,7 +24,7 @@
  "seed": 20261120,
  "searchIterations": 2500,
  "warnings": [],
- "simmedAt": "2026-12-14T09:10Z",
- "simCommit": "8adde72",
- "simLink": "https://www.wowsims.com/forever/mage/dps/#eNrEUN9LFG0U3vPOuHPmLIvj6Pfxfq8fMu73mbaxMLPbBObFjkL0Q0uRrqXJXy34I0RCujIJKgQRisC9itWLlILYO/0L7EJYpB83gSIFQRu4WeiNGrO7ugpRN0HP1XPOe57nPeehAIIGHAx4CqD7OTNgDMS7MkQNxRgpuJ0N8s1KUnBtX+NJh2TcyQZJxsnxCpLxazZICk7OAM81kYJfskG+1kQyPshopOC3A+1WNsiftZCMjzMaSbjvkoxP9jw6PUgyruxq5Mf5G/yzp13d1UKGtpxo+DTQMZWCBaCpxL1Edrb8w2z5C9jb1tbhbqLFj8DBhCVWY9pm1LSj0ZhlWjHLsmNWxLZN0zRjEdOMLTM5wwIbbEMimxRRRpKWGwiF06weJb06zTiCriaZn2Sc2OkQalI5oH6SiUUsOkPocVzMtf1St5hrO9T9X9RN7HSEeJr9hdJRQXFK/0/UUkW4HGWdXfcJhcpIssy6DQiQeu7WcLc7mhge0g1RQ0JwCqQBvbwWOQdSU1A0O+vT/xZVx169Q/F9ux4SxpHBaGUhApzsKi2nkyhxVRQG3rYfth+9buVSOAVHF7ooztO/uqBgKEBqOm+/tHyZ1FW5mEK0vpQaVU8AJwkfdgnvUn/p0sbGOv2SuECnxMmC1aG+UKbgoCx98hOvj6xnk/XckXx5nHaSUmDQ7e+NuCPd7lBv3owYQijDVJ+H8T6nIk98Vc4/yRkPL+O1fXm8iUfnGVeMeHgTfH8Eo87v9Wv9sd+J58f6cyt2c2Oedc45zcWmcw1uLmzB7UCnm+gxrroj/b2j9wFmismsx8OI01f4+OortUU2oAG+DwAMmsQ7"
+ "simmedAt": "2026-12-21T12:08Z",
+ "simCommit": "078a20c",
+ "simLink": "https://www.wowsims.com/forever/mage/dps/#eNrEkE1IVG8Uxue893XuuWcYvHP1/+ftNeQ6ZdrEwJ2ZbmAu5ipEH1qKtJZufjFgGiYRrUyDgkiC2ji0iNFFSUHMTjetAlsIIplLRQqCZuEkoRs15kNHIWoT9Kye99zz/O45h3wIOggw4SWA4RXMhDsgl8sQdZS3SMXNjF+sV5CKK7u6SDrEcSvjJ4472zpxfDwSIBWzGb/INpKK3zN+sdJIHJ/v6qTij73sRsYvXjcTx/djAVJw1yWOL3ZygHdjAeK4tK2ThzgubutBU59L1H/rbx9PwTTQeOJBIjNZ/mWy/C3sbOqrcD/R7EUQYMEsq7ZsK2rZ0WgsYkVikYgdi4Rt27IsKxa2rNgc4wvMt8bWFLJJlWWk6Nn+YCjN6lAxqtJMIBhaknmJ4+hWu9SS6p71EicWjtAZwpzHmWzrH3Mz2db93PFibnSrPSjS7D9UDgaKXcYxWUOBUDlyg133SJXKSIlYtWvgI+3c7cEudzgxOGCYspqkFORLAxLH+RkhgLQUFGFnPcb/svLQ19yi+LnNCErzQGO0onACfNRZGs4gWfKaLDQst+2Xny21CCWUgoMDXZTn6aghyR/0kZbO42fnLpO2yItXiNaVrkZVoyBIwaedMrept7RpQ0OtcUleoFPyZAG1ny88U7D3LP3kN6yvrHuddd9TPHmddpKK74bb1xN2h7rcgZ48jBhCcIFpnpxGep1A3ngqnSPJiZw+xGt68/oUj75iQjXjoXXw/BMNO3+X1/Jr3ok3h+pT83ZTQ951TDlNxaJzDW5Ob8BdX4eb6DavukN9PcMPASaKl1mNhxCfXBEjix+1Zm5CPfwcANUQwzs="
 }

@@ -30,24 +30,24 @@
   "equipment": {
    "items": [
     {
-     "id": 278524
+     "id": 278302
     },
     {
-     "id": 18404,
+     "id": 279498,
      "enchant": 904
     },
     {
      "id": 278410
     },
     {
-     "id": 13340,
+     "id": 278446,
      "enchant": 7667
     },
     {
      "id": 278275
     },
     {
-     "id": 18375,
+     "id": 278499,
      "enchant": 7656
     },
     {
@@ -55,21 +55,21 @@
      "enchant": 931
     },
     {
-     "id": 272397
+     "id": 278951
     },
     {
      "id": 278436,
      "enchant": 2543
     },
     {
-     "id": 226881,
+     "id": 278444,
      "enchant": 911
     },
     {
-     "id": 278426
+     "id": 278945
     },
     {
-     "id": 19325
+     "id": 280212
     },
     {
      "id": 22321
@@ -124,7 +124,8 @@
      "ammo": "ThoriumHeadedArrow",
      "petType": "Raptor",
      "petUptime": 1,
-     "petAttackSpeed": "FasterAttackII"
+     "petAttackSpeed": "FasterAttackII",
+     "missedWeaves": 0.1
     }
    }
   },

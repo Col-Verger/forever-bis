@@ -11,7 +11,7 @@
      "randomSuffix": 0
     },
     {
-     "id": 278323,
+     "id": 279498,
      "enchant": 904,
      "randomSuffix": 0
     },
@@ -21,12 +21,12 @@
      "randomSuffix": 0
     },
     {
-     "id": 278446,
+     "id": 18204,
      "enchant": 7667,
      "randomSuffix": 0
     },
     {
-     "id": 278452,
+     "id": 279486,
      "enchant": 1892,
      "randomSuffix": 0
     },
@@ -36,7 +36,7 @@
      "randomSuffix": 0
     },
     {
-     "id": 278239,
+     "id": 278537,
      "enchant": 8207,
      "randomSuffix": 0
     },
@@ -46,17 +46,17 @@
      "randomSuffix": 0
     },
     {
-     "id": 13498,
+     "id": 278486,
      "enchant": 1503,
      "randomSuffix": 0
     },
     {
-     "id": 287033,
+     "id": 278961,
      "enchant": 929,
      "randomSuffix": 0
     },
     {
-     "id": 278426,
+     "id": 280212,
      "enchant": 0,
      "randomSuffix": 0
     },
@@ -86,7 +86,7 @@
      "randomSuffix": 0
     },
     {
-     "id": 18323,
+     "id": 278666,
      "enchant": 0,
      "randomSuffix": 0
     }
@@ -1223,7 +1223,6 @@
      }
     },
     {
-     "hide": true,
      "action": {
       "autocastOtherCooldowns": {}
      }

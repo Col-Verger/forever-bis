@@ -33,11 +33,11 @@
      "id": 278302
     },
     {
-     "id": 278271,
+     "id": 279498,
      "enchant": 904
     },
     {
-     "id": 18686
+     "id": 278925
     },
     {
      "id": 278259,
@@ -47,7 +47,7 @@
      "id": 278275
     },
     {
-     "id": 226885,
+     "id": 278499,
      "enchant": 7656
     },
     {
@@ -55,18 +55,18 @@
      "enchant": 8206
     },
     {
-     "id": 272397
+     "id": 278951
     },
     {
      "id": 278436,
      "enchant": 1508
     },
     {
-     "id": 278444,
+     "id": 278919,
      "enchant": 911
     },
     {
-     "id": 278426
+     "id": 278945
     },
     {
      "id": 19325
@@ -78,12 +78,12 @@
      "id": 22321
     },
     {
-     "id": 250619,
+     "id": 278669,
      "enchant": 2646
     },
     {},
     {
-     "id": 278219,
+     "id": 278957,
      "enchant": 664
     }
    ]
@@ -119,7 +119,8 @@
      "quiverBonus": "AncientSinewWrappedLamina",
      "ammo": "ThoriumHeadedArrow",
      "petUptime": 1,
-     "petAttackSpeed": "FasterAttackII"
+     "petAttackSpeed": "FasterAttackII",
+     "missedWeaves": 0.1
     }
    }
   },

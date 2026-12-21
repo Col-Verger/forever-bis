@@ -34,7 +34,7 @@
      "enchant": 1508
     },
     {
-     "id": 18404,
+     "id": 279498,
      "enchant": 904
     },
     {
@@ -49,7 +49,7 @@
      "enchant": 1891
     },
     {
-     "id": 16461,
+     "id": 278499,
      "enchant": 7656
     },
     {
@@ -57,10 +57,10 @@
      "enchant": 8206
     },
     {
-     "id": 272397
+     "id": 278951
     },
     {
-     "id": 22673,
+     "id": 278436,
      "enchant": 1508
     },
     {
@@ -68,7 +68,7 @@
      "enchant": 911
     },
     {
-     "id": 278426
+     "id": 280212
     },
     {
      "id": 19325
@@ -80,7 +80,7 @@
      "id": 22321
     },
     {
-     "id": 278614,
+     "id": 278669,
      "enchant": 2646
     },
     {},
@@ -122,7 +122,8 @@
      "ammo": "ThoriumHeadedArrow",
      "petType": "Cat",
      "petUptime": 1,
-     "petAttackSpeed": "FasterAttackII"
+     "petAttackSpeed": "FasterAttackII",
+     "missedWeaves": 0.1
     }
    }
   },

@@ -1,13 +1,13 @@
 {
  "builds": [
   {
-   "id": "hunter-sv-raid",
+   "id": "warrior-arms-max",
    "status": "ok",
-   "value": 882.62,
+   "value": 1056.65,
    "metric": "dps"
   }
  ]
-} such file or directory: 'forever/ui/specs/rogue/dps/gear_sets/sinister.gear.json'"
+}": "dps"
   }
  ]
 }

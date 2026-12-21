@@ -33,11 +33,11 @@
      "id": 278302
     },
     {
-     "id": 278271,
+     "id": 279498,
      "enchant": 904
     },
     {
-     "id": 278410
+     "id": 278925
     },
     {
      "id": 278259,
@@ -47,25 +47,25 @@
      "id": 278275
     },
     {
-     "id": 18375,
+     "id": 278499,
      "enchant": 7656
     },
     {
-     "id": 15063,
+     "id": 278205,
      "enchant": 8206
     },
     {
-     "id": 272397
+     "id": 278951
     },
     {
-     "id": 15062,
+     "id": 278436,
      "enchant": 1508
     },
     {
      "id": 278919
     },
     {
-     "id": 278433
+     "id": 280212
     },
     {
      "id": 19325
@@ -82,7 +82,7 @@
     },
     {},
     {
-     "id": 278666,
+     "id": 278957,
      "enchant": 664
     }
    ]
@@ -118,7 +118,8 @@
      "quiverBonus": "AncientSinewWrappedLamina",
      "ammo": "ThoriumHeadedArrow",
      "petUptime": 1,
-     "petAttackSpeed": "FasterAttackII"
+     "petAttackSpeed": "FasterAttackII",
+     "missedWeaves": 0.1
     }
    }
   },
@@ -1037,21 +1038,30 @@
        }
       },
       {
-       "notes": "Auto Shot went off since my last swing: walk in and swing.",
+       "notes": "Auto Shot went off since my last swing and I take this window: walk in and swing.",
        "action": {
         "condition": {
-         "cmp": {
-          "op": "OpLe",
-          "lhs": {
-           "autoTimeSinceLast": {
-            "autoType": "RangedAuto"
+         "and": {
+          "vals": [
+           {
+            "cmp": {
+             "op": "OpLe",
+             "lhs": {
+              "autoTimeSinceLast": {
+               "autoType": "RangedAuto"
+              }
+             },
+             "rhs": {
+              "autoTimeSinceLast": {
+               "autoType": "MainHandAuto"
+              }
+             }
+            }
+           },
+           {
+            "hunterWeaveWindow": {}
            }
-          },
-          "rhs": {
-           "autoTimeSinceLast": {
-            "autoType": "MainHandAuto"
-           }
-          }
+          ]
          }
         },
         "move": {
