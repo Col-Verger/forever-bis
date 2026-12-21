@@ -1,10 +1,13 @@
 {
  "builds": [
   {
-   "id": "hunter-sv-weave-raid",
+   "id": "hunter-sv-raid",
    "status": "ok",
-   "value": 1129.07,
+   "value": 882.62,
    "metric": "dps"
+  }
+ ]
+} such file or directory: 'forever/ui/specs/rogue/dps/gear_sets/sinister.gear.json'"
   }
  ]
 }
