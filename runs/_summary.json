@@ -1,9 +1,9 @@
 {
  "builds": [
   {
-   "id": "mage-ffb-raid",
+   "id": "hunter-mm-raid",
    "status": "ok",
-   "value": 930.82,
+   "value": 1006.05,
    "metric": "dps"
   }
  ]
