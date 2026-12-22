@@ -2,7 +2,7 @@
  "pseudo": {
   "BlockValueMultiplier": 1,
   "BlockValuePerStrength": 0.05,
-  "CastSpeedMultiplier": 1.01,
+  "CastSpeedMultiplier": 1.030301,
   "DodgePercent": 14.679999999999998,
   "ExpertisePercent": 5.5,
   "MainHandCritRating": 91,
@@ -28,7 +28,7 @@
   "SchoolHitPercentNature": 16.9,
   "SchoolHitPercentShadow": 16.9,
   "SpellCritPercent": 24.410800000000002,
-  "SpellHastePercent": 2.0100000000000007,
+  "SpellHastePercent": 4.060401000000002,
   "SpellHitPercent": 16.9
  },
  "sets": [

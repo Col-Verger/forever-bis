@@ -1,9 +1,9 @@
 {
  "builds": [
   {
-   "id": "hunter-mm-raid",
+   "id": "paladin-protection-raid",
    "status": "ok",
-   "value": 1006.05,
+   "value": 624.91,
    "metric": "dps"
   }
  ]
