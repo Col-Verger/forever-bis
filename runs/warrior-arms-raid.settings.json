@@ -21,7 +21,7 @@
      "randomSuffix": 0
     },
     {
-     "id": 18204,
+     "id": 278215,
      "enchant": 7667,
      "randomSuffix": 0
     },
@@ -36,7 +36,7 @@
      "randomSuffix": 0
     },
     {
-     "id": 15063,
+     "id": 278537,
      "enchant": 8207,
      "randomSuffix": 0
     },
@@ -46,12 +46,12 @@
      "randomSuffix": 0
     },
     {
-     "id": 15062,
+     "id": 278486,
      "enchant": 2543,
      "randomSuffix": 0
     },
     {
-     "id": 278459,
+     "id": 226857,
      "enchant": 1887,
      "randomSuffix": 0
     },
@@ -71,7 +71,7 @@
      "randomSuffix": 0
     },
     {
-     "id": 19289,
+     "id": 13965,
      "enchant": 0,
      "randomSuffix": 0
     },
@@ -782,26 +782,11 @@
        }
       },
       "condition": {
-       "and": {
-        "vals": [
-         {
-          "not": {
-           "val": {
-            "isExecutePhase": {
-             "threshold": "E20"
-            }
-           }
-          }
-         },
-         {
-          "talentIsKnown": {
-           "talentId": {
-            "spellId": 12862,
-            "rank": 1
-           }
-          }
-         }
-        ]
+       "talentIsKnown": {
+        "talentId": {
+         "spellId": 12862,
+         "rank": 1
+        }
        }
       }
      }
