@@ -1,12 +1,12 @@
 {
  "status": "ok",
- "budget": "raid",
- "phase": "preraid",
+ "budget": "max",
+ "phase": "raid",
  "metric": "dps",
- "value": 982.89,
- "margin": 0.93,
- "hps": 25.7,
- "threat": 808.1,
+ "value": 1043.32,
+ "margin": 1.04,
+ "hps": 25.9,
+ "threat": 856.5,
  "title": {
   "ru": "Ретри (Holy Shock)",
   "en": "Retribution (Holy Shock)"
@@ -19,12 +19,12 @@
   "ru": "Ротация симулятора: Holy Shock",
   "en": "the sim's Holy Shock rotation"
  },
- "talents": "05025210221001--0523330110130035",
+ "talents": "05025210221021--0523300121130133",
  "iterations": 10000,
  "seed": 20261120,
  "searchIterations": 2500,
  "warnings": [],
- "simmedAt": "2026-12-23T12:34Z",
- "simCommit": "4286fef",
- "simLink": "https://www.wowsims.com/forever/paladin/retribution/#eNrEV2FoU1cb7ntzc3PyxpjkNG1vT2293/0+td/9qN7cGL7Woo2tbrqtI7Tz55h39raNpI3kpo4NtlXccLhN9mN0WrDTRYYEpziYqJvDH5NpYTBEhAmKyxhsPzZcZWMLOEdu0jRpEytD2PlRyvue9znnOe/zPpegn4AXRJBgOwzDLhgHOAJAORFYuo7wXo7tRp4cue9FB5ne5xMnw8iTvXt96CBvjvvEu53oIJ/v84nfLUUHObzHJ/6Si7z+p1e81Yk8OXjfizy5bpV/et8rnuhGnrz7tg95cm8C0EYODyFPTp8EdJAr97ziz51YgzxJfQLyeu/laOtPMfW359u/OO2L3GmeBPeNjRP95567eQBO6Ck9De70cXgr+k3KcyD6fcpzEX5tvg2vRe/AueOebiHP6zwnqSFVC2kBVdMCqhpoa1NDWjAYVAMBNRBU1WDoMsd/zXEZ7mgtNqEHyVXejjbvj1v3A0c4maCAfFtQNXEVNmVAxPqNO5LR3XrSkHTTjA6NGgOSPpbQCxs11UQJ/WnwoScrLEGMjMViUkIfHTJKdmzGdlwuN2NTVhCxfotuzmHtHBsYMkaM0WQG/Eh7dDMpmUbM2JE0BiTT0GOyEx1obwusDpn4GHYsAtGIDRbEwlwJDvUzmgEPunvjuw0pGZdGjJhh0P8wGVuUZUSg3Loa5s8KPvRsMmL6i1KvvjOekHo2metqqIe5M4BIensikvmCvosiI0xAnpyaArqEISMotNrJZymgQRZAMSvUYW3/cHwsNiAljMGEYQ5bvKrQpS7mZA60txJyM0IbWB26PoAcJE9OToN10O+H5w6yorSbhXEt07BRaSBAXZNcLmUjpy5YBcipJtYptcRG7TMOjtiY1Rh1tWay4sbiuQKZjog2ZUW1vhc32smFiLKq6nsXryiQa1OgJCuSDbA1+O+sIGHLVlMaM6OjQ1K/ocek+KDUFx0aThrxMXPUMPP3JOTSFND/sf9ic1ZgKC4o6YmPjOijA4UOnE2Bco2b3+QPgaUA/09DDxQS1st+pBnOg+6RsvLh+YG6NFD0ZgU3unpzgbz0qTvhQucMmdXFnEIaqvV9aWIJ4gwptv4QsAnA9bRz0cFBUa5Hf4bzoafsbpJGty0MVbmwJ+FG1wyZE2+pkOfdTYmUyF9mEjZmhXr0F0Sei0qDifiI1NsTyXkKUIm1YENW8CMt3ZOMz+7gNLkaOWppNZkYM7SV2LjNNCoLhFrTPajHTENbjrWl+wqqKAFqXDDXtDAmmr/UwPJRLaT5y9/KjjaEkLYBXSV06BraNueliDcEB9rImagI1uzx82YvYGpPVX4yupZqhQaVpNG+38ERDhuUOmKnJA35c3KTiLa1qqk9W+lx6eN0czUssLD4+VhBzUSf4iF2yj1RUwiFTO1bQDrPxfrjfXQa2JeAzhtCTt+XpgDPAT0DKCr1hKfO81AI53ECqlkwWFcaiupirklHcbzL83nPK8s3K01EoJiGWTGWpztZB4q0Hp2yA+1pwnnJ3L9ceXHO6MqKK3PsKed4NlWR49nUQ3G0XOkBHPP5qhzz6b/J0SrWDkLFrxEdB/YKhumGh7Lj8mEu0QOuo+2LuHO12h7tKCx2Ln2VvYwe2Y2ujOVUQN57H7AlKzQ9wBpwmcwKn+EKtoDk45z8yZkoylQqnbIFkxFQTW20OjHaRyPlF6t+6Cp5xUM99A/cBOyx1VirI3zHdos7DzxyWCMfsTmt6Phg2JfP+8ONk4dy60rXvwatdb1L+4MTHVKXcpGr+UdWMvxo8Z6sjLfyo7L4sa9CGx81kw7rb9+x8CxyeDvsSt+Fl1x9enRAekZPDBnJNwAOQT59u0sh5J2nxfGr15zdS3O/N1pBhXYIwxb4awDwochj"
+ "simmedAt": "2026-12-23T20:22Z",
+ "simCommit": "123a7bd",
+ "simLink": "https://www.wowsims.com/forever/paladin/retribution/#eNrEV29oU1cb73Nzc3PyxJjkNG1vT7Xe976v2ve+VG9uDG9rmY2tbrqtI7Tz45hXe9tG0kZyU8fG/lTcYMhW9mF0WmaniwwJTlGYqJvgh8nUMRgiBQXFZRtsH7a5CmMLuI7cpG3SJlaGsAO5hOfP75zfeX7Pc7noJ+AFESTYDgOwG0YADgNQTgR2uobwXo69jAK5s0P8pRod5MtprzgeRp7s2+dDB3l/FMR7begg3017xW+XooMc2usTf81Z3vjTK95uQ54cmPaig0xOe/MIn057xeMdyJN33/YhT+6PAfLkhvU8dQLQQa7c94o/t2EV8iT1Ccjt3svRpp9i6m87Wj4/5YtMjsI4uG9uHOs59/ytUTiup/Q0uNPH4K3ojZRnNPp9ynMRJkfhDrwevQvnjnk6hDy/85ykhlQtpAVULfcLNDerIS0YVNWAFggE1UAweJnjv+a4DHekGhvQg+Qab0eb98et+4EjnExQQL45qJq4GhsyIGLtxp3J6B49aUi6aUb7h4xeSR9O6IVATTVRQn8afOjJCksQI8OxmJTQh/qNoojN2IIr5OXYkBVErN2im3NYu4Z7+41BYyiZAT/STt1MSqYRM3YmjV7JNPSY7EQH2psDa0ImPo6ti0DUY50FsdBXhEP9jGbAg+6u+B5DSsalQSNmGPQ/TMZGZRkRKLe+ivmzgg89m4yY/qLUpe+KJ6TOTeb6Kuph7gwgkq7OiGS+oO+myAgTkCcnJ4AuYcgICk128lkKaJAFUMwKNVjdMxAfjvVKCaMvYZgDFq8KdKmLOZkD7U2E3IrQOlaDrg8hB8mTE1fB2uj3Q3MbWVbawcK4jmlYr9QRoK5xLueykZMXrATkVBNrlGpio/YpB0dszCqMukYz2Wzg7L4CuRoRbcrKSnWfDbSTCxFldcX7nj2iQK5PgJIsSzbA1uK/s4KEjVtNadiMDvVLPYYek+J9Une0fyBpxIfNIcPMn5OQSxNA/8f+i8uzAkNxQUpnfHBQH+otVOBsCpTr3PwifwQsBfh/GnqgkLBW9iPNcB50D5akD8w31KSBojcruNHVlTPkpU/dCRc6p8iMLuYUUlep7ksTSxCnyGzpDwIbA3yMti3aOCjKtejPcD70lJxN0ui2haYKB/Yk3OiaInPiLRbyvLMpkSL5y0zC+qxQi/6CyHNWqS8RH5S6OiO5mQJUYo1YlxX8SItjkvGZCE6TK5GjllaTiWFDW4X120yjvECo1d19esw0tBVYXRxXUEURUP2CvqaFNtH8xQMsb9VCmr/0ruxoQwhpG9BVRIeupc1zsxTxpuBAGzkTFcHqPX5e7wVM7enyV0bXUa1QoCI32vc7OMJhnVJD7JSkIb9PrhPRtk41tefKXS59gm6uhAUWFj8fK6iZ6FM8xE65J6sKppCpfQNI502xnng3vQrsC0DnTSGn70sTgOeAngEUlVrCU+d5KJjzOAHVLAxYVxpm1cVc447Z9i7152deiX+50kAEimmYEWOpu421okhr0Sk70J4mnJfM/eVKk3ODriS5PMfOUo5nU2U5nk09FEdrKj2AY95fkWPe/Tc5WsnaASj7NqIjwF7FMN3wUOO4tJmL9IDracsi07lSbqd2BBbbl77GXkGP7EZXxppUQN77ALAxKzQ8YDTgMpkVXsNlxgKS0zn5kzNRlKlU3GULOiOgmtpQZWK0m0ZKD1Z509Xyyoe66B+4Mdhrq7JWa/iu7TZ3HnjksEo+bHNa1pG+sC/v94frxw/m1pX2f/VZa7Jd+4MTHVK7cpGr+kdWMvxo8Z4qj7fq4xL70a9CGx81k1br2X00PIMc3g670/fgJVe3Hu2VntUT/UbyTYCDkHffaVcIeecZceTadWfH0tx3RxOo0AJh2AJ/DQCYHcx7"
 }

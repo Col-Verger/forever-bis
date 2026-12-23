@@ -1,16 +1,10 @@
 {
  "builds": [
   {
-   "id": "mage-frost-raid",
+   "id": "warlock-destro-raid",
    "status": "ok",
-   "value": 948.8,
+   "value": 1047.3,
    "metric": "dps"
-  }
- ]
-} }
- ]
-}
-}e or directory: 'forever/ui/specs/rogue/dps/gear_sets/sinister.gear.json'"
   }
  ]
 }

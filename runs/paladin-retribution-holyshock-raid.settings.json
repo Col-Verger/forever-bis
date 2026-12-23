@@ -32,21 +32,22 @@
   "equipment": {
    "items": [
     {
-     "id": 278432
+     "id": 12640,
+     "enchant": 2543
     },
     {
-     "id": 279498,
+     "id": 278475,
      "enchant": 8218
     },
     {
      "id": 278915
     },
     {
-     "id": 278539,
+     "id": 18204,
      "enchant": 7667
     },
     {
-     "id": 279486,
+     "id": 278500,
      "enchant": 1891
     },
     {
@@ -61,7 +62,8 @@
      "id": 278424
     },
     {
-     "id": 278486
+     "id": 278486,
+     "enchant": 2543
     },
     {
      "id": 278459,
@@ -74,7 +76,7 @@
      "id": 19325
     },
     {
-     "id": 13213
+     "id": 19289
     },
     {
      "id": 22321
@@ -94,7 +96,7 @@
    "foodId": 13933,
    "conjuredId": 12662,
    "explosiveId": 284868,
-   "mhImbueId": 3824,
+   "mhImbueId": 18262,
    "extraIds": [
     8410,
     10646,
@@ -110,7 +112,7 @@
     13454,
     250341
    ],
-   "swapMhImbueId": 3829,
+   "swapMhImbueId": 18262,
    "resourcePotId": 13444,
    "offensivePotId": 250937
   },
@@ -124,7 +126,7 @@
     "classOptions": {}
    }
   },
-  "talentsString": "05025210221001--0523330110130035",
+  "talentsString": "05025210221021--0523300121130133",
   "profession1": "Engineering",
   "profession2": "Blacksmithing",
   "rotation": {
