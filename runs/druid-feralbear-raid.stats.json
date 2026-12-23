@@ -8,6 +8,7 @@
   "MainHandCritRating": 70,
   "MainHandDps": 67,
   "MainHandHitRating": 40,
+  "MainHandWeaponSpeed": 2.5,
   "MeleeCritPercent": 39.7,
   "MeleeHastePercent": 2.110999999999996,
   "MeleeHitPercent": 8,
