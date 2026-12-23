@@ -1,10 +1,16 @@
 {
  "builds": [
   {
-   "id": "paladin-protection-raid",
+   "id": "mage-frost-raid",
    "status": "ok",
-   "value": 624.91,
+   "value": 948.8,
    "metric": "dps"
+  }
+ ]
+} }
+ ]
+}
+}e or directory: 'forever/ui/specs/rogue/dps/gear_sets/sinister.gear.json'"
   }
  ]
 }
