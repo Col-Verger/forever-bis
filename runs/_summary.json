@@ -1,9 +1,9 @@
 {
  "builds": [
   {
-   "id": "warlock-destro-raid",
+   "id": "warrior-fury-raid",
    "status": "ok",
-   "value": 1047.3,
+   "value": 1023.01,
    "metric": "dps"
   }
  ]
