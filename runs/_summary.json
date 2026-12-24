@@ -1,9 +1,9 @@
 {
  "builds": [
   {
-   "id": "warrior-fury-raid",
+   "id": "mage-fire-raid",
    "status": "ok",
-   "value": 1023.01,
+   "value": 1090.9,
    "metric": "dps"
   }
  ]
