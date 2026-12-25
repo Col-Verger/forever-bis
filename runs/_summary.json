@@ -1,10 +1,11 @@
 {
  "builds": [
   {
-   "id": "warlock-affwrack-raid",
+   "id": "druid-feralcat-raid",
    "status": "ok",
-   "value": 1108.64,
+   "value": 1078.59,
    "metric": "dps"
   }
  ]
+} ]
 }
