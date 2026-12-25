@@ -1,11 +1,10 @@
 {
  "builds": [
   {
-   "id": "mage-frost-raid",
+   "id": "warlock-affwrack-raid",
    "status": "ok",
-   "value": 948.87,
+   "value": 1108.64,
    "metric": "dps"
   }
  ]
-} ]
 }

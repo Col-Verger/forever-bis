@@ -6,8 +6,8 @@
   "equipment": {
    "items": [
     {
-     "id": 12640,
-     "enchant": 2543,
+     "id": 278258,
+     "enchant": 0,
      "randomSuffix": 0
     },
     {
@@ -21,13 +21,13 @@
      "randomSuffix": 0
     },
     {
-     "id": 278215,
+     "id": 18204,
      "enchant": 7667,
      "randomSuffix": 0
     },
     {
      "id": 278452,
-     "enchant": 1891,
+     "enchant": 0,
      "randomSuffix": 0
     },
     {
@@ -76,8 +76,8 @@
      "randomSuffix": 0
     },
     {
-     "id": 17068,
-     "enchant": 1900,
+     "id": 278218,
+     "enchant": 0,
      "randomSuffix": 0
     },
     {
