@@ -1,12 +1,10 @@
 {
  "builds": [
   {
-   "id": "mage-ffb-raid",
+   "id": "mage-arcanefire-raid",
    "status": "ok",
-   "value": 956.69,
+   "value": 1028.79,
    "metric": "dps"
   }
- ]
-}}
  ]
 }}
