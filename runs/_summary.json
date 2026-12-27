@@ -1,9 +1,9 @@
 {
  "builds": [
   {
-   "id": "warlock-destro-raid",
+   "id": "druid-feralbear-raid",
    "status": "ok",
-   "value": 1047.3,
+   "value": 620.36,
    "metric": "dps"
   }
  ]
