@@ -1,9 +1,9 @@
 {
  "builds": [
   {
-   "id": "druid-feralbear-raid",
+   "id": "paladin-retribution-holyshock-raid",
    "status": "ok",
-   "value": 620.36,
+   "value": 1043.32,
    "metric": "dps"
   }
  ]
