@@ -1,9 +1,9 @@
 {
  "builds": [
   {
-   "id": "paladin-retribution-holyshock-max",
+   "id": "priest-smite-raid",
    "status": "ok",
-   "value": 1035.42,
+   "value": 467.52,
    "metric": "dps"
   }
  ]
