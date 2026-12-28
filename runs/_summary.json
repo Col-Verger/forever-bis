@@ -1,13 +1,10 @@
 {
  "builds": [
   {
-   "id": "warrior-fury-2h-raid",
+   "id": "paladin-retribution-holyshock-max",
    "status": "ok",
-   "value": 1039.22,
+   "value": 1035.42,
    "metric": "dps"
-  }
- ]
-} file or directory: 'forever/ui/specs/warlock/dps/builds/sm_ruin.build.json'"
   }
  ]
 }

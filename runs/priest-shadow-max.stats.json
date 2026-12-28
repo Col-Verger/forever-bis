@@ -27,7 +27,7 @@
  "stats": {
   "Agility": 61,
   "ArcaneResistance": 27,
-  "Armor": 1169,
+  "Armor": 1289,
   "ArmorNoMods": 385,
   "AttackPower": 46,
   "BonusArmor": 120,
@@ -42,7 +42,7 @@
   "Mana": 7081,
   "NatureResistance": 27,
   "ShadowDamage": 130,
-  "ShadowResistance": 27,
+  "ShadowResistance": 37,
   "SpellDamage": 701,
   "SpellPiercing": 22,
   "Spirit": 219,

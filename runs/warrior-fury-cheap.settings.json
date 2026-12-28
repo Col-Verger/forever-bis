@@ -21,7 +21,7 @@
      "randomSuffix": 0
     },
     {
-     "id": 18204,
+     "id": 278412,
      "enchant": 7667,
      "randomSuffix": 0
     },
@@ -31,17 +31,17 @@
      "randomSuffix": 0
     },
     {
-     "id": 278322,
+     "id": 278685,
      "enchant": 1885,
      "randomSuffix": 0
     },
     {
      "id": 15063,
-     "enchant": 8207,
+     "enchant": 2563,
      "randomSuffix": 0
     },
     {
-     "id": 278989,
+     "id": 278303,
      "enchant": 0,
      "randomSuffix": 0
     },
@@ -76,7 +76,7 @@
      "randomSuffix": 0
     },
     {
-     "id": 278218,
+     "id": 276786,
      "enchant": 0,
      "randomSuffix": 0
     },
@@ -496,10 +496,25 @@
     {
      "action": {
       "condition": {
-       "auraIsActive": {
-        "auraId": {
-         "spellId": 2457
-        }
+       "and": {
+        "vals": [
+         {
+          "auraIsActive": {
+           "auraId": {
+            "spellId": 2457
+           }
+          }
+         },
+         {
+          "not": {
+           "val": {
+            "variableRef": {
+             "name": "Execute: Goes First"
+            }
+           }
+          }
+         }
+        ]
        }
       },
       "castSpell": {
@@ -515,6 +530,61 @@
        "spellId": {
         "spellId": 1680,
         "tag": 14
+       }
+      }
+     }
+    },
+    {
+     "action": {
+      "condition": {
+       "and": {
+        "vals": [
+         {
+          "variableRef": {
+           "name": "Delay Check"
+          }
+         },
+         {
+          "variableRef": {
+           "name": "Battle Shout: No Raid Buff"
+          }
+         },
+         {
+          "cmp": {
+           "op": "OpLe",
+           "lhs": {
+            "auraRemainingTime": {
+             "auraId": {
+              "spellId": 11551
+             }
+            }
+           },
+           "rhs": {
+            "const": {
+             "val": "10s"
+            }
+           }
+          }
+         },
+         {
+          "cmp": {
+           "op": "OpGt",
+           "lhs": {
+            "remainingTime": {}
+           },
+           "rhs": {
+            "const": {
+             "val": "30s"
+            }
+           }
+          }
+         }
+        ]
+       }
+      },
+      "castSpell": {
+       "spellId": {
+        "spellId": 11551
        }
       }
      }
@@ -622,7 +692,7 @@
               },
               "rhs": {
                "const": {
-                "val": "40"
+                "val": "35"
                }
               }
              }
@@ -689,21 +759,19 @@
           }
          },
          {
-          "variableRef": {
-           "name": "Battle Stance: Swap Ready"
+          "not": {
+           "val": {
+            "dotIsActive": {
+             "spellId": {
+              "spellId": 11574
+             }
+            }
+           }
           }
          },
          {
-          "cmp": {
-           "op": "OpLe",
-           "lhs": {
-            "currentRage": {}
-           },
-           "rhs": {
-            "const": {
-             "val": "40"
-            }
-           }
+          "variableRef": {
+           "name": "Battle Stance: Swap Ready"
           }
          }
         ]
@@ -901,6 +969,34 @@
     },
     {
      "action": {
+      "condition": {
+       "or": {
+        "vals": [
+         {
+          "cmp": {
+           "op": "OpGt",
+           "lhs": {
+            "numberTargets": {}
+           },
+           "rhs": {
+            "const": {
+             "val": "1"
+            }
+           }
+          }
+         },
+         {
+          "not": {
+           "val": {
+            "isExecutePhase": {
+             "threshold": "E20"
+            }
+           }
+          }
+         }
+        ]
+       }
+      },
       "castSpell": {
        "spellId": {
         "spellId": 1329555
@@ -1064,48 +1160,6 @@
       "castSpell": {
        "spellId": {
         "spellId": 18499
-       }
-      }
-     }
-    },
-    {
-     "action": {
-      "condition": {
-       "and": {
-        "vals": [
-         {
-          "variableRef": {
-           "name": "Delay Check"
-          }
-         },
-         {
-          "variableRef": {
-           "name": "Battle Shout: No Raid Buff"
-          }
-         },
-         {
-          "cmp": {
-           "op": "OpLe",
-           "lhs": {
-            "auraRemainingTime": {
-             "auraId": {
-              "spellId": 11551
-             }
-            }
-           },
-           "rhs": {
-            "const": {
-             "val": "10s"
-            }
-           }
-          }
-         }
-        ]
-       }
-      },
-      "castSpell": {
-       "spellId": {
-        "spellId": 11551
        }
       }
      }
@@ -1877,19 +1931,6 @@
             "cmp": {
              "op": "OpLe",
              "lhs": {
-              "currentRage": {}
-             },
-             "rhs": {
-              "const": {
-               "val": "40"
-              }
-             }
-            }
-           },
-           {
-            "cmp": {
-             "op": "OpLe",
-             "lhs": {
               "spellTimeToReady": {
                "spellId": {
                 "spellId": 11585
@@ -2023,6 +2064,48 @@
      }
     },
     {
+     "name": "Execute: Goes First",
+     "value": {
+      "and": {
+       "vals": [
+        {
+         "cmp": {
+          "op": "OpEq",
+          "lhs": {
+           "numberTargets": {}
+          },
+          "rhs": {
+           "const": {
+            "val": "1"
+           }
+          }
+         }
+        },
+        {
+         "isExecutePhase": {
+          "threshold": "E20"
+         }
+        },
+        {
+         "cmp": {
+          "op": "OpGe",
+          "lhs": {
+           "currentRage": {}
+          },
+          "rhs": {
+           "spellCurrentCost": {
+            "spellId": {
+             "spellId": 20662
+            }
+           }
+          }
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
      "name": "Overpower: Can Cast",
      "value": {
       "and": {
@@ -2059,6 +2142,15 @@
            "spellId": 11585
           }
          }
+        },
+        {
+         "not": {
+          "val": {
+           "variableRef": {
+            "name": "Execute: Goes First"
+           }
+          }
+         }
         }
        ]
       }
@@ -2084,12 +2176,18 @@
          }
         },
         {
-         "not": {
-          "val": {
-           "dotIsActive": {
+         "cmp": {
+          "op": "OpLe",
+          "lhs": {
+           "dotRemainingTime": {
             "spellId": {
              "spellId": 11574
             }
+           }
+          },
+          "rhs": {
+           "const": {
+            "val": "15s"
            }
           }
          }
@@ -2114,20 +2212,39 @@
     {
      "name": "Battle Stance: Swap Ready",
      "value": {
-      "cmp": {
-       "op": "OpLe",
-       "lhs": {
-        "spellTimeToReady": {
-         "spellId": {
-          "spellId": 2457
+      "and": {
+       "vals": [
+        {
+         "cmp": {
+          "op": "OpLe",
+          "lhs": {
+           "spellTimeToReady": {
+            "spellId": {
+             "spellId": 2457
+            }
+           }
+          },
+          "rhs": {
+           "const": {
+            "val": "0s"
+           }
+          }
+         }
+        },
+        {
+         "cmp": {
+          "op": "OpLe",
+          "lhs": {
+           "currentRage": {}
+          },
+          "rhs": {
+           "const": {
+            "val": "35"
+           }
+          }
          }
         }
-       },
-       "rhs": {
-        "const": {
-         "val": "0s"
-        }
-       }
+       ]
       }
      }
     },

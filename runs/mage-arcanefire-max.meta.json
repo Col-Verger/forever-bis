@@ -3,10 +3,10 @@
  "budget": "max",
  "phase": "preraid",
  "metric": "dps",
- "value": 987.38,
- "margin": 0.91,
+ "value": 1034.45,
+ "margin": 0.95,
  "hps": 0,
- "threat": 847.9,
+ "threat": 885.7,
  "title": {
   "ru": "Аркан-фаер",
   "en": "Arcane Fire"
@@ -24,7 +24,7 @@
  "seed": 20261120,
  "searchIterations": 2500,
  "warnings": [],
- "simmedAt": "2026-12-21T12:25Z",
- "simCommit": "078a20c",
+ "simmedAt": "2026-12-28T13:43Z",
+ "simCommit": "0e0e84e",
  "simLink": "https://www.wowsims.com/forever/mage/dps/#eNrEUl1oHFUUnnNndubMWdbM3sZweyM63TZNMiV6Z7ajpBWyDai1rSYUn6trk5TFJpU0SPEpRkGhUIv60n2StA8aFGTeEvClIMSHQgnWPrYUC4KL7DZII9IoMzv7Uyj6IvS8zJnv3u8753znUhbBAQEufAXATcFcOAdy00J0UJ4jC+/XcqK+gyy89bcjqiUycKuWIwPPL+bJxPU58c04Wdio5UTjIFl4r5aLEQPvfgpk4R8t9mYL/+HDPBn417ZDBn657ZCOF2fJwhsPHPH7QdLIwI0HTsF11itDv52evLAMK0AXKh9Xapd77l7u+Q627zu34aPKuIkgQMEa261CFagwUEVfqaLvh0V/JAxCpZTyA6X8EaWK68y4zrJ3WD1DIVkyQ7rTOF3wIjaIOu+PmEDgdpWZZODS1qS0q1YrNckgNuLT84RxjquNY//JW20ca/P2pLylrcmCiNiTqHcT0lv8BRnSPj5MwutD4NmrgGRgY1UIiHslKFKukCX7HsTEPz8DmX75XrmH+r2daHBaAYsyQxbenJA2WZQJlJo9G9Px5gTfLXdR3utBg7O3NWlRhnRfDdyBLNkvvXfmZHmhcmaOu/JpklJQNkrqX4vrk70MabcHNN4nex86TeR/meAF6XZdDHY0PcbzJzrT81n5DpXlm9Tn9cYmXE1uf78qWhNKT8T4WhtPffrixlEa5oPdDsTQo2X2y/Sck+yUPixfphe9A2gm0wcRew6BJyYEakAWIvYM6jwfsSdif45ozbX4ZyWSSYb/bHGgrWrL5mS3JoTuLUO3e6/KV+gpLpt9Rklba+uvkb1hpG8iGOy8IepfAkE6fn5CxmsxO2sZHR3gR+Rh2ieHm1JtfvN3GVq/nSL/ovUrm6qzqQ90LYn9pareM1s+NT1Snj9ZnpueqcxPJ4LEEArXma3FsThTyieJ1lvaWb0Ux49ju2aS+Hks+JoJyx3z6qA9llgo/b96Rx+tt/fbh/Ar18JDo0l2/ErpUAqW3oJ3Vzbh/ezxcmXKfaM8f2p64ROAS6kzt8c8xIuvi8WNn+xxw4Uh+GcAePnygw=="
 }
