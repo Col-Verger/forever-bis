@@ -1,14 +1,9 @@
 {
  "builds": [
   {
-   "id": "druid-feralbear-raid",
-   "status": "ok",
-   "value": 604.47,
-   "metric": "dps"
+   "id": "rogue-combat",
+   "status": "failed",
+   "reason": "FileNotFoundError: [Errno 2] No such file or directory: 'forever/ui/specs/rogue/dps/gear_sets/sinister.gear.json'"
   }
  ]
 }
-}le or directory: 'forever/ui/specs/rogue/dps/gear_sets/sinister.gear.json'"
-  }
- ]
-}}
