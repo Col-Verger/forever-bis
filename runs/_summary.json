@@ -1,10 +1,14 @@
 {
  "builds": [
   {
-   "id": "priest-smite-raid",
+   "id": "druid-feralbear-raid",
    "status": "ok",
-   "value": 467.52,
+   "value": 604.47,
    "metric": "dps"
   }
  ]
 }
+}le or directory: 'forever/ui/specs/rogue/dps/gear_sets/sinister.gear.json'"
+  }
+ ]
+}}
