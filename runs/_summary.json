@@ -1,11 +1,10 @@
 {
  "builds": [
   {
-   "id": "priest-shadow-raid",
+   "id": "warrior-arms-raid",
    "status": "ok",
-   "value": 1029.77,
+   "value": 1032.92,
    "metric": "dps"
   }
  ]
-}
 }
