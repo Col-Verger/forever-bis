@@ -1,9 +1,9 @@
 {
  "builds": [
   {
-   "id": "druid-feralbear-raid",
+   "id": "mage-ffb-raid",
    "status": "ok",
-   "value": 620.36,
+   "value": 956.69,
    "metric": "dps"
   }
  ]
