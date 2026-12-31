@@ -1,9 +1,9 @@
 {
  "builds": [
   {
-   "id": "druid-balance-raid",
+   "id": "mage-fire-raid",
    "status": "ok",
-   "value": 1033.39,
+   "value": 1081.19,
    "metric": "dps"
   }
  ]
