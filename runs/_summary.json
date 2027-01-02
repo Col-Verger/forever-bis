@@ -1,14 +1,10 @@
 {
  "builds": [
   {
-   "id": "priest-shadow-raid",
+   "id": "druid-feralbear-raid",
    "status": "ok",
-   "value": 1030.1,
+   "value": 604.47,
    "metric": "dps"
-  }
- ]
-} ]
-}}ps"
   }
  ]
 }
