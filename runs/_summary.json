@@ -1,10 +1,14 @@
 {
  "builds": [
   {
-   "id": "druid-balance-raid",
+   "id": "priest-shadow-raid",
    "status": "ok",
-   "value": 1029.98,
+   "value": 1030.1,
    "metric": "dps"
+  }
+ ]
+} ]
+}}ps"
   }
  ]
 }
